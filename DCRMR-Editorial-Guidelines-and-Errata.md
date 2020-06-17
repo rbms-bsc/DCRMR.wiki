@@ -1,8 +1,8 @@
 # Integrity of DCRM text
-Basic idea: do not change wording in future modules unless it clarifies an ambiguity, corrects a mistake, or needs changes for material-specific reasons. (See Integrity of DCRM text and Material-specific changes for more information). 
+Basic idea: do not change wording in future modules unless it clarifies an ambiguity, corrects a mistake, or needs changes for material-specific reasons. (See [Integrity of the Text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text) and Material-specific changes for more information). 
 
 # Editorial conventions
-For conventions of formatting, wording, etc., see General editorial conventions and Format-specific editorial conventions. For instructions on using the master Word document, see Formatting the master word document.
+For conventions of formatting, wording, etc., see General editorial conventions and Format-specific editorial conventions. For instructions on using the master markdown document, see Formatting markdown.
 
 # Errata
-Changes needing to be made to published DCRMs are noted on the "Errata" pages in the side-bar. DCRM editors add to these pages as things needing changing are found. See the list in the side bar on the right.
+Changes needing to be made to published DCRMs are noted on the "Issues" pages.. DCRM editors add to these issues as things needing changing are found. See the list in the side bar on the right.

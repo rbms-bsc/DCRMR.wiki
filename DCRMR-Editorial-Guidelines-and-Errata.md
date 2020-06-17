@@ -5,4 +5,4 @@ Basic idea: do not change wording in future modules unless it clarifies an ambig
 For conventions of formatting, wording, etc., see General editorial conventions and Format-specific editorial conventions. For instructions on using the master markdown document, see Formatting markdown.
 
 # Errata
-Changes needing to be made to published DCRMs are noted on the "Issues" pages.. DCRM editors add to these issues as things needing changing are found. See the list in the side bar on the right.
+Changes needing to be made to published DCRMs are noted on the "Issues" pages.. DCRMR collaborators add to these issues as things needing changing are found. See the list in the side bar on the right.

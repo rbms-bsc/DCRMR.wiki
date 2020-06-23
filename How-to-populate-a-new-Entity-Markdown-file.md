@@ -59,8 +59,18 @@ This can be done in two ways:
 `<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]` becomes `<a name="4.203.2.1">4.203.2.1</a> A nomen that is a name of an agent who is responsible for distributing a published manifestation.`
 
 ## Editing the 'General Rule' or '[Name of Entity]' Section and beyond.
-From here on out, the structure of the instructions will vary quite a bit by entity, so it is difficult to give guidance on populating the instructions.  However, this section can have important tips to remember as you move forward: 
-1. Generally, 
+From here on out, the structure of the instructions will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as you move forward: 
+1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
+1. Generally, group the instructions into logical sections.  It is helpful to look at previous DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.   
+1. Remember: everything is fixable.  Don't worry about messing up too much.  In order to have a text, we gotta get through these initial steps.  Reach out for help if you need to!
+1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on Github markdown coding as does [this helpful markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and emphasis.
+1. Undoubtedly, there will be situations where links need to be created between entity pages.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) and figuring out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular instruction.
+1. If the facilities are available, use a "preview mode" to look over your work before committing(that is, saving) the changes on GitHub.  Sometimes this preview mode makes small errors more obvious. 
+
+## Finishing up
+Now, that the rough draft of an Entity page is completed.  There is only 100 more to go! ;)  No seriously, great work.  Remember to commit (i.e. save) your work to GitHub.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/directory using GitHub Desktop.  One more entity is complete!  Yeay!
+
+
 
 
 

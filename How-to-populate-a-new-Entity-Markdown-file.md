@@ -19,22 +19,38 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 # Editing the new Markdown file's SAML header
 1. The Markdown file will have the following section at the top:
+
 `---`
+
 `layout: single`
+
 `type: docs`
+
 `title: Name of entity featured on the page`
+
 `permalink: docs/chaptername/Name-of-entity-featured-on-the-page/`
+
 `sidebar:`
+
 `   nav: "docs"`
-` ---`
+
+`---`
+
 **NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the entity fits into the web-page's hierarchical structure and link the file properly.  Here is an example of this area filled out correctly which can be extrapolated from:
-`---``
+`---`
+
 `layout: single`
+
 `type: docs`
+
 `title: Name of distributor`
+
 `permalink: docs/ppdm/Name-of-distributor/`
+
 `sidebar:`
+
   `nav: "docs"`
+
 `---`
 
 # Editing the new Markdown file's contents

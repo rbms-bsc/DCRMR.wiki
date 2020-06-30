@@ -19,26 +19,45 @@ The "Main Links" display across the top of the web page horizontally.  Generally
 The "example navigation" section is what controls the custom sidebar navigation menu.  The title should be a chapter level heading followed by a relative link to the chapter's contents.  N.B.: Problems in the breadcrumbs and website architecture can usually be traced back to malformed URLS to a chapter's contents page.
 
 This is an example of a correctly formatted navigation.yml file
+
 `  - title: "Chapter of DCRMR"
+
     url: /chapter-of-DCRMR/
+
     children:
+
       - title: "Entity number one"
+
         url: /docs/chapter-of-DCRMR/Entity-number-one/
+
       - title: "Entity number two"
+
         url: /docs/chapter-of-DCRMR/Entity-number-two/
+
       - title: "Entity number three"
+
         url: /docs/chapter-of-DCRMR/Entity-number-three/
+
       - title: "Entity number four"
+
         url: /docs/chapter-of-DCRMR/Entity-number-four/`
 
 This is an excerpt from the navigation.yml file
+
 `  - title: "Chapter 1. Title"
+
     url: /title/
+
     children:
+
       - title: "Title of manifestation"
+
         url: /docs/title/Title-of-manifestation/
+
       - title: "Title proper"
+
         url: /docs/title/Title-proper/
+
       - title: "Parallel title proper"`
 
 

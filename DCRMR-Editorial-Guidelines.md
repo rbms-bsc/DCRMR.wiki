@@ -3,7 +3,7 @@
 This page contains guidance for the RBMS RDA Editorial Group for the development of the DCRMR text and website.
 
 ## Table of Contents
-[DCRMR Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines-and-Errata)
+[DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
 
 [Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
 

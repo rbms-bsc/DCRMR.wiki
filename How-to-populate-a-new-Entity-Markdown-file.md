@@ -4,7 +4,7 @@
 
 # Entity template related tasks
 1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
-1. Navigate to the [Entity template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR).
+1. Navigate to the [Entity template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR).
 1. Click the grey "edit" button in the top right-hand corner of the Entity template sub-page.
 1. Click in the box and copy/paste the file's entire contents to your clipboard.
 

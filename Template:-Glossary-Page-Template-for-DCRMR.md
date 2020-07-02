@@ -7,11 +7,14 @@ sidebar:
   nav: "docs"
 ---
 
-## Table of Contents
-{: .no_toc }
+## Table of contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 ## **Term-in-bold.** 
-[Definition of term].  *See also in italics* **[Bolded-link-to-see-also-term](Bolded-link-to-see-also-term).**
+[Definition of term].  *See also in italics* **[bolded see also term](/docs/glossary/Glossary-Letter/#bolded-see-also-term).**
 
-## **Chief title.**
-The distinguishing word or sequence of words that names a publication, as given on the title page (or substitute).  This definition excludes alternative titles, parallel titles, other title information, and subsidiary title information preceding the chief title on the title page, such exclusion resulting usually in a short title. *See also* **[Title proper](docs/glossary/T/#Title-proper)
+## **Title proper.**
+The chief title of a publication, together with any title information preceding the chief title and any alternative title.  This definition excludes parallel titles and any other title information following the chief title.  *See also* **[Chief title](/docs/glossary/Glossary-C/#chief-title).**

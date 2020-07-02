@@ -84,7 +84,7 @@ From here on out-- the structure of the instructions will vary quite a bit by en
 1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small errors more obvious. 
 
 ## Finishing up
-Now, that the rough draft of an Entity page is completed.  There is only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
+Now, that the rough draft of an Entity page is completed.  There is only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
 
 
 

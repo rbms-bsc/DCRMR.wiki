@@ -28,7 +28,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of entity featured on the page`
 
-`permalink: docs/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B** chapter name should be lowercase
+`permalink: docs/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** chapter name must be lowercase
 
 `sidebar:`
 
@@ -45,7 +45,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of distributor`
 
-`permalink: docs/ppdm/Name-of-distributor/` **N.B** chapter name should be lowercase
+`permalink: docs/ppdm/Name-of-distributor/` **N.B.** chapter name must be lowercase
 
 `sidebar:`
 
@@ -129,7 +129,7 @@ Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, C
 ***
 
 ## Finishing up
-Now, that the rough draft of an Entity page is completed.  There is only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
+Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
 
 
 

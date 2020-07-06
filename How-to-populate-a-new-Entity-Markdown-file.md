@@ -133,6 +133,14 @@ Now, that the rough draft of an Entity page is completed.  There are only 100 mo
 
 If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the most frustrating aspects of this project.
 
+## Update the Order of the Text spreadsheet columns and values:
+* Text Finalized?  Y
+* Transferred to GitHub? Y
+* Gdoc [link to Googledoc formatted as a hyperlink]
+* Ghub [link to GitHub formatted as a hyperlink]
+
+
+
 
 
 

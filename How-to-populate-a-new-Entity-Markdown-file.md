@@ -105,10 +105,10 @@ At the time of writing these instructions, we do not currently have formal forma
 1. Examples should be preceded and followed by tick-backs to format them as code in a Courier Font.
 1. Examples need to be preceded by a blank line in Markdown so they will show up on their own line on the webpage.
 1. Examples should be preceded by the word "Example" followed by a colon.
-1. If an RDA element is named in an example, the name of the RDA element is bolded and only the first word is capitalized.
-1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be italicized
+1. If an RDA element is named in an example, the name of the RDA element is **bold** and only the first word is capitalized.
+1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be *italicized*.
 1. Comment captions and text are enclosed in parenthesis.
-1.
+1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.  
 
 ### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
 

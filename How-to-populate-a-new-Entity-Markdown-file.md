@@ -69,7 +69,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 ## Editing the 'Definition and Scope' Section
 1. As noted above, continue to use the chapter and entity number from the Order of the text spreadsheet to populate section headers.  For example:
-`## [chapter#].[entity#].2 Definition and scope` becomes `## 4.203.2 Definition and scope`
+`## [chapter#].[entity#].2 Definition and scope` becomes `## 4.203.2 Definition and scope`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
 1. Continue to use the chapter and entity numbers from the Order of the text spreadsheet to populate anchors to individual instructions under section headers.
 1. Copy and paste the 'Definition and Scope' from the RDA Toolkit.  For example:
 `<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]` becomes `<a name="4.203.2.1">4.203.2.1</a> A nomen that is a name of an agent who is responsible for distributing a published manifestation.`

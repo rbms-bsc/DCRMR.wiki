@@ -32,4 +32,20 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 <a name="[chapter#].[entity#].3.1">[chapter#].[entity#].3.1</a> 
 
-`example text example text example text blah blah blah`
+## Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
+
+Example: `London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
+
+***
+
+Example: `Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`
+
+**Note on publication statement:** `Corrected imprint from: Pia, P. Livres de l'Enfer`
+
+***
+
+Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`
+
+(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
+
+***

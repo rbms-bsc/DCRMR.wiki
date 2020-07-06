@@ -68,11 +68,26 @@ Creating a new Markdown file can be done in two ways (probably more):
 `[Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}` becomes `[Link to RDA Toolkit](https://beta.rdatoolkit.org/Content/Index?externalId=en-US_ala-d34564b0-6a8a-384f-b966-a9638b234d89){:target="_blank"}`
 
 ## Editing the 'Definition and Scope' Section
-1. As noted above, continue to use the chapter and entity number from the Order of the text spreadsheet to populate section headers.  For example:
-`## [chapter#].[entity#].2 Definition and scope` becomes `## 4.203.2 Definition and scope`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
+1. As noted above, continue to use the chapter and entity number from the Order of the text spreadsheet to populate section headers.  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
+
+***
+
+For example: `## [chapter#].[entity#].2 Definition and scope` 
+
+becomes `## 4.203.2 Definition and scope`  
+
+***
+
 1. Continue to use the chapter and entity numbers from the Order of the text spreadsheet to populate anchors to individual instructions under section headers.
-1. Copy and paste the 'Definition and Scope' from the RDA Toolkit.  For example:
-`<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]` becomes `<a name="4.203.2.1">4.203.2.1</a> A nomen that is a name of an agent who is responsible for distributing a published manifestation.`
+1. Copy and paste the 'Definition and Scope' from the RDA Toolkit.  
+
+***
+
+For example: `<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]` 
+
+becomes `<a name="4.203.2.1">4.203.2.1</a> A nomen that is a name of an agent who is responsible for distributing a published manifestation.`
+
+***
 
 ## Editing the 'General Rule' or '[Name of Entity]' Section and beyond.
 From here on out-- the structure of the instructions will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as the work moves forward: 

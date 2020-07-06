@@ -28,7 +28,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of entity featured on the page`
 
-`permalink: docs/chaptername/Name-of-entity-featured-on-the-page/`
+`permalink: docs/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B** chapter name should be lowercase
 
 `sidebar:`
 
@@ -45,7 +45,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of distributor`
 
-`permalink: docs/ppdm/Name-of-distributor/`
+`permalink: docs/ppdm/Name-of-distributor/` **N.B** chapter name should be lowercase
 
 `sidebar:`
 
@@ -97,6 +97,36 @@ From here on out-- the structure of the instructions will vary quite a bit by en
 1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding as does [this helpful markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis.
 1. Undoubtedly, there will be situations where links need to be created between entity pages.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) to figure out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular instruction.
 1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small errors more obvious. 
+
+## Helpful tips for formatting examples and comments
+
+At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR.  However, this section should give some guidance on how to go about entering them.
+
+1. Examples should be preceded and followed by tick-backs to format them as code in a Courier Font.
+1. Examples need to be preceded by a blank line in Markdown so they will show up on their own line on the webpage.
+1. Examples should be preceded by the word "Example" followed by a colon.
+1. If an RDA element is named in an example, the name of the RDA element is bolded and only the first word is capitalized.
+1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be italicized
+1. Comment captions and text are enclosed in parenthesis.
+1.
+
+### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
+
+Example: `London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
+
+***
+
+Example: `Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`
+
+**Note on publication statement:** `Corrected imprint from: Pia, P. Livres de l'Enfer`
+
+***
+
+Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`
+
+(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
+
+***
 
 ## Finishing up
 Now, that the rough draft of an Entity page is completed.  There is only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!

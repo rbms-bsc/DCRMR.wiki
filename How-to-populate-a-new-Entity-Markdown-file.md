@@ -131,6 +131,7 @@ Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, C
 ## Finishing up
 Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
 
+If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the most frustrating aspects of this project.
 
 
 

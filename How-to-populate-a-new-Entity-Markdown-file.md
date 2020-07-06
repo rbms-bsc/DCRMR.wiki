@@ -57,7 +57,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 ## Editing the 'Process for Gathering Public Review Comments' Section
 1. Copy and paste the URL of the appropriate Google Document over the https://linktodgoc placeholder.  For example:
-`[Link to Google Document](https://docs.google.com/document/d/1O9sOVfoiwhI8G-E4jUzc-w3BVymnMd3ZEPdEFbc1-ww/edit#){:target="_blank"}`
+`[Link to Google Document](https://docs.google.com/document/d/1O9sOVfoiwhI8G-E4jUzc-w3BVymnMd3ZEPdEFbc1-ww/edit){:target="_blank"}`
 2. You should not have to edit the link to the Google Form.  This is the same URL across all entity documents.
 3. You should not edit anything code pertaining to the file's table of contents as this will be automatically generated.
 

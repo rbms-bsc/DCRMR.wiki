@@ -2,7 +2,7 @@
 layout: single
 type: docs
 title: Name of preliminary featured on the page
-permalink: docs/chaptername/Name-of-preliminary-featured-on-the-page/
+permalink: docs/chapter-name/Name-of-preliminary-featured-on-the-page/
 sidebar:
   nav: "docs"
 ---
@@ -20,32 +20,10 @@ Please use the comment feature in the Google Document or the Google Form linked 
 1. TOC
 {:toc}
 
-## [chapter#].[entity#].1 Element information
+## [roman#].1 [Title of preliminary section]
 
-[Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}
+<a name="[roman#].1.1">[roman#].1.1</a> [Beginning of first section preliminary text]
 
-## [chapter#].[entity#].2 Definition and scope
+## [roman#].2 [Title of preliminary section]
 
-<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]
-
-## [chapter#].[entity#].3 [General rule?  Name of Entity?  Start of instructions]
-
-<a name="[chapter#].[entity#].3.1">[chapter#].[entity#].3.1</a> 
-
-## Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
-
-Example: `London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
-
-***
-
-Example: `Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`
-
-**Note on publication statement:** `Corrected imprint from: Pia, P. Livres de l'Enfer`
-
-***
-
-Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`
-
-(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
-
-***
+<a name="[roman#].2.1">[roman#].1.1</a> [Beginning of second section preliminary text]

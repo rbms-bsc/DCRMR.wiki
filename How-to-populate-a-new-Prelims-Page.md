@@ -1,0 +1,120 @@
+# Re-write assignment related tasks
+1. Finalize comments within the Entity's corresponding Google Document from the re-write assignment [Google Drive folder](https://drive.google.com/drive/folders/1Bf-PATW_B1EjNKx6lMsnB2JQtQI-3yKr).
+1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved comments within the Google Document.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
+
+# Entity template related tasks
+1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
+1. Navigate to the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR).
+1. Click the grey "edit" button in the top right-hand corner of the Entity template sub-page.
+1. Click in the box and copy/paste the file's entire contents to your clipboard.
+
+# Create a new Markdown file within the appropriate chapter the DCRMR
+Creating a new Markdown file can be done in two ways (probably more):
+1.  Use Notepad to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub at a future point.
+1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
+
+# Name the Markdown file
+1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize ONLY the first word in the entity name 2) if the entity name has more than one word, connect the words with hyphens 3) use ".md" as a file extension (for example, "Name-of-distributor.md").
+1. Regardless of where or how the new file is created, paste the contents of the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.
+
+# Editing the new Markdown file's SAML header
+1. The Markdown file will have the following section at the top:
+
+`---`
+
+`layout: single`
+
+`type: docs`
+
+`title: Name of preliminary featured on the page`
+
+`permalink: docs/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** chapter name must be lowercase
+
+`sidebar:`
+
+`   nav: "docs"`
+
+`---`
+
+**NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the entity fits into the web-page's hierarchical structure and link the file properly.  Here is an example of this area filled out correctly which can be extrapolated from:
+`---`
+
+`layout: single`
+
+`type: docs`
+
+`title: Name of distributor`
+
+`permalink: docs/ppdm/Name-of-distributor/` **N.B.** chapter name must be lowercase
+
+`sidebar:`
+
+  `nav: "docs"`
+
+`---`
+
+# Editing the new Markdown file's contents
+
+## Editing the 'Process for Gathering Public Review Comments' Section
+1. Copy and paste the URL of the appropriate Google Document over the https://linktodgoc placeholder.  For example:
+`[Link to Google Document](https://docs.google.com/document/d/1biJnOVVuNlJ5PnVq3-saJnKg8p2HYo_aXij1aA8lcOM/edit){:target="_blank"}`
+2. You should not have to edit the link to the Google Form.  This is the same URL across all entity documents.
+3. You should not edit anything code pertaining to the file's table of contents as this will be automatically generated.
+
+## Preliminary's instructions
+1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=820222028) find the citation for your preliminary section.  Append this citation number as needed throughout the instructions while populating the DCRMR text within the preliminary Markdown files.  For example,
+`## [roman#].1 Title of preliminary` becomes `## I.1 Examples`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
+
+## Editing the 'Title of preliminary section' Section and beyond.
+From here on out-- the structure of the preliminary sections will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as the work moves forward: 
+
+1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
+1. Generally, group the instructions into logical sections.  It is helpful to look at previously published DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.   
+1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!
+1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding for examples included within the text as does [this helpful markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis as needed and described there.
+1. Undoubtedly, there will be situations where links need to be created between pages of the DCRMR.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) to figure out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular section or instruction.
+1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious. 
+1. It is best practice to submit your change as a pull request rather than changing the master branch. 
+1. After making your commit to the repo, you may get a scary email with the subject line 
+Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails yet.
+
+## Helpful tips for formatting examples and comments
+
+At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR.  However, this section should give some guidance on how to go about entering them.
+
+1. Examples should be preceded and followed by tick-backs to format them as code in a Courier Font.
+1. Examples need to be preceded by a blank line in Markdown so they will show up on their own line on the web page.
+1. Examples should be preceded by the word "Example" followed by a colon.
+1. If an RDA element is named in an example, the name of the RDA element is **bold** and only the first word is capitalized.
+1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be *italicized*.
+1. Comment captions and text are enclosed in parenthesis.
+1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.  
+
+### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
+
+Example: `London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
+
+***
+
+Example: `Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`
+
+**Note on publication statement:** `Corrected imprint from: Pia, P. Livres de l'Enfer`
+
+***
+
+Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`
+
+(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
+
+***
+
+## Finishing up
+Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
+
+If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the fun(?) parts of being a Keeper of the Text.
+
+## Update the Order of the Text spreadsheet columns and values:
+* Text Finalized?  Y
+* Transferred to GitHub? Y
+* Gdoc [link to Googledoc formatted as a hyperlink]
+* Ghub [link to GitHub formatted as a hyperlink]

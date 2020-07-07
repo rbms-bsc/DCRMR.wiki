@@ -94,9 +94,10 @@ From here on out-- the structure of the instructions will vary quite a bit by en
 1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
 1. Generally, group the instructions into logical sections.  It is helpful to look at previous DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.   
 1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!
-1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding as does [this helpful markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis.
+1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding as does [this helpful markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis.
 1. Undoubtedly, there will be situations where links need to be created between entity pages.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) to figure out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular instruction.
-1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small errors more obvious. 
+1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious. 
+1. After making your commit to the repo, you may get a scary email from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash it.  We know the theme isn't supported by GitHub Pages and simply haven't found a way to turn off the emails yet.
 
 ## Helpful tips for formatting examples and comments
 
@@ -131,20 +132,12 @@ Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, C
 ## Finishing up
 Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
 
-If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the most frustrating aspects of this project.
+If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the fun(?) parts of being a Keeper of the Text.
+
+
 
 ## Update the Order of the Text spreadsheet columns and values:
 * Text Finalized?  Y
 * Transferred to GitHub? Y
 * Gdoc [link to Googledoc formatted as a hyperlink]
 * Ghub [link to GitHub formatted as a hyperlink]
-
-
-
-
-
-
-
-
-
-

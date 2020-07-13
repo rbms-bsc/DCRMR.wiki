@@ -28,7 +28,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of preliminary featured on the page`
 
-`permalink: docs/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** chapter name must be lowercase
+`permalink: books/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** chapter name must be lowercase
 
 `sidebar:`
 
@@ -45,7 +45,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of distributor`
 
-`permalink: docs/ppdm/Name-of-distributor/` **N.B.** chapter name must be lowercase
+`permalink: books/ppdm/Scope-and-purpose/` **N.B.** chapter name must be lowercase
 
 `sidebar:`
 

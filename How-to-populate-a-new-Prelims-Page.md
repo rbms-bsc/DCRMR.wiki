@@ -43,7 +43,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `type: docs`
 
-`title: Name of distributor`
+`title: Name of Scope and purpose`
 
 `permalink: books/preface/Scope-and-purpose/` **N.B.** chapter name must be lowercase
 

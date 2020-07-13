@@ -20,7 +20,7 @@ Please use the comment feature in the Google Document or the Google Form linked 
 1. TOC
 {:toc}
 
-## I.1 Scope and purpose
+## I.1 [Title of preliminary section]
 
 <a name="I.1.1">I.1.1</a> [Beginning of first section preliminary text]
 

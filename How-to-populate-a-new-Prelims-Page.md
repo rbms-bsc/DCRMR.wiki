@@ -58,7 +58,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 ## Editing the 'Process for Gathering Public Review Comments' Section
 1. Copy and paste the URL of the appropriate Google Document over the https://linktodgoc placeholder.  For example:
 `[Link to Google Document](https://docs.google.com/document/d/1biJnOVVuNlJ5PnVq3-saJnKg8p2HYo_aXij1aA8lcOM/edit){:target="_blank"}`
-2. You should not have to edit the link to the Google Form.  This is the same URL across all entity documents.
+2. You should not have to edit the link to the Google Form.  This is the same URL across all Markdown files.
 3. You should not edit anything code pertaining to the file's table of contents as this will be automatically generated.
 
 ## Preliminary's instructions
@@ -75,8 +75,7 @@ From here on out-- the structure of the preliminary sections will vary quite a b
 1. Undoubtedly, there will be situations where links need to be created between pages of the DCRMR.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) to figure out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular section or instruction.
 1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious. 
 1. It is best practice to submit your change as a pull request rather than changing the master branch. 
-1. After making your commit to the repo, you may get a scary email with the subject line 
-Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails yet.
+1. After making your commit to the repo, you may get a scary email with the subject line "Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails yet.
 
 ## Helpful tips for formatting examples and comments
 

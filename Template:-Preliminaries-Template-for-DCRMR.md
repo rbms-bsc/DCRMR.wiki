@@ -20,9 +20,9 @@ Please use the comment feature in the Google Document or the Google Form linked 
 1. TOC
 {:toc}
 
-## [roman#].1 [Title of preliminary section]
+## I.1 Scope and purpose
 
-<a name="[roman#].1.1">[roman#].1.1</a> [Beginning of first section preliminary text]
+<a name="I.1.1">I.1.1</a> [Beginning of first section preliminary text]
 
 ## [roman#].2 [Title of preliminary section]
 

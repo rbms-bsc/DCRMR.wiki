@@ -45,7 +45,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of distributor`
 
-`permalink: books/ppdm/Scope-and-purpose/` **N.B.** chapter name must be lowercase
+`permalink: books/preface/Scope-and-purpose/` **N.B.** chapter name must be lowercase
 
 `sidebar:`
 

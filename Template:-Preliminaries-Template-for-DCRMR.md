@@ -22,7 +22,7 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 ## I.1 [Title of preliminary section]
 
-<a name="I.1.1">I.1.1</a> [Beginning of first section preliminary text]
+<a name="I.1.1">I.1.1</a> [Beginning of first section preliminary text] (see [chapter#.entity#.section#.instruction#](/DCRMR/books/chapter-name/Name-of-entity-featured-on-the-page/#chapter#.entity#.section#.instruction#)).
 
 ## [roman#].2 [Title of preliminary section]
 

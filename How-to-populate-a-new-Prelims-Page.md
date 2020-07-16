@@ -2,7 +2,7 @@
 1. Finalize comments within the Entity's corresponding Google Document from the re-write assignment [Google Drive folder](https://drive.google.com/drive/folders/1Bf-PATW_B1EjNKx6lMsnB2JQtQI-3yKr).
 1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved comments within the Google Document.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
 
-# Entity template related tasks
+# Prelims template related tasks
 1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
 1. Navigate to the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR).
 1. Click the grey "edit" button in the top right-hand corner of the Entity template sub-page.
@@ -11,11 +11,11 @@
 # Create a new Markdown file within the appropriate chapter the DCRMR
 Creating a new Markdown file can be done in two ways (probably more):
 1.  Use Notepad to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub at a future point.
-1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
+1. **RECOMMENDED** Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
 
 # Name the Markdown file
 1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize ONLY the first word in the entity name 2) if the entity name has more than one word, connect the words with hyphens 3) use ".md" as a file extension (for example, "Name-of-distributor.md").
-1. Regardless of where or how the new file is created, paste the contents of the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.
+1. Regardless of where or how the new file is created, paste the contents of the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.  You won't need the template after this step.  If you have the template open in another tab, etc, feel free to close it.
 
 # Editing the new Markdown file's SAML header
 1. The Markdown file will have the following section at the top:
@@ -69,25 +69,26 @@ Creating a new Markdown file can be done in two ways (probably more):
 From here on out-- the structure of the preliminary sections will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as the work moves forward: 
 
 1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
-1. Generally, group the instructions into logical sections.  It is helpful to look at previously published DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.   
-1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!
-1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding for examples included within the text as does [this helpful markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis as needed and described there.
-1. Undoubtedly, there will be situations where links need to be created between pages of the DCRMR.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://rbms-bsc.github.io/DCRMR/docs/DCRMR/) to figure out what the future link is supposed to be and use that for now.  Further tweaking may have to happen as pages are fully populated to add an anchor to a particular section or instruction.
-1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious. 
-1. It is best practice to submit your change as a pull request rather than changing the master branch. 
-1. After making your commit to the repo, you may get a scary email with the subject line "Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails yet.
+1. Generally, group the instructions into logical sections.  It is helpful to look at previously published DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.  Every section should start with a chapter and section number.  Every instruction (i.e. paragraph of  text) should start with a chapter, section, and instruction number.
+1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!  Be gentle with yourself.  We are just making this up as we go and many of us have never done this before.  You are in extremely good company.
+1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding for examples included within the text as does [this helpful markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis as needed and described there.  Also, *most* of the entity pages for [chapter 4](https://github.com/rbms-bsc/DCRMR/tree/master/_pages/PPDM) have been filled out. It can be helpful to squint at a [completed *.md file in the raw](https://raw.githubusercontent.com/rbms-bsc/DCRMR/master/_pages/PPDM/Parallel-name-of-distributor.md) to see what the formatting of the markdown file is supposed to look like when you are done.
+1. Undoubtedly, there will be situations where links need to be created between entity pages.  Don't worry if that entity page has been *ACTUALLY* populated yet.  The easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://github.com/rbms-bsc/DCRMR/deployments) to figure out what the future link is supposed to be and use that for now.  Further tweaking *will have to happen* as pages are fully populated to add an anchor to a particular instruction. **N.B.**  you do not include "https://rbms-bsc.github.io/" portion in your link... you'll only need the bit after that.  Note the example included here.  **CURRENT BEST PRACTICE FOR CREATING "SEE REFERENCES" AND LINKS BETWEEN INSTRUCTIONS** `(see [chapter#.entity#.section#.instruction#](/DCRMR/books/chapter-name/Name-of-entity-featured-on-the-page/#chapter#.entity#.section#.instruction#)).` becomes `(see [4.221.3.1](/DCRMR/books/ppdm/Note-on-manufacture-statement/#4.221.3.1)).` 
+1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious.  Just like MARC and ISBD punctuation the parenthesis and ending punctuation matter greatly and are easy to miss.
+1. It is best practice to submit your change as a pull request rather than changing the master branch. i really don't care what the pull request is called at this point.  i might care in the future.  Right now, it really doesn't matter.  Points are awarded for creativity.
+1. After making your commit to the repo, you may get a scary email with the subject line "Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails yet.  
 
 ## Helpful tips for formatting examples and comments
 
-At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR.  However, this section should give some guidance on how to go about entering them.
+At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR. We are following the precedent of previously published DCRM manuals extremely closely, but with some slight modifications to make the text more web accessible for screen readers (i.e. we are not relying solely on fonts to convey example information).  However, this section should give some guidance on how to go about entering them.
 
-1. Examples should be preceded and followed by tick-backs to format them as code in a Courier Font.
-1. Examples need to be preceded by a blank line in Markdown so they will show up on their own line on the web page.
+1. Examples should be preceded and followed by `tick-backs` to format them as code in a Courier Font.
+1. Examples need to be preceded and followed by a blank line in Markdown so they will show up on their own line on the web page.
 1. Examples should be preceded by the word "Example" followed by a colon.
 1. If an RDA element is named in an example, the name of the RDA element is **bold** and only the first word is capitalized.
 1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be *italicized*.
 1. Comment captions and text are enclosed in parenthesis.
-1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.  
+1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  **In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.**
+1. we fully expect these examples to be gone over again with a fine-toothed comb in the future.  
 
 ### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
 
@@ -112,8 +113,11 @@ Now, that the rough draft of an preliminary page is completed.  There are only 2
 
 If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the fun(?) parts of being a Keeper of the Text.
 
+If you have pushed your changes as a pull request, Keepers/Editor will look over the page before merging it into the master branch.
+
 ## Update the Order of the Text spreadsheet columns and values:
 * Text Finalized?  Y
 * Transferred to GitHub? Y
 * Gdoc [link to Googledoc formatted as a hyperlink]
 * Ghub [link to GitHub formatted as a hyperlink]
+* Who transferred?  Make your mark on DCRMR development history.

@@ -35,7 +35,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Glossary Letter`
 
-`permalink: glossary/Glossary-Letter/`
+`permalink: general/glossary/Letter/`
 
 `sidebar:`
 
@@ -53,7 +53,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Glossary C`
 
-`permalink: glossary/Glossary-C/`
+`permalink: general/glossary/C/`
 
 `sidebar:`
 
@@ -73,12 +73,12 @@ Creating a new Markdown file can be done in two ways (probably more):
 For example:
 
 `## **Term-in-bold.** 
-[Definition of term].  *See also in italics* **[bolded see also term](/DCRMR/glossary/Glossary-Letter/#bolded-see-also-term).**`
+[Definition of term].  *See also in italics* **[bolded see also term](/DCRMR/general/glossary/Letter/#bolded-see-also-term).**`
 
 becomes:
 
 ## **Title proper.**
-The chief title of a publication, together with any title information preceding the chief title and any alternative title.  This definition excludes parallel titles and any other title information following the chief title.  *See also* **[Chief title](/DCRMR/glossary/Glossary-C/#chief-title).**
+The chief title of a publication, together with any title information preceding the chief title and any alternative title.  This definition excludes parallel titles and any other title information following the chief title.  *See also* **[Chief title](/DCRMR/general/glossary/C/#chief-title).**
 
 ## Finishing up
 Now, that the rough draft of a Glossary page is completed.  There is only 25ish more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Glossary Page is complete!  Yeay!

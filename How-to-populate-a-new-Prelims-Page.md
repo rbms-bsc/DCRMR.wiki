@@ -37,6 +37,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 `---`
 
 **NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the entity fits into the web-page's hierarchical structure and link the file properly.  Here is an example of this area filled out correctly which can be extrapolated from:
+
 `---`
 
 `layout: single`

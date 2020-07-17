@@ -8,22 +8,26 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
 
 ## How to pages
+
 [How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
 
 [How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)
 
 [How to populate a new Entity Markdown file](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Entity-Markdown-file)
 
+[How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
+
 [How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
 
 ## Templates for DCRMR
+
 [Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Chapter-Template-for-DCRMR)
 
 [Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
 
 [Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
 
-[Preliminaries Template for DCRMR] 
+[Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
 
 ## Principles of construction
 * Use DCRM1 as our base text, making terminology updates as outlined under terminology

@@ -2,7 +2,7 @@
 layout: single
 type: docs
 title: Title of the chapter
-permalink: docs/lowercasechapterabbreviation/
+permalink: books/lowercasechapterabbreviation/
 permalink: lowercasechapterabbreviation/
 sidebar:
   nav: "docs"
@@ -11,6 +11,6 @@ sidebar:
 ## Table of Contents
 {: .no_toc }
 
-[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/docs/lowercasechapterabbreviation/Name-of-entity-featured/)
+[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/books/lowercasechapterabbreviation/Name-of-entity-featured/)
 
-[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/docs/lowercasechapterabbreviation/Name-of-entity-featured/)
+[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/books/lowercasechapterabbreviation/Name-of-entity-featured/)

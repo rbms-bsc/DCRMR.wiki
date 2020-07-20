@@ -2,7 +2,7 @@
 layout: single
 type: docs
 title: Name of preliminary featured on the page
-permalink: docs/chapter-name/Name-of-preliminary-featured-on-the-page/
+permalink: books/chapter-name/Name-of-preliminary-featured-on-the-page/
 sidebar:
   nav: "docs"
 ---

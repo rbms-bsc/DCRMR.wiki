@@ -2,7 +2,7 @@
 layout: single
 type: docs
 title: Name of entity featured on the page
-permalink: docs/chaptername/Name-of-entity-featured-on-the-page/
+permalink: books/chaptername/Name-of-entity-featured-on-the-page/
 sidebar:
   nav: "docs"
 ---

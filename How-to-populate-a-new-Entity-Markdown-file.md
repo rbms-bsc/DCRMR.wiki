@@ -14,7 +14,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
 
 # Name the Markdown file
-1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize ONLY the first word in the entity name 2) if the entity name has more than one word, connect the words with hyphens 3) use ".md" as a file extension (for example, "Name-of-distributor.md").
+1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize ONLY the first word in the entity name 2) if the entity name has more than one word, connect the words with hyphens 3) use ".md" as a file extension (for example, "Name-of-distributor.md").  N.B. It is super easy to forget the file extension in this step. The file extension has to be there in order for the file to deploy correctly in GitHub.
 1. Regardless of where or how the file is created, paste the contents of the [Entity template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.
 
 # Editing the new Markdown file's SAML header

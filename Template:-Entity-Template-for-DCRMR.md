@@ -24,7 +24,7 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 [Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}
 
-## [chapter#].[entity#].2 Definition and scope
+## [chapter#].[entity#].2 RDA definition and scope
 
 <a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]
 

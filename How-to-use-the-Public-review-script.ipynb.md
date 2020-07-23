@@ -9,7 +9,7 @@
 1. At the command prompt, type "install pip."
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
 
-# How to install pypandoc (and pymarc if you are so inclined! :) )
+# How to install pypandoc (and pymarc if you are so inclined!)
 1. Click on the triangular "play" button again, but this time, click "Open with iPython"
 1. To install [pypandoc](https://anaconda.org/anaconda/pypandoc) at the command prompt, type "conda install -c anaconda pypandoc".
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.

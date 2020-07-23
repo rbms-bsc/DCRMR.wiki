@@ -10,3 +10,6 @@
 
 You should see progress bars and a report of all the files indexed, if not stop and ask for help.
 
+Reindexed Log:
+2020-07-23 kKD
+

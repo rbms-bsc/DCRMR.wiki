@@ -26,4 +26,4 @@
 1. Double-click the 'Public-review-script.ipynb' file to open it.
 1. Replace "C:\\Path\\to\\Directory\\with\\files" with the path to the folder on your local computer containing the files.  **HINT** you can type "pwd" in a new cell to copy/paste the location saving some typing.
 1. From the Kernel menu, click "Restart & Run All".
-1. As the script runs, the output should list the '*.md' files processed and the File Explorer will show the populated "*.docx" files.
+1. As the script runs, the output should list the "*.md" files processed and the File Explorer will show the populated "*.docx" files.

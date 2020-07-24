@@ -14,7 +14,7 @@
 1. Click on the triangular "play" button again, but this time, click "Open with iPython"
 1. To install [pypandoc](https://anaconda.org/anaconda/pypandoc) at the command prompt, type "conda install -c anaconda pypandoc".
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
-1. To install [pymarc](https://gitlab.com/pymarc/pymarc) at the command prompt, type "conda install pymarc".
+1. To install [pymarc](https://gitlab.com/pymarc/pymarc) at the command prompt, type "pip install pymarc".
 1.  You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
 
 # Downloading and strategically placing the *.md files and python script
@@ -25,6 +25,9 @@
 1. In Anaconda Navigator, launch Jupyter Notebook.
 1. In Jupyter Notebook, navigate to the directory containing the "*.md" and python script files.
 1. Double-click the 'Public-review-script.ipynb' file to open it.
-1. Replace "C:\\Path\\to\\Directory\\with\\files" with the path to the folder on your local computer containing the files.  **HINT** you can type "pwd" in a new cell to copy/paste the location saving some typing.
+1. Run the top cell by hitting shift + enter.
+1. Insert a new cell, and type "pwd" to display the directory path.
+1. Replace "C:\\Path\\to\\Directory\\with\\files" with the directory path.
 1. From the Kernel menu, click "Restart & Run All".
 1. As the script runs, the output should list the "*.md" files processed and the File Explorer will show the populated "*.docx" files.
+1. Navigate to the 

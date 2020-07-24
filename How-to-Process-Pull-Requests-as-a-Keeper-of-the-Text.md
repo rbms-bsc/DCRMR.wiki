@@ -1,4 +1,4 @@
-# Beginning the review process in GitHub
+# Beginning the pull request review process in GitHub
 
 # Tips for reviewing the file (things that often go wrong)
 

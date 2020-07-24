@@ -2,10 +2,11 @@
 1. Download the [Anaconda Navigator installer](https://www.anaconda.com/products/individual) that is compatible with your operating system.  
 1. If you have a Windows machine and unsure if your architecture is 32-bit or 64-bit, right-click on "This PC" in File Explorer and select "properties."  Locate this information under "System type:"  Usually, architectures are x64-bit these days.  Mac folks, you are on your own.  IDEK.
 
-# How to install pip
+# How to install pip (it may already be installed)
 1. After Anaconda Navigator is installed, open the application from your Start menu.
 1. In the left-hand navigation pane, select "Environments."
 1. There will be a triangular "play" button next to the words "base (root)," left click this play button and click, "Open Python."
+1. At the command prompt, type "pip -V" to see if pip is already installed and its version.
 1. At the command prompt, type "install pip."
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
 

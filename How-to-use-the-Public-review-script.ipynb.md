@@ -7,7 +7,7 @@
 1. In the left-hand navigation pane, select "Environments."
 1. There will be a triangular "play" button next to the words "base (root)," left click this play button and click, "Open Python."
 1. At the command prompt, type "pip -V" to see if pip is already installed and its version.
-1. At the command prompt, type "install pip."
+1. If pip is not already installed, at the command prompt, type "install pip."
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
 
 # How to install pypandoc (and pymarc if you are so inclined!)
@@ -26,8 +26,8 @@
 1. In Jupyter Notebook, navigate to the directory containing the "*.md" and python script files.
 1. Double-click the 'Public-review-script.ipynb' file to open it.
 1. Run the top cell by hitting shift + enter.
-1. Insert a new cell, and type "pwd" to display the directory path.
+1. Insert a new cell, and type "pwd" to display the directory path and run the cell.
 1. Replace "C:\\Path\\to\\Directory\\with\\files" with the directory path.
 1. From the Kernel menu, click "Restart & Run All".
 1. As the script runs, the output should list the "*.md" files processed and the File Explorer will show the populated "*.docx" files.
-1. Navigate to the 
+1. Navigate to the folder with the *.md files.  You should see the *.docx files there as well.  same filename as *.md files but with *.docx appended to the end.

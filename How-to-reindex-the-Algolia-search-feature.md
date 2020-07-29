@@ -11,7 +11,7 @@
 You should see progress bars and a report of all the files indexed, if not stop and ask for help.
 Add the date and your initials to the log below.
 
-Reindexed Log:
+Reindexed Log:  
 2020-07-23 kKD  
 2020-07-29 kKD
 

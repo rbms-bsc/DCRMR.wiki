@@ -9,8 +9,8 @@
 1. Click in the box and copy/paste the file's entire contents to your clipboard.
 
 # Create a new Markdown file within the appropriate chapter the DCRMR
-Creating a new Markdown file can be done in two ways (probably more):
-1.  Use Notepad to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub at a future point.
+Creating a new Markdown file can be done in several ways:
+1.  Use Notepad. Notepad++, OxygenXML, or your favorite file editor to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub or copy/pasted into GitHub at a future point.
 1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
 
 # Name the Markdown file
@@ -18,6 +18,8 @@ Creating a new Markdown file can be done in two ways (probably more):
 1. Regardless of where or how the file is created, paste the contents of the [Entity template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.
 
 # Editing the new Markdown file's SAML header
+**N.B.** If you are editing the files in GitHub, it can be helpful to use the "soft wrap" feature (The default dropdown menu is set to "No wrap.  Click this to change the wrap to "Soft wrap"  This will wrap the lines on your screen
+
 1. The Markdown file will have the following section at the top:
 
 `---`
@@ -28,7 +30,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of entity featured on the page`
 
-`permalink: books/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** chapter name must be lowercase
+`permalink: books/chapter-name/Name-of-entity-featured-on-the-page/`  **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
 
 `sidebar:`
 
@@ -46,7 +48,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of distributor`
 
-`permalink: books/ppdm/Name-of-distributor/` **N.B.** chapter name must be lowercase
+`permalink: books/ppdm/Name-of-distributor/` **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
 
 `sidebar:`
 
@@ -64,8 +66,8 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 ## Editing the 'Element Information' Section
 1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) find the chapter and entity number for your entity.  Append this chapter and entity number as needed throughout the instructions while populating the DCRMR text within the entity Markdown files.  For example,
-`## [chapter#].[entity#].1 Element information` becomes `## 4.203.1 Element information`
-1. Click the link to the RDA Toolkit within the GoogleDoc and navigate to the entity within the Toolkit.  Depending on how the link was created, you may need to "clean up" the end of the URL a bit.  For example:
+`## chapter#.entity#.1 Element information` becomes `## 4.203.1 Element information`
+1. Click the link to the RDA Toolkit within the GoogleDoc and navigate to the entity within the Toolkit.  Depending on how the link was created, you may need to "clean up" the end of the URL a bit due to the RDA Toolkit's strange way of adding highlighting for searched words in the URL.  For example:
 `[Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}` becomes `[Link to RDA Toolkit](https://beta.rdatoolkit.org/Content/Index?externalId=en-US_ala-d34564b0-6a8a-384f-b966-a9638b234d89){:target="_blank"}`
 
 ## Editing the 'Definition and Scope' Section
@@ -73,11 +75,9 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 ***
 
-For example: `## [chapter#].[entity#].2 Definition and scope` 
+For example: `## chapter#.entity#.2 Definition and scope` 
 
 becomes `## 4.203.2 Definition and scope`  
-
-**N.B.:**  The square brackets here are for illustrative purposes only.  The square brackets are not retained in the section or instruction citations.
 
 ***
 
@@ -86,11 +86,9 @@ becomes `## 4.203.2 Definition and scope`
 
 ***
 
-For example: `<a name="[chapter#].[entity#].2.1">[chapter#].[entity#].2.1</a> [Definition from RDA Registry]` 
+For example: `<a name="chapter#.entity#.2.1">chapter#.entity#.2.1</a> [Definition from RDA Registry]` 
 
 becomes `<a name="4.203.2.1">4.203.2.1</a> A nomen that is a name of an agent who is responsible for distributing a published manifestation.`
-
-**N.B.:**  The square brackets here are for illustrative purposes only.  The square brackets are not retained in the section or instruction citations.
 
 ***
 
@@ -110,7 +108,7 @@ Page buildwarning" from GitHub about the theme not being supported by Github Pag
 
 At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR.  However, this section should give some guidance on how to go about entering them.
 
-1. Examples should be preceded and followed by tick-backs to format them as code in a Courier Font.
+1. Examples should be preceded and followed by back-ticks to format them as code in a Courier Font.
 1. The line with the 'Examples:' caption and the examples themselves need to be preceded and followed by a blank line in Markdown so they will show up on their own line on the webpage.
 1. Examples should be preceded by the word "Example" followed by a colon.
 1. If an RDA element is named in an example, the name of the RDA element is **bold** and only the first word is capitalized.
@@ -137,9 +135,9 @@ Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, C
 ***
 
 ## Finishing up
-Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
+Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  Remember.  Creating a pull request is very similar to saving a MARC record to the online save file in Connexion.  You and everyone else can see your work, but your work is not actually in the database yet.   You can still make changes to your work as needed.  If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
 
-If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the fun(?) parts of being a Keeper of the Text.
+There are several methods for pushing your work to GitHub.  At the bottom of the Create File screen, there is a green button to create a pull request (press the arrow to display the "Draft pull request option).  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
 
 ## Update the Order of the Text spreadsheet columns and values:
 * Text Finalized?  Y

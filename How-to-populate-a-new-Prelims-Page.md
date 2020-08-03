@@ -9,15 +9,16 @@
 1. Click in the box and copy/paste the file's entire contents to your clipboard.
 
 # Create a new Markdown file within the appropriate chapter the DCRMR
-Creating a new Markdown file can be done in two ways (probably more):
-1.  Use Notepad to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub at a future point.
-1. **RECOMMENDED** Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
+Creating a new Markdown file can be done in several ways:
+1.  Use Notepad. Notepad++, OxygenXML, or your favorite file editor to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub or copy/pasted into GitHub at a future point.
+1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
 
 # Name the Markdown file
 1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize ONLY the first word in the entity name 2) if the entity name has more than one word, connect the words with hyphens 3) use ".md" as a file extension (for example, "Name-of-distributor.md").  **N.B.** It is super easy to forget the file extension in this step.  The file extension **has** to be there in order for the file to deploy correctly in GitHub.
 1. Regardless of where or how the new file is created, paste the contents of the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.  You won't need the template after this step.  If you have the template open in another tab, etc, feel free to close it.
 
 # Editing the new Markdown file's SAML header
+N.B. If you are editing the files in GitHub, it can be helpful to use the "soft wrap" feature (The default dropdown menu is set to "No wrap. Click this to change the wrap to "Soft wrap" This will wrap the lines on your screen
 1. The Markdown file will have the following section at the top:
 
 `---`
@@ -28,7 +29,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Name of preliminary featured on the page`
 
-`permalink: books/chapter-name/Name-of-preliminary-featured-on-the-page/`  **N.B.** chapter name must be lowercase
+`permalink: books/chapter-name/Name-of-preliminary-featured-on-the-page/`   **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
 
 `sidebar:`
 
@@ -46,7 +47,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `title: Scope and purpose`
 
-`permalink: books/preface/Scope-and-purpose/` **N.B.** chapter name must be lowercase
+`permalink: books/preface/Scope-and-purpose/`  **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
 
 `sidebar:`
 
@@ -64,9 +65,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 ## Preliminary's instructions
 1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=820222028) find the citation for your preliminary section.  Append this citation number as needed throughout the instructions while populating the DCRMR text within the preliminary Markdown files.  For example,
-`## [roman#].1 Title of preliminary` becomes `## I.1 Examples`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
-
-N.B.: The square brackets here are for illustrative purposes only. The square brackets are not retained in the section or instruction citations.
+`## roman#.1 Title of preliminary` becomes `## I.1 Examples`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
 
 ## Editing the 'Title of preliminary section' Section and beyond.
 From here on out-- the structure of the preliminary sections will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as the work moves forward: 
@@ -113,11 +112,11 @@ Example: `London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, C
 ***
 
 ## Finishing up
-Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Entity is complete!  Yeay!
+Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)   No seriously, great work. Remember to commit (that is, save) your work to GitHub via a pull request. Remember. Creating a pull request is very similar to saving a MARC record to the online save file in Connexion. You and everyone else can see your work, but your work is not actually in the database yet. You can still make changes to your work as needed. If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
 
-If you have pushed your changes to the Master branch, you can double check your work by navigating to the [most recent deployment of the DCRMR website](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages), launch the most recent deployment by clicking the "View deployment" button (you may have to wait a few seconds for the list to refresh after your commit or if you are impatient like me furiously hit the F5 refresh button), use the left custom navigation pane to locate the RDA Entity you just worked on, and make sure it actually shows up.  If you get a 404 error, you can attempt to troubleshoot the information in the YAML header, or just add a comment to the [404 Github issue](https://github.com/rbms-bsc/DCRMR/issues/26) and a Keeper of the Text will help troubleshoot the issue for you.  No worries.  Figuring out why pages aren't showing up when they should be is one of the fun(?) parts of being a Keeper of the Text.
+There are several methods for pushing your work to GitHub. At the bottom of the Create File screen, there is a green button to create a pull request (press the arrow to display the "Draft pull request option). This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop. One more page is complete! Yeay!
 
-If you have pushed your changes as a pull request, Keepers/Editor will look over the page before merging it into the master branch.
+Don't sweat the numbering or worry about making a mistake.  The keepers are looking over all the files very carefully.
 
 ## Update the Order of the Text spreadsheet columns and values:
 * Text Finalized?  Y

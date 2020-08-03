@@ -2,7 +2,7 @@
 Navigate to the [list of open DCRMR repository pull requests](https://github.com/rbms-bsc/DCRMR/pulls) and click on the open pull request for an entity/prelim Markdown file that needs processing.
 1. Click on the "Files changed" tab.
 
-1. Review the contents of the Markdown file by comparing it with the GoogleDoc re-write assignment and the original DCRM(B) text.
+1. Review the contents of the Markdown file by comparing it with the GoogleDoc re-write assignment and the original DCRM(B) text.  There may be a link to this in the [Order of the Text Spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) or you may have to locate the information in the [DCRMR Google Drive re-write folder structure](https://drive.google.com/drive/folders/1ZANngAcswYKZgTLEXK6NkkuJ3ruAqVtd).
 
 # Tips for reviewing the file (things that often go wrong)
 1. Most errors will be in the YAML header.  Often, the permalink will need to be edited due to some strange reason or the other.

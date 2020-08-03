@@ -17,7 +17,11 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
 
+[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
+
 [How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
+
+[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
 
 ## Templates for DCRMR
 

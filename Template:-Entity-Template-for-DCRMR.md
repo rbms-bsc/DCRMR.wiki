@@ -22,7 +22,9 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 ## chapter#.entity#.1 Element information
 
-[Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}
+<a name="chapter#.entity#.1.1">chapter#.entity#.1.1</a> [Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}
+
+<a name="chapter#.entity#.2.1">chapter#.entity#.2.1</a> [Source of information](/DCRMR/books/chaptername/)
 
 ## chapter#.entity#.2 RDA definition and scope
 

@@ -39,14 +39,12 @@ Please use the comment feature in the Google Document or the Google Form linked 
 ## Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
 
 >Example:  
->`London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
+><CITE>London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657</CITE>
 
----
 >Example:   
->`Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`  
->Note on publication statement: `Corrected imprint from: Pia, P. Livres de l'Enfer`  
+><CITE>Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]</CITE>   
+>Note on publication statement: <CITE>Corrected imprint from: Pia, P. Livres de l'Enfer</CITE>
 
----
->Example: 
->`London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`  
+>Example:  
+><CITE>London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]</CITE>  
 >(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)

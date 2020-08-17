@@ -6,7 +6,7 @@ With that being said, have fun! :)
 
 # Glossary Re-write assignment related tasks
 
-1. Compare definitions between DCRM Manuals and finalize any changes needed to the terms, definitions, and references from the re-write assignment [Google Drive folder]
+1. Compare definitions between DCRM Manuals and finalize any changes needed to the terms, definitions, and references from the [re-write assignment](https://docs.google.com/document/d/1UPA_KQew1o-OLlzNX6HIgF7-yVNC3HWWmbCqgEoi6iU/edit).
 1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved issues within the Glossary.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
 
 # Glossary Page template related tasks

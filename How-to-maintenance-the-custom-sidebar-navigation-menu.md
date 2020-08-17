@@ -28,19 +28,19 @@ This is an example of a correctly formatted navigation.yml file
 
       - title: "Entity number one"
 
-        url: /books/chapter-of-DCRMR/Entity-number-one/
+        url: /chapter-of-DCRMR/Entity-number-one/
 
       - title: "Entity number two"
 
-        url: /books/chapter-of-DCRMR/Entity-number-two/
+        url: /chapter-of-DCRMR/Entity-number-two/
 
       - title: "Entity number three"
 
-        url: /books/chapter-of-DCRMR/Entity-number-three/
+        url: /chapter-of-DCRMR/Entity-number-three/
 
       - title: "Entity number four"
 
-        url: /books/chapter-of-DCRMR/Entity-number-four/`
+        url: /chapter-of-DCRMR/Entity-number-four/`
 
 This is an excerpt from the navigation.yml file
 
@@ -52,14 +52,10 @@ This is an excerpt from the navigation.yml file
 
       - title: "Title of manifestation"
 
-        url: /books/title/Title-of-manifestation/
+        url: /title/Title-of-manifestation/
 
       - title: "Title proper"
 
-        url: /books/title/Title-proper/
+        url: /title/Title-proper/
 
       - title: "Parallel title proper"`
-
-
-
-

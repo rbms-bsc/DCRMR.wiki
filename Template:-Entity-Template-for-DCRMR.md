@@ -24,7 +24,7 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 <a name="chapter#.entity#.1.1">chapter#.entity#.1.1</a> [Link to RDA Toolkit](https://linktotoolkit){:target="_blank"}
 
-<a name="chapter#.entity#.1.2">chapter#.entity#.2.1</a> [Source of information](/DCRMR/books/chaptername/)
+<a name="chapter#.entity#.1.2">chapter#.entity#.1.2</a> [Source of information](/DCRMR/books/chaptername/)
 
 ## chapter#.entity#.2 RDA definition and scope
 

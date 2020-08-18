@@ -9,6 +9,8 @@
 
 # Succession planning
 
+Succession planning is closely related to Term
+
 Kee
 
 # Account access

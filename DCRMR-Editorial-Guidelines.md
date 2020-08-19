@@ -1,38 +1,3 @@
-# Welcome to the DCRMR Editorial Guidelines Wiki
-
-This page contains guidance for the RBMS RDA Editorial Group for the development of the DCRMR text and website.
-
-## Table of Contents
-[DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
-
-[Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
-
-## How to pages
-
-[How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
-
-[How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)
-
-[How to populate a new Entity Markdown file](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Entity-Markdown-file)
-
-[How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
-
-[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
-
-[How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
-
-[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
-
-## Templates for DCRMR
-
-[Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Chapter-Template-for-DCRMR)
-
-[Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
-
-[Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
-
-[Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
-
 ## Principles of construction
 * Use DCRMB4 (not yet published) as our base text, making terminology updates as outlined under terminology
 * Do not attempt to mirror the style of post-3R RDA. 

@@ -123,3 +123,8 @@ Don't sweat the numbering or worry about making a mistake.  The keepers are look
 * Gdoc [link to Googledoc formatted as a hyperlink]
 * Ghub [link to GitHub formatted as a hyperlink]
 * Who transferred?  Make your mark on DCRMR development history.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

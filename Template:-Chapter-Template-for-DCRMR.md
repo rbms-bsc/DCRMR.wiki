@@ -22,3 +22,8 @@ sidebar:
 [Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
 
 [Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

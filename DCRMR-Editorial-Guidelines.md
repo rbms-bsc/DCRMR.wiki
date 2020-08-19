@@ -101,3 +101,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 * Title of manifestation instructions and corresponding policy statement should apply to all title-related elements (does not apply to statement of responsibility). Instructions and policy statements applying only to, e.g., title proper should be mapped to title proper.
 * Every record should have a title proper
 * A devised title is a title proper.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

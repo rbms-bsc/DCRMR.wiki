@@ -14,3 +14,8 @@ Succession planning is closely related to Term
 Kee
 
 # Account access
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

@@ -3,17 +3,24 @@
 This page contains guidance for the RBMS RDA Editorial Group for the development of the DCRMR text and website.
 
 ## Table of Contents
+
+## Editorial guidance
+
 [DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
 
 [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines)
 
 [Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
 
-[Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
+## Glossary work
 
 [Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary)
 
+## Keeper resources
+
 [Roles, succession planning, and account access](https://github.com/rbms-bsc/DCRMR/wiki/Roles,-Succession-planning,-and-account-access)
+
+[Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 
 ## How to pages
 

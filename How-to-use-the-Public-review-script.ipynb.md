@@ -31,3 +31,8 @@
 1. From the Kernel menu, click "Restart & Run All".
 1. As the script runs, the output should list the "*.md" files processed and the File Explorer will show the populated "*.docx" files.
 1. Navigate to the folder with the *.md files.  You should see the *.docx files there as well.  same filename as *.md files but with *.docx appended to the end.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

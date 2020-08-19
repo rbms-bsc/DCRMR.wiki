@@ -9,3 +9,8 @@ Amy Tims and kalan Knudsen Davis, co-Keepers of the Text
 Aug. 8, 2020
 
 * When creating the markdown files, we discussed whether to use character references and character entities for characters that have a meaning in markdown, that are often reserved in other markup formats, or that we thought may cause problems across display; examples include the ampersand, the asterisk, and the dagger. Ultimately, we decided not to with few exceptions. (For example, the dagger in Transcription is coded as &amp;#8224;.) 
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

@@ -16,3 +16,7 @@ Reindexed Log:
 2020-07-29 kKD  
 2020-08-07 ALT
 
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

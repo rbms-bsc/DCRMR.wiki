@@ -18,3 +18,8 @@ The chief title of a publication, together with any title information preceding 
 
 ## **Term-in-bold.** 
 [Definition of term].  *See also in italics* **[bolded see also term](/DCRMR/general/glossary/Letter/#bolded-see-also-term).**
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

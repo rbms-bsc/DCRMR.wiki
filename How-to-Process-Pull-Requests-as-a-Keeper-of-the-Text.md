@@ -38,3 +38,8 @@ View the page in the most [recent website deployment](https://github.com/rbms-bs
 * Make sure all relevant instructions were transfered successfully (i.e. we didn't accidentally skip or omit anything)
 * Create a crosswalk mapping from DCRM(B) to DCRMR for those deeply familiar with the original text
 * Have a handy reference list for when we tackle the index.  The idea being we can use the DCRM(B) to DCRMR as a key to rework the index with the new citations without having to rewrite the entire index from scratch.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

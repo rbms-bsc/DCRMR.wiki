@@ -1,13 +1,11 @@
-## BEFORE YOU BEGIN (please read this section carefully)
+# Scope and purpose
 
-Before creating a new Glossary Page, consider if there is any economy to be had by combining certain letters of the Alphabet together (for example XYZ) or unnecessary glossary pages that may be due to no entries for that letter.  These decisions will have considerable impact on the linking between individual terms and should be thought out completely and thoroughly ahead of time.  Any expansion or contractions of Glossary Letter pages could mean significant amounts of rework and relinking of terms for previously drafted portions of glossary text.  When making the decision to combine pages (or not) consider foremost, these factors: the ease of use by a user of the text, conservation of clicks, logical organization of information, and extreme length of pages for users to navigate through.  It's a balance and i doubt there is a "right" answer.  You've hereby been warned, please don't give the Keepers of the text (or yourselves) extra work by having everyone reformat a bunch of links unnecessarily. :)  Find something that works for you, be flexible, and try to stick with whatever it is you decided.
+This DCRMR Wiki page outlines steps for:
+*  the creation of glossary pages
+* instructions on how to use the [glossary template](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
+* extra guidance on glossary formatting.
 
-With that being said, have fun! :) 
-
-# Glossary Re-write assignment related tasks
-
-1. Compare definitions between DCRM Manuals and finalize any changes needed to the terms, definitions, and references from the [re-write assignment](https://docs.google.com/document/d/1UPA_KQew1o-OLlzNX6HIgF7-yVNC3HWWmbCqgEoi6iU/edit).
-1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved issues within the Glossary.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
+*See* [Preparing the glossary] for all glossary editorial guidelines and the [Glossary comparison] for further instructions.
 
 # Glossary Page template related tasks
 1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
@@ -79,6 +77,3 @@ becomes:
 
 ## **Title proper.**
 The chief title of a publication, together with any title information preceding the chief title and any alternative title.  This definition excludes parallel titles and any other title information following the chief title.  *See also* **[Chief title](/DCRMR/glossary/C/#chief-title).**
-
-## Finishing up
-Now, that the rough draft of a Glossary page is completed.  There is only 25ish more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop.  One more Glossary Page is complete!  Yeay!

@@ -1,28 +1,34 @@
-Table of Contents
-DCRM Editorial Guidelines and Errata
+# Welcome to the DCRMR Editorial Guidelines Wiki
 
-Integrity of the DCRM text
+This page contains guidance for the RBMS RDA Editorial Group for the development of the DCRMR text and website.
 
-How to pages
-How to maintenance the custom sidebar navigation menu
+## Table of Contents
+[DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
 
-How to populate a new Glossary page
+[Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
 
-How to populate a new Entity Markdown file
+## How to pages
 
-How to populate a new Prelims page
+[How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
 
-How to process pull requests as a Keeper of the Text
+[How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)
 
-How to reindex the Algolia search feature
+[How to populate a new Entity Markdown file](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Entity-Markdown-file)
 
-How to use the Public review script.ipynb
+[How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
 
-Templates for DCRMR
-Chapter Template for DCRMR
+[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
-Entity Template for DCRMR
+[How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
 
-Glossary Template for DCRMR
+[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
 
-Preliminaries Template for DCRMR
+## Templates for DCRMR
+
+[Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Chapter-Template-for-DCRMR)
+
+[Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
+
+[Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
+
+[Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)

@@ -1,11 +1,11 @@
 # Scope and purpose
 
 This DCRMR Wiki page outlines steps for:
-*  the creation of glossary pages
+* the [creation of glossary pages](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page/_edit#create-a-new-markdown-file-within-the-appropriate-chapter-the-dcrmr)
 * instructions on how to use the [glossary template](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
-* extra guidance on glossary formatting.
+* GitHub Markdown guidance on [glossary formatting](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page/_edit#formatting-the-markdown-files-contents).
 
-*See* [Preparing the glossary] for all glossary editorial guidelines and the [Glossary comparison] for further instructions.
+*See* [Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary) for all glossary editorial guidelines and the [Glossary comparison](https://docs.google.com/document/d/1zNMFpvb7UbmXIQDYil57I4m0vm-OpO4V_O_T1hx-K8c/edit).
 
 # Glossary Page template related tasks
 1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
@@ -22,7 +22,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 1. Name the file.  The name of the file should be the name of the entity according to these conventions: 1) capitalize Glossary 2) use a hyphen to connect the capitalized letter of the alphabet the Glossary page represents.  3) use ".md" as a file extension (for example, "Glossary-L.md").
 1. Regardless of where or how the file is created, paste the contents of the [Template: Glossary Page Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR) sub-page from your clipboard to the contents of the new Markdown file.
 
-# Editing the new Markdown file's SAML header
+# Markdown file's SAML header
 1. The Markdown file will have the following section at the top:
 
 `---`
@@ -59,12 +59,11 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 `---`
 
-# Editing the new Markdown file's contents
+# Formatting the Markdown file's contents
 
-1. Work term by term in alphabetical order from the spreadsheet.
 1. The term should be bold and formatted as a heading.
 1. The term will be followed by a definition.
-1. The definition will be followed by a relationship to another entry/reference formatted in italics.
+1. The definition will be followed by a relationship to another entry/reference formatted in italics as needed.
 1. The relationship will be followed by the entry/reference.
 1. The Entry/reference will be formatted in bold and acts as a link between entries within the glossary.
 

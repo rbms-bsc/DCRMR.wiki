@@ -59,3 +59,8 @@ This is an excerpt from the navigation.yml file
         url: /title/Title-proper/
 
       - title: "Parallel title proper"`
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

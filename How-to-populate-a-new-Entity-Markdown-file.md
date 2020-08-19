@@ -157,3 +157,8 @@ There are several methods for pushing your work to GitHub.  At the bottom of the
 * Gdoc [link to Googledoc formatted as a hyperlink]
 * Ghub [link to GitHub formatted as a hyperlink]
 * who transferred to GitHub? [add your mark on DCRMR history]  
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

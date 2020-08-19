@@ -6,6 +6,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Editorial guidance
 
+[Closing GitHub issues](https://github.com/rbms-bsc/DCRMR/wiki/Closing-GitHub-issues)
+
 [DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
 
 [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines)

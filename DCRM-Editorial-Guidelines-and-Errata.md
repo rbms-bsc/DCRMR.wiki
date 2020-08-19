@@ -6,3 +6,8 @@ For conventions of formatting, wording, etc., see [General editorial conventions
 
 # Errata
 Changes needing to be made to published DCRMs are noted on the "Issues" pages.. DCRMR collaborators add to these issues as things needing changing are found. See the list in the side bar on the right.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

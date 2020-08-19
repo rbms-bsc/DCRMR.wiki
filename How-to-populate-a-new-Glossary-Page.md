@@ -7,6 +7,8 @@ This DCRMR Wiki page outlines steps for:
 
 *See* [Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary) for all glossary editorial guidelines and the [Glossary comparison](https://docs.google.com/document/d/1zNMFpvb7UbmXIQDYil57I4m0vm-OpO4V_O_T1hx-K8c/edit).
 
+Glossary pages are created and available as a [draft pull request](https://github.com/rbms-bsc/DCRMR/pull/62)
+
 # Glossary Page template related tasks
 1. Navigate to the [DCRMR Editorial guidelines wiki](https://github.com/rbms-bsc/DCRMR/wiki).
 1. Navigate to the [Template: Glossary Page Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)  sub-page.

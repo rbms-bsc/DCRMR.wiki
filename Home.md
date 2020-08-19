@@ -49,3 +49,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
 
 [Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
+
+
+|Date|Initials|Comment|
+|---|---|---|
+|2020-08-19|kkd|Created page|

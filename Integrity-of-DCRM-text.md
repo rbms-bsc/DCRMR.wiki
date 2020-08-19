@@ -21,3 +21,8 @@ A Steering Group member will create a page for the topic on the publicly-visible
 Editorial issues and changes will be handled within the steering group and posted (publicly) to this Editorial Guidelines Wiki
 
 The Steering Group will bring substantive issues to DCRM-L for community discussion before sending a formal recommendation to the BSC for a vote. 
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

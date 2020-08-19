@@ -69,8 +69,8 @@ Creating a new Markdown file can be done in two ways (probably more):
 
 For example:
 
-`## **Term-in-bold.** 
-[Definition of term].  *See also in italics* **[bolded see also term](/DCRMR/glossary/Letter/#bolded-see-also-term).**`
+`## **Term in bold.** 
+[Definition of term].  *See also* **[bolded see also term](/DCRMR/glossary/Letter/#bolded-see-also-term).**`
 
 becomes:
 

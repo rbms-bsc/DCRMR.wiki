@@ -48,3 +48,8 @@ Please use the comment feature in the Google Document or the Google Form linked 
 >Example:  
 ><CITE>London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]</CITE>  
 >(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-08-19 |kkd |Created version history |

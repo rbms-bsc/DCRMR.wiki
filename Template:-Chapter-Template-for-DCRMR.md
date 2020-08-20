@@ -16,6 +16,12 @@ sidebar:
 
 <a name="chapter#.02.1">chapter#.02.1</a> The sources of information for the all [chapter name] elements blah blah blah 
 
+## chapter#.03 Form and order of information [for only chapters where "Form and order of information" are the same across all elements.  Otherwise this may be more appropriate to include on individual element pages]
+
+<a name="chapter#.03.1">chapter#.03.1</a> 
+
+<a name="chapter#.02.1">chapter#.02.1</a> Transcribe blah infomation.... blah blah blah
+
 ## Table of Contents
 {: .no_toc }
 
@@ -27,3 +33,4 @@ sidebar:
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+| 2020-08-20 |kkd |Created version history |

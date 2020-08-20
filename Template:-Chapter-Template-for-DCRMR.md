@@ -20,8 +20,6 @@ sidebar:
 
 <a name="chapter#.03.1">chapter#.03.1</a> 
 
-<a name="chapter#.02.1">chapter#.02.1</a> Transcribe blah infomation.... blah blah blah
-
 ## Table of Contents
 {: .no_toc }
 
@@ -33,4 +31,4 @@ sidebar:
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
-| 2020-08-20 |kkd |Created version history |
+| 2020-08-20 |kkd |Updated to include form and order sections |

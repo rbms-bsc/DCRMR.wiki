@@ -44,7 +44,13 @@
 * Provisional: pull in comment from example with source information
 * In examples with multiple values (e.g., illustrative content), follow RDA-style and put each value on a different line
 * Provisionally record only the element itself; if necessary for clarity, add adjacent elements, using ISBD punctuation. [Added Feb. 18, 2020]
-
+* Example: EXAMPLES FORMATTING
+Example:
+&lt;CITE&gt; Second edition &lt;/CITE&gt;
+  >|EDITION STATEMENT |<CITE>Second edition</CITE>|  
+>|NOTE ON EXTENT OF ITEM |<CITE>Library's copy imperfect: v. 2 wanting; a previous owner has supplied v. 2 from the 3rd ed. to create a made-up set</CITE>|  
+>|COMMENT |<CITE>The first of two descriptions associated with the made-up set</CITE>|
+* CITATION FORMATTING
 
 
 * Descriptive Cataloging of Rare Materials (Books), published 2007 with 3rd printing 2011 -- DCRM(B)

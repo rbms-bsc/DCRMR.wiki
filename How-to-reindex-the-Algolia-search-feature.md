@@ -14,7 +14,8 @@ Add the date and your initials to the log below.
 Reindexed Log:  
 2020-07-23 kKD  
 2020-07-29 kKD  
-2020-08-07 ALT
+2020-08-07 ALT  
+2020-08-24 kKD
 
 ## Version history
 | Date | Initials | Comment |

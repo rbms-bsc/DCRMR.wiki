@@ -27,7 +27,7 @@
  
 * Retain punctuation that constitutes part of the spelling of a word; modernize archaic forms of punctuation
 * Retain square brackets and ellipses if judged important; required note 
-* In DCRMB4, there are several instructions that state if it is too numerous to exhaustively list all values of an elements that you can omit some using the mark omission, and then give the option that the omitted values can be transcribed, in a note, if considered important.  Omit these note options from DCRMR rewrite, under the rationale that for well formed data if the information is considered important is should be recorded in the element proper.
+* In DCRMB4, there are several instructions that state if it is too numerous to exhaustively list all values of an elements that you can omit some using the mark of omission, and then give the option that the omitted values can be transcribed, in a note, if considered important.  Omit these note options from DCRMR rewrite, under the rationale that for well formed data if the information is considered important is should be recorded in the element proper.
 * Example parallel titles of series (DCRMB4 6C2). Optionally, if it is considered that the parallel series titles are too numerous to list exhaustively, and that some may be omitted without significant loss of identification, omit parallel series titles after the first using the mark of omission. 
 * Retain instructions regarding order of elements and transposing elements; will revisit at later date. [Feb. 18, 2020]
 
@@ -44,14 +44,15 @@
 * Provisional: pull in comment from example with source information
 * In examples with multiple values (e.g., illustrative content), follow RDA-style and put each value on a different line
 * Provisionally record only the element itself; if necessary for clarity, add adjacent elements, using ISBD punctuation. [Added Feb. 18, 2020]
-* Example: EXAMPLES FORMATTING
-Example:
-&lt;CITE&gt; Second edition &lt;/CITE&gt;
-  >|EDITION STATEMENT |<CITE>Second edition</CITE>|  
->|NOTE ON EXTENT OF ITEM |<CITE>Library's copy imperfect: v. 2 wanting; a previous owner has supplied v. 2 from the 3rd ed. to create a made-up set</CITE>|  
->|COMMENT |<CITE>The first of two descriptions associated with the made-up set</CITE>|
-* CITATION FORMATTING
-
+* How to format an example:  
+`>Example:  `   
+`><CITE>Example text</CITE>`  
+* How to format an example with multiple elements and/or notes:  
+`>Example:  `  
+`>ElementName1: <CITE>Element1 text</CITE>  `  
+`>ElementName2: <CITE>Element2 text</CITE>  `  
+`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  `  
+`>(*Source of information reads*: text.)`
 
 * Descriptive Cataloging of Rare Materials (Books), published 2007 with 3rd printing 2011 -- DCRM(B)
 * Descriptive Cataloging of Rare Materials, suite covering six formats, published 2007-2018 -- DCRM1
@@ -77,3 +78,4 @@ Example:
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+| 2020-08-27 |alt |Added example encoding |

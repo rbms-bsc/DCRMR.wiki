@@ -8,17 +8,13 @@ sidebar:
   nav: "docs"
 ---
 
-## chapter#.01 Prescribed punctuation
+## chapter#.01 Sources of information [for only chapters where the sources of information are the same across all elements.  Otherwise this may be more appropriate to include on individual element pages]
 
-<a name="chapter#.01.1">chapter#.01.1</a> Prescribed punctuation for the [chapter name] elements are found in [0.3.8](/DCRMR/general-rules/Prescribed-punctuation/#0.3.X)
+<a name="chapter#.01.1">chapter#.01.1</a> The sources of information for the all [chapter name] elements blah blah blah 
 
-## chapter#.02 Sources of information [for only chapters where the sources of information are the same across all elements.  Otherwise this may be more appropriate to include on individual element pages]
+## chapter#.02 Form and order of information [for only chapters where "Form and order of information" are the same across all elements.  Otherwise this may be more appropriate to include on individual element pages]
 
-<a name="chapter#.02.1">chapter#.02.1</a> The sources of information for the all [chapter name] elements blah blah blah 
-
-## chapter#.03 Form and order of information [for only chapters where "Form and order of information" are the same across all elements.  Otherwise this may be more appropriate to include on individual element pages]
-
-<a name="chapter#.03.1">chapter#.03.1</a> 
+<a name="chapter#.02.1">chapter#.02.1</a> 
 
 ## Table of Contents
 {: .no_toc }

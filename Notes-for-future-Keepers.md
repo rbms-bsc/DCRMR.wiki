@@ -15,6 +15,7 @@ Unicode for brevigraphs, contractions, and other special characters:
 `&#8224;` -- &#8224; daggar  
 `&#42845;` -- &#42845; [rum]  
 `&#8266;` -- &#8266; Tironian sign  
+`&#255;` -- &#255; 
 
 
 

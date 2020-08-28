@@ -19,9 +19,9 @@ sidebar:
 ## Table of Contents
 {: .no_toc }
 
-[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
+[Chapter [chapter#].[entity#] Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
 
-[Chapter [chapter#].[entity#]. Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
+[Chapter [chapter#].[entity#] Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
 
 ## Version history
 | Date | Initials | Comment |

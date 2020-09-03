@@ -106,45 +106,45 @@ Page buildwarning" from GitHub about the theme not being supported by Github Pag
 
 ## Helpful tips for formatting examples and comments
 
-At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR.  However, this section should give some guidance on how to go about entering them.
+At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR. We are following the precedent of previously published DCRM manuals extremely closely, but with some slight modifications to make the text more web accessible for screen readers (i.e. we are not relying solely on fonts to convey example information).  However, this section should give some guidance on how to go about entering them. (Updated Sept. 3, 2020)
 
-1. Examples should be preceded and followed by back-ticks to format them as code in a Courier Font.
-1. The line with the 'Examples:' caption and the examples themselves need to be preceded and followed by a blank line in Markdown so they will show up on their own line on the webpage.
-1. Examples should be preceded by the word "Example" followed by a colon.
-1. If an RDA element is named in an example, the name of the RDA element is **bold** and only the first word is capitalized.
-1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be *italicized*.
-1. Comment captions and text are enclosed in parenthesis.
-1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.  
+The mark-up for examples formatting is:
 
-## Helpful tips for formatting examples and comments
+`>Example:  `
 
-At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR. We are following the precedent of previously published DCRM manuals extremely closely, but with some slight modifications to make the text more web accessible for screen readers (i.e. we are not relying solely on fonts to convey example information).  However, this section should give some guidance on how to go about entering them.
+`><CITE>Example text</CITE>  `
 
-1. Start all examples with a ">" to format as blockquotes.
-1. The alpha/numeric strings in examples should be preceded and followed by `tick-backs` to format them in Courier Font.
-1. The line with the 'Examples:' caption and the examples themselves need to be followed by two spaces "  " This is a Github Markdown line break.
-1. Multiple examples in a row should be separated by a horizontal rule.
-1. Examples should be preceded by the word "Example" followed by a colon.
-1. If an RDA element is named in an example, only the first word is capitalized.
-1. If a comment is included on an example, the word "Comment" is followed by a colon.  Both should be *italicized*.
-1. Comment captions and comment text are enclosed in parenthesis.
-1. When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  **In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.**
-1. we fully expect these examples to be gone over again with a fine-toothed comb in the future.  
+If there are multiple elements in the example, use labels with the element name. Enclose comments and other notes in parentheses, italicizing the text label.
+
+`>Example:  `
+
+`>Element1 name: <CITE>Element text</CITE>`
+
+`>Element2 name: <CITE>Element text</CITE>`
+
+`>(*Comment*: comment text)  `
+
+`>(*Source of information reads*: text text text)`
+
+The `>` formats the example as a blockquote
+The `<CITE>` tags format the text of the example via CSS
+The asterisks put "Comment", "Source of information reads", and other parenthetical text labels in italics.
+
+Notes: 
+* Use 2 spaces after each line in the examples block; this creates the linebreak.
+* Examples should be preceded by the word "Example" followed by a colon.
+* If an RDA element is named in an example, only the first word is capitalized.
+* When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  **In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.**
+* We fully expect these examples to be gone over again with a fine-toothed comb in the future.  
 
 ### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
 
 >Example:  
->`London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`  
+>Place of publication: <CITE>London</CITE>  
+>Publisher's name: <CITE>printed for George Eversden, at the Mayden-head in St. Pauls-Church yard</CITE>
+>Date of publication: <CITE>1657</CITE>  
 
----
->Example:  
->`Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`  
->Note on publication statement: `Corrected imprint from: Pia, P. Livres de l'Enfer`  
-
----
->Example:  
->`London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`  
->(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)  
+[On the website, the CSS for the `<CITE>` tags means that the text won't be in italics there.]
 
 ## Finishing up
 Now, that the rough draft of an Entity page is completed.  There are only 100 more to go! ;)  No seriously, great work.  Remember to commit (that is, save) your work to GitHub via a pull request.  Remember.  Creating a pull request is very similar to saving a MARC record to the online save file in Connexion.  You and everyone else can see your work, but your work is not actually in the database yet.   You can still make changes to your work as needed.  If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
@@ -162,3 +162,4 @@ There are several methods for pushing your work to GitHub.  At the bottom of the
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+| 2020-09-03 |alt | Updated Examples |

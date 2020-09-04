@@ -23,6 +23,10 @@ sidebar:
 
 [Chapter [chapter#].[entity#] Name of entity featured](/DCRMR/lowercasechapterabbreviation/Name-of-entity-featured/)
 
+## Examples formatting
+
+See 'Style' section on [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines).
+
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|

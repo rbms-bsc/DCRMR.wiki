@@ -26,24 +26,26 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 ## roman#.2 [Title of preliminary section]
 
-<a name="roman#.2.1">roman#.2.1</a> [Beginning of second section preliminary text with reference to another INCOMPLETE page via a see reference] (see [chapter#.entity#.X.X](/DCRMR/chapter-name/Name-of-entity-featured-on-the-page/#chapter#.entity#.X.X)). This is so we can search the string "X.X" in the documentation and update them as more and more pages come online in the future.
+<a name="roman#.2.1">roman#.2.1</a> [Text of instruction with reference to another **INCOMPLETE** page via a see reference]  (see [chapter#.entity#.X.X](/DCRMR/chapter-name/Name-of-entity-featured-on-the-page/#chapter#.entity#.X.X)).  
 
-## Examples formatting
+This is so we can search the string "X.X" using the [website's search engine](https://rbms-bsc.github.io/DCRMR/Search/) in the documentation and update the incomplete references as pages are transferred to GitHub.
 
+## Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
+See also the 'style' section of the [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines#style).
+
+How to format an example:
 >Example:  
->`London : printed for George Eversden, at the Mayden-head in St. Pauls-Church yard, 1657`
+><CITE>Example text</CITE>
 
----
->Example:   
->`Sadopolis : Chez Justin Valcourt ... à l'enseigne de la Vertumalheureuse, an 0000 [i.e. Brussels : Jules Gay, 1866]`  
->Note on publication statement: `Corrected imprint from: Pia, P. Livres de l'Enfer`  
-
----
->Example: 
->`London : publish’d Feby. 27th. 1799 by J. Harris, Sweetings Alley, Cornhill, [February 27, 1799]`  
->(*Comment:* The date of publication has not been transposed because it is a grammatically inseparable element)
+How to format an example with multiple elements and/or notes:
+>Example:  
+>ElementName1: <CITE>Element1 text</CITE>  
+>ElementName2: <CITE>Element2 text</CITE>  
+>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  
+>(*Source of information reads*: text.)
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+| 2020-09-04 |kkd |Updated examples|

@@ -33,3 +33,4 @@ See 'Style' section on [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/
 | 2020-08-19 |kkd |Created version history |
 | 2020-08-20 |kkd |Updated to include form and order sections |
 | 2020-08-28 | kkd | Updated to remove prescribed punct. section |
+|2020-09-04 |kkd| added examples formatting DCRMR Guidelines link|

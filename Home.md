@@ -14,6 +14,10 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
 
+[Style sheet - full](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full))
+
+[Style sheet - quick reference](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference))
+
 ## Glossary work
 
 [Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary)
@@ -55,3 +59,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |---|---|---|
 |2020-08-19|kkd|Created page|
 |2020-09-02|kkd|updated links|
+|2020-09-08|alt|added style sheets|

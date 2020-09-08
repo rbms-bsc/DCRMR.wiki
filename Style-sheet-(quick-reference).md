@@ -1,0 +1,47 @@
+<u>Underlined text</u> is hyperlinked in DCRMR.
+
+Lorem ipsum text from lipsum.com.
+
+## Alternative rules
+**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+## Links (external)
+Follow URL (in parentheses) with {:target="_blank"}
+
+## Links (internal)
+
+Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
+
+Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
+
+## Examples
+
+`>Example:  `  
+`><CITE>Example text</CITE>`
+
+`>Example:  `  
+`>Element1 name: <CITE>Element1 text</CITE>  `  
+`>Element2 name: <CITE>Element2 text</CITE>  `  
+`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)`  
+`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)`
+
+## Lists
+
+`Etiam non ipsum vel erat:`  
+`* Element 1`  
+`* Element 2`  
+`* Element 3`  
+
+`Aenean gravida dolor urna:`  
+`* controlled term 1`  
+`* controlled term 2`  
+`* controlled term 3`  
+
+## Optional rules
+
+*Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-09-08 | alt | Created page |

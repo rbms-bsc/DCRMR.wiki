@@ -38,22 +38,13 @@ Please use the comment feature in the Google Document or the Google Form linked 
 
 This is so we can search the string "X.X" using the [website's search engine](https://rbms-bsc.github.io/DCRMR/Search/) in the documentation and update the incomplete references as pages are transferred to GitHub.
 
-## Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
-See also the 'style' section of the [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines#style).
+## Formatting examples and comments
 
-How to format an example:
->Example:  
-><CITE>Example text</CITE>
-
-How to format an example with multiple elements and/or notes:
->Example:  
->ElementName1: <CITE>Element1 text</CITE>  
->ElementName2: <CITE>Element2 text</CITE>  
->(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  
->(*Source of information reads*: text.)
+Examples formatting is at [Style sheet (full)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)) (which includes Markdown and several examples); a quick reference is at [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference)).
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd | Created version history |
 | 2020-09-04| kkd | Updated examples |
+|2020-09-08|alt|Edited examples; point to Style sheet|

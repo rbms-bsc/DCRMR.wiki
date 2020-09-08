@@ -32,28 +32,18 @@
 * Retain instructions regarding order of elements and transposing elements; will revisit at later date. [Feb. 18, 2020]
 
 ## Style 
+
+For formatting, including examples, see [Style sheet (full)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)) (which includes Markdown and several examples) or [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference)).
+
 * Capitalize Policy Statements when part of the title RBMS Policy Statements. Leave uncapitalized otherwise "these policy statements”
 * Highlight (future) links. Highlight links that link to another place in DCRMR in blue; highlight external links (e.g., to an RDA Vocabulary Encoding Scheme) in red.
 * When referring to an element, use the name of the element; don’t precede the element with the name of the RDA entity. Add a link to the element in the Beta Toolkit following the element name. (Link is for our reference at this moment, versus the final text)
-* Example: title of manifestation link NOT Manifestation: title of manifestation
-*  For the working documents, include the entity level in the document title of the gdoc.
+* Example: Title of manifestation link NOT Manifestation: title of manifestation
+* For the working documents, include the entity level in the document title of the gdoc.
 * All groups should put examples in rewrite
 * Examples should be taken from Policy Statements
 * Take unlabelled and DCRMB4 examples
-* Format examples as in DCRMB4: examples are indented; font is Courier.
 * Provisional: pull in comment from example with source information
-* In examples with multiple values (e.g., illustrative content), follow RDA-style and put each value on a different line
-* Provisionally record only the element itself; if necessary for clarity, add adjacent elements, using ISBD punctuation. [Added Feb. 18, 2020]
-* How to format an example:  
-`>Example:  `   
-`><CITE>Example text</CITE>`  
-* How to format an example with multiple elements and/or notes:  
-`>Example:  `  
-`>ElementName1: <CITE>Element1 text</CITE>  `  
-`>ElementName2: <CITE>Element2 text</CITE>  `  
-`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  `  
-`>(*Source of information reads*: text.)`
-
 * Descriptive Cataloging of Rare Materials (Books), published 2007 with 3rd printing 2011 -- DCRM(B)
 * Descriptive Cataloging of Rare Materials, suite covering six formats, published 2007-2018 -- DCRM1
 * RDA: Resource Description and Access, originally approved 2013 (pre-3R revision) -- pre-3R RDA
@@ -79,3 +69,4 @@
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
 | 2020-08-27 |alt |Added example encoding |
+|2020-09-09|alt|Added link to style sheet|

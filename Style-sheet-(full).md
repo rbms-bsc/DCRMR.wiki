@@ -1,0 +1,153 @@
+The scope of this style sheet is limited to formatting and encoding. It does not include preferred terminology, which is in the DCRMR Editorial Guidelines.
+
+A quick reference is on the Wiki page: [Style sheet (quick reference)]XXXX.
+
+<u>Underlined</u> text indicates hyperlinked text in DCRMR
+
+Lorem ipsum text from lipsum.com.
+
+## Alternative rules
+
+Alternative rules are introduced by “Alternative rule”, formatted in bold and followed by a period. The period is not in bold.
+
+DCRMR text:  
+**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Markdown:  
+`**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
+
+## Links (all)
+
+Do not add a space between the text to be hyperlinked (in square brackets) and the URL (in parenthesis).
+
+Markdown:  
+`[Text to be hyperlinked](URL)`
+
+### Links (external)
+
+External links are formatted so they open in a new tab; this is done by following the link with {:target="_blank"}
+
+DCRMR text:  
+If nonnormalized transcription is considered important, follow <u>RDA Guidelines on basic transcription</u> and consistently apply it throughout the resource description
+
+Markdown:  
+`If nonnormalized transcription is considered important, follow [RDA Guidelines on basic transcription](https://beta.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-fd2213e6-ae72-3e6f-8f0a-be3fc0e8d728){:target="_blank"} and consistently apply it throughout the resource description.`
+
+### Links (internal)
+
+Most internal links to other sections of DCRMR will be to other elements or instructions. Treat links to prefatory pages, introductory pages, or the appendices like elements in terms of capitalization and punctuation.
+
+In-text references to other elements vary in form. Below are some general guidelines followed by examples from the DCRMR text. 
+
+Capitalize element names and hyperlink to element pages; do not precede element names with the RDA entity. 
+
+Place punctuation outside of the hyperlink.
+
+DCRMR text:  
+<u>Element name</u>
+
+Markdown:  
+`[Element name](/DCRMR/chapter-name/Element-name)`
+
+After instructing that information be recorded in another element, add a parenthetical see reference to the element instruction at the end of the sentence.
+
+DCRMR text:  
+Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
+
+Markdown:  
+`Lorem ipsum dolor sit amet [Element name](/DCRMR/chapter-name/Element-name) consectetur adipiscing elit (see [X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
+
+If making a parenthetical see reference to an element, include both the element name and the element instruction or start of the element instructions, separated by commas
+
+DCRMR text:  
+Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
+
+Markdown:  
+`Suspendisse ac iaculis nisi (see [Element name](/DCRMR/chapter-name/Element-name), [X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
+
+Examples of in-text element references from DCRMR:
+
+If an edition statement is a grammatically inseparable part of the <u>Title proper</u>, <u>Other title information</u>, <u>Statement of responsibility</u>, or any other transcribed element, then transcribe as part of the element to which it is integrated or linked and do not repeat it as an edition statement.
+
+If the leaves are numbered on one side but printed on both sides, record this fact in a <u>Note on extent of manifestation</u> (see <u>5.201.3.2</u>).
+
+Record the date of each volume in a note if considered important. Such a note is particularly useful when the order of manufacture does not correspond to the order of the volume numeration (see <u>Note on manufacture statement</u>, <u>4.226.8.9</u>).
+
+## Examples
+
+Prefer example text from the element only.  
+
+Wrap the element text in `<CITE>` tags; this lets us set the formatting via CSS.
+
+If multiple elements are included in the example block, prefer to place each element on a separate line and label each element.  
+
+If multiple elements are included in the example block and they must be recorded as a single statement for clarity, use ISBD punctuation and, if applicable, add a super-element label (e.g., Publication statement).
+
+Add two spaces at the end of each line; this creates the line break in GitHub Markdown. 
+
+Text that is not part of an element is enclosed in parentheses and preceded by an italicized label followed by a colon. The colon following the label is not italicized in, e.g., “*Source of information reads*:".  
+
+Markdown:  
+
+`>Example:  `  
+`><CITE>Example text</CITE>`
+
+`>Example:  `  
+`>Element1 name: <CITE>Element1 text</CITE>  `  
+`>Element2 name: <CITE>Element2 text</CITE>  `  
+`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  `  
+`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)  `  
+
+Examples of examples from DCRMR, formatted in markdown:
+
+`>Example:  `  
+`><CITE>Philadelphia printed, London reprinted</CITE>`  
+
+`>Example:  `  
+`>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `
+`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI.)`
+
+`>Example:  `  
+`><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
+`>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet.</CITE>`
+
+## Lists - bulleted (unordered)
+
+Introduce lists with a colon. 
+
+Do not use any punctuation at the end of the list item.
+
+Capitalize the the first word of each list item if they are elements; do not capitalize the first word of each list time if they are from controlled vocabularies or vocabulary encoding schemes.
+
+Markdown:
+
+`Etiam non ipsum vel erat:`  
+`* Element 1`  
+`* Element 2`  
+`* Element 3`  
+
+`Aenean gravida dolor urna:  `  
+`* controlled term 1 `  
+`* controlled term 2`  
+`* controlled term 3`  
+
+## Optional rules
+
+Optional rules and instructions are introduced by “Optionally”, formatted in italics and followed by a comma and then the text of the rule. The comma is not italicized.
+
+DCRMR text:  
+*Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+
+Markdown:  
+`*Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.`
+
+## To be determined if necessary
+
+Conditional statements (If x and y then z)
+Ordered lists (a) , b), c) or 1), 2), 3))
+
+
+## Version history
+| Date | Initials | Comment |
+| ---| ---| ---|
+| 2020-09-08 |alt |Created page |

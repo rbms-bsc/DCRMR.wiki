@@ -1,6 +1,6 @@
-The scope of this style sheet is limited to formatting and encoding. It does not include preferred terminology, which is in the DCRMR Editorial Guidelines.
+The scope of this style sheet is limited to formatting and encoding. It does not include preferred terminology, which is in the [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines#terminology)
 
-A quick reference is on the Wiki page: [Style sheet (quick reference)]XXXX.
+A quick reference is at [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference)).
 
 <u>Underlined</u> text indicates hyperlinked text in DCRMR
 

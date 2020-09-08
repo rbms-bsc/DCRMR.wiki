@@ -82,45 +82,7 @@ From here on out-- the structure of the preliminary sections will vary quite a b
 
 ## Helpful tips for formatting examples and comments
 
-At the time of writing these instructions, we do not currently have formal formatting guidelines for examples in DCRMR. We are following the precedent of previously published DCRM manuals extremely closely, but with some slight modifications to make the text more web accessible for screen readers (i.e. we are not relying solely on fonts to convey example information).  However, this section should give some guidance on how to go about entering them. (Updated Sept. 3, 2020)
-
-The mark-up for examples formatting is:
-
-`>Example:  `
-
-`><CITE>Example text</CITE>  `
-
-If there are multiple elements in the example, use labels with the element name. Enclose comments and other notes in parentheses, italicizing the text label.
-
-`>Example:  `
-
-`>Element1 name: <CITE>Element text</CITE>`
-
-`>Element2 name: <CITE>Element text</CITE>`
-
-`>(*Comment*: comment text)  `
-
-`>(*Source of information reads*: text text text)`
-
-The `>` formats the example as a blockquote
-The `<CITE>` tags format the text of the example via CSS
-The asterisks put "Comment", "Source of information reads", and other parenthetical text labels in italics.
-
-Notes: 
-* Use 2 spaces after each line in the examples block; this creates the linebreak.
-* Examples should be preceded by the word "Example" followed by a colon.
-* If an RDA element is named in an example, only the first word is capitalized.
-* When in doubt on examples formatting, take a look at a previously published DCRM manual for formatting guidance keeping in mind that precedence may have to be slightly modified in a web environment to accommodate accessibility concerns for screen readers, etc.  **In other words, don't rely on a font or color to solely convey information about the example you are trying to include in the DCRMR text.**
-* We fully expect these examples to be gone over again with a fine-toothed comb in the future.  
-
-### Example of examples, RDA entities/references in examples, and accompanying comments (very meta)
-
->Example:  
->Place of publication: <CITE>London</CITE>  
->Publisher's name: <CITE>printed for George Eversden, at the Mayden-head in St. Pauls-Church yard</CITE>
->Date of publication: <CITE>1657</CITE>  
-
-[On the website, the CSS for the `<CITE>` tags means that the text won't be in italics there.]
+Examples formatting is at [Style sheet (full)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)) (which includes Markdown and several examples); a quick reference is at [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference))
 
 ## Finishing up
 Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)   No seriously, great work. Remember to commit (that is, save) your work to GitHub via a pull request. Remember. Creating a pull request is very similar to saving a MARC record to the online save file in Connexion. You and everyone else can see your work, but your work is not actually in the database yet. You can still make changes to your work as needed. If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.

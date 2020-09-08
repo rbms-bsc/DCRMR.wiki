@@ -1,3 +1,5 @@
+The full style sheet, including instructions, examples, and Markdown, can be found at Style sheet (full).
+
 <u>Underlined text</u> is hyperlinked in DCRMR.
 
 Lorem ipsum text from lipsum.com.

@@ -1,5 +1,4 @@
-# Re-write assignment related tasks
-1. Finalize comments within the Entity's corresponding Google Document from the re-write assignment [Google Drive folder](https://drive.google.com/drive/folders/1Bf-PATW_B1EjNKx6lMsnB2JQtQI-3yKr).
+``# Re-write assignment related tasks
 1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved comments within the Google Document.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
 
 # Prelims template related tasks
@@ -73,21 +72,17 @@ From here on out-- the structure of the preliminary sections will vary quite a b
 1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
 1. Generally, group the instructions into logical sections.  It is helpful to look at previously published DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.  Every section should start with a chapter and section number.  Every instruction (i.e. paragraph of  text) should start with a chapter, section, and instruction number.
 1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!  Be gentle with yourself.  We are just making this up as we go and many of us have never done this before.  You are in extremely good company.
-1. The [Entity Template](https://github.com/rbms-bsc/DCRMR/wiki/Entity-Template-for-DCRMR/) has some helpful instructions on GitHub markdown coding for examples included within the text as does [this helpful markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  Pay particular attention to the coding for examples and bold and italics for emphasis as needed and described there.  Also, *most* of the entity pages for [chapter 4](https://github.com/rbms-bsc/DCRMR/tree/master/_pages/PPDM) have been filled out. It can be helpful to squint at a [completed *.md file in the raw](https://raw.githubusercontent.com/rbms-bsc/DCRMR/master/_pages/PPDM/Parallel-name-of-distributor.md) to see what the formatting of the markdown file is supposed to look like when you are done.
-1. Undoubtedly, there will be situations where links need to be created between pages. **CURRENT BEST PRACTICE FOR CREATING "SEE REFERENCES" AND LINKS BETWEEN INSTRUCTIONS** `(see [chapter#.entity#.section#.instruction#](/DCRMR/chapter-name/Name-of-entity-featured-on-the-page/#chapter#.entity#.section#.instruction#)).` becomes `(see [4.221.3.1](/DCRMR/ppdm/Note-on-manufacture-statement/#4.221.3.1)).`  **N.B.:**  There is no space between the [] and () portions of the link.  Adding a space there will cause the link to format incorrectly.  Also, the hashtag before the citation number (e.g. #4.221.3.1) needs to be included in the hyperlink as it indicates that the web browser to navigate directly down to that portion of the web page.
 1.  Tf the page you need to link to hasn't **ACTUALLY** been populated yet, the easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages) and the Order of the Text spreadsheet to figure out what the chapter and entity/prelim numbering is **supposed to be in the future** and use "X.X" for the as of yet unknown Section and Instruction numbering (e.g. 7.20.X.X).  The idea being that we can search the string "X.X" and find all occurrences of "X.X" in the web page as we further refine and tweak pages as they are fully populated to add an anchor to a particular instruction. 
 1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious.  Just like MARC and ISBD punctuation the parenthesis and ending punctuation matter greatly and are easy to miss.
 1. It is best practice to submit your change as a pull request rather than changing the master branch. i really don't care what the pull request is called at this point.  i might care in the future.  Right now, it really doesn't matter.  Points are awarded for creativity.
 1. After making your commit to the repo, you may get a scary email with the subject line "Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails and tweak the config yet.  
 
-## Helpful tips for formatting examples and comments
+## Helpful tips for formatting citations, examples, and comments
 
 Examples formatting is at [Style sheet (full)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)) (which includes Markdown and several examples); a quick reference is at [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference))
 
 ## Finishing up
 Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)   No seriously, great work. Remember to commit (that is, save) your work to GitHub via a pull request. Remember. Creating a pull request is very similar to saving a MARC record to the online save file in Connexion. You and everyone else can see your work, but your work is not actually in the database yet. You can still make changes to your work as needed. If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
-
-There are several methods for pushing your work to GitHub. At the bottom of the Create File screen, there is a green button to create a pull request (press the arrow to display the "Draft pull request option). This can be done by the save button at the bottom of a screen if using the GitHub create file method or by adding your file to the appropriate DCRMR chapter/file directory using GitHub Desktop. One more page is complete! Yeay!
 
 Don't sweat the numbering or worry about making a mistake.  The keepers are looking over all the files very carefully.
 
@@ -103,3 +98,4 @@ Don't sweat the numbering or worry about making a mistake.  The keepers are look
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
 | 2020-09-07 |alt |Edited examples |
+|2020-09-09|kkd|Removed citation coding in favor of Style sheet|

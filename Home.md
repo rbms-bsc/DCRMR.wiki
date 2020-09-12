@@ -30,6 +30,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## How to pages
 
+[How to change the cover art](https://github.com/rbms-bsc/DCRMR/wiki/How-to-change-the-cover-art)
+
 [How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
 
 [How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)

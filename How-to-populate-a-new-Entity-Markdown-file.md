@@ -58,12 +58,6 @@ Creating a new Markdown file can be done in several ways:
 
 # Editing the new Markdown file's contents
 
-## Editing the 'Process for Gathering Public Review Comments' Section
-1. Copy and paste the URL of the appropriate Google Document over the https://linktodgoc placeholder.  For example:
-`[Link to Google Document](https://docs.google.com/document/d/1O9sOVfoiwhI8G-E4jUzc-w3BVymnMd3ZEPdEFbc1-ww/edit){:target="_blank"}`
-2. You should not have to edit the link to the Google Form.  This is the same URL across all entity documents.
-3. You should not edit anything code pertaining to the file's table of contents as this will be automatically generated.
-
 ## Editing the 'Element Information' Section
 1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) find the chapter and entity number for your entity.  Append this chapter and entity number as needed throughout the instructions while populating the DCRMR text within the entity Markdown files.  For example,
 `## chapter#.entity#.1 Element information` becomes `## 4.203.1 Element information`

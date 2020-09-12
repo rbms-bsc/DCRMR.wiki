@@ -48,7 +48,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Templates for DCRMR
 
-[Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Chapter-Template-for-DCRMR)
+[Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
 
 [Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR)
 

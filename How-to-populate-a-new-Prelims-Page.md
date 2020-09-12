@@ -1,4 +1,4 @@
-``# Re-write assignment related tasks
+# Re-write assignment related tasks
 1. Consider opening a [Github issue](https://github.com/rbms-bsc/DCRMR/issues) for any unresolved comments within the Google Document.  In cases of ambiguity, consult with the [DCRMR Editor](mailto:dcrm.rda@gmail.com) directly.
 
 # Prelims template related tasks
@@ -55,12 +55,6 @@ N.B. If you are editing the files in GitHub, it can be helpful to use the "soft 
 `---`
 
 # Editing the new Markdown file's contents
-
-## Editing the 'Process for Gathering Public Review Comments' Section
-1. Copy and paste the URL of the appropriate Google Document over the https://linktodgoc placeholder.  For example:
-`[Link to Google Document](https://docs.google.com/document/d/1biJnOVVuNlJ5PnVq3-saJnKg8p2HYo_aXij1aA8lcOM/edit){:target="_blank"}`
-2. You should not have to edit the link to the Google Form.  This is the same URL across all Markdown files.
-3. You should not edit anything code pertaining to the file's table of contents as this will be automatically generated.
 
 ## Preliminary's instructions
 1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=820222028) find the citation for your preliminary section.  Append this citation number as needed throughout the instructions while populating the DCRMR text within the preliminary Markdown files.  For example,

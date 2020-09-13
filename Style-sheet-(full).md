@@ -16,6 +16,44 @@ DCRMR text:
 Markdown:  
 `**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
 
+## Examples
+
+Prefer example text from the element only.  
+
+Wrap the element text in `<CITE>` tags; this lets us set the formatting via CSS.
+
+If multiple elements are included in the example block, prefer to place each element on a separate line and label each element.  
+
+If multiple elements are included in the example block and they must be recorded as a single statement for clarity, use ISBD punctuation and, if applicable, add a super-element label (e.g., Publication statement).
+
+Add two spaces at the end of each line; this creates the line break in GitHub Markdown. 
+
+Text that is not part of an element is enclosed in parentheses and preceded by an italicized label followed by a colon. The colon following the label is not italicized in, e.g., “*Source of information reads*:".  
+
+Markdown:  
+
+`>Example:  `  
+`><CITE>Example text</CITE>`
+
+`>Example:  `  
+`>Element1 name: <CITE>Element1 text</CITE>  `  
+`>Element2 name: <CITE>Element2 text</CITE>  `  
+`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  `  
+`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)  `  
+
+Examples of examples from DCRMR, formatted in markdown:
+
+`>Example:  `  
+`><CITE>Philadelphia printed, London reprinted</CITE>`  
+
+`>Example:  `  
+`>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `
+`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI.)`
+
+`>Example:  `  
+`><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
+`>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet.</CITE>`
+
 ## Glossary entries
 
 Terms are formatted in bold. 
@@ -112,44 +150,6 @@ If the leaves are numbered on one side but printed on both sides, record this fa
 Record the date of each volume in a note if considered important. Such a note is particularly useful when the order of manufacture does not correspond to the order of the volume numeration (see <u>Note on manufacture statement</u>, <u>4.226.8.9</u>).
 
 For guidelines converting I or V to lowercase, or i, j, u, or v to uppercase, see <u>Letterforms I, V, i, j, u, and V</u> (<u>0.5.23.1</u>).
-
-## Examples
-
-Prefer example text from the element only.  
-
-Wrap the element text in `<CITE>` tags; this lets us set the formatting via CSS.
-
-If multiple elements are included in the example block, prefer to place each element on a separate line and label each element.  
-
-If multiple elements are included in the example block and they must be recorded as a single statement for clarity, use ISBD punctuation and, if applicable, add a super-element label (e.g., Publication statement).
-
-Add two spaces at the end of each line; this creates the line break in GitHub Markdown. 
-
-Text that is not part of an element is enclosed in parentheses and preceded by an italicized label followed by a colon. The colon following the label is not italicized in, e.g., “*Source of information reads*:".  
-
-Markdown:  
-
-`>Example:  `  
-`><CITE>Example text</CITE>`
-
-`>Example:  `  
-`>Element1 name: <CITE>Element1 text</CITE>  `  
-`>Element2 name: <CITE>Element2 text</CITE>  `  
-`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)  `  
-`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)  `  
-
-Examples of examples from DCRMR, formatted in markdown:
-
-`>Example:  `  
-`><CITE>Philadelphia printed, London reprinted</CITE>`  
-
-`>Example:  `  
-`>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `
-`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI.)`
-
-`>Example:  `  
-`><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
-`>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet.</CITE>`
 
 ## Lists - bulleted (unordered)
 

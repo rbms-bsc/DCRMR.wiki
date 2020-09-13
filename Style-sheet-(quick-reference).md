@@ -16,6 +16,8 @@ Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see 
 
 Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
 
+See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
+
 ## Examples
 
 `>Example:  `  
@@ -43,7 +45,15 @@ Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
 
 *Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
 
+## Related elements
+
+**Related element**. See:  
+* <u>Element name</u>, brief definition or explanation
+* <u>Element name</u>, brief definition or explanation
+* <u>Element name</u>, brief definition or explanation
+
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-09-08 | alt | Created page |
+| 2020-09-13| alt | additions|

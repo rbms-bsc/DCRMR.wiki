@@ -45,6 +45,8 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 
 *Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
 
+*Optional omission*: phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+
 ## Related elements
 
 **Related element**. See:  

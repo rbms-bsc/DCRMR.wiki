@@ -16,6 +16,36 @@ DCRMR text:
 Markdown:  
 `**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
 
+## Glossary entries
+
+Terms are formatted in bold. 
+
+Cross-referenced terms are formatted as links and preceded by "see" or "see also" in italics.
+
+Each term is entered as a second-level heading, using the `##`.
+
+If a term has multiple definitions, number them; do not format as list.
+
+DCRMR text:  
+**Term**.  
+Definition of term. *See also* **<u>Term 2</u>**.
+
+**Term**.  
+1. First definition of term. 2. Second definition of term. 3. Third definition of term.
+
+**Term**.  
+*See* **<u>Term 2</u>**.
+
+Markdown:  
+`## **Term**. `  
+`Definition of term. *See also* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+
+`## **Term**.  `  
+`1. First definition of term. 2. Second definition of term. 3. Third definition of term.`
+
+`## **Term in bold**.`  
+`*See* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+
 ## Links (all)
 
 Do not add a space between the text to be hyperlinked (in square brackets) and the URL (in parenthesis).

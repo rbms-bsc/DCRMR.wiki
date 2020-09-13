@@ -151,6 +151,14 @@ DCRMR text:
 Markdown:  
 `*Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.`
 
+Optionally omitted rules and instructions are introduced by "Optional omission", formatted in italics and followed by a colon and then the text of the rule. The colon is not italicized.
+
+DCRMR text:  
+*Optional omission*: phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.
+
+Markdown:  
+`*Optional omission*: phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.`
+
 ## Related elements
 
 Related elements are in the RDA Definition and Scope (X.X.2) section of an element page. It is anticipated that they will be the second thing in this section and given the number X.X.2.2.

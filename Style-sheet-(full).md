@@ -65,6 +65,14 @@ Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
 Markdown:  
 `Suspendisse ac iaculis nisi (see [Element name](/DCRMR/chapter-name/Element-name), [X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
 
+If making an in-text see reference to an element, follow the element name by the element instruction in parentheses.
+
+DCRMR text:  
+See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
+
+Markdown:  
+`See [Element name](/DCRMR/chapter-name/Element-name) ([X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)) quis ex nec arcu tempus tincidunt.`
+
 Examples of in-text element references from DCRMR:
 
 If an edition statement is a grammatically inseparable part of the <u>Title proper</u>, <u>Other title information</u>, <u>Statement of responsibility</u>, or any other transcribed element, then transcribe as part of the element to which it is integrated or linked and do not repeat it as an edition statement.
@@ -72,6 +80,8 @@ If an edition statement is a grammatically inseparable part of the <u>Title prop
 If the leaves are numbered on one side but printed on both sides, record this fact in a <u>Note on extent of manifestation</u> (see <u>5.201.3.2</u>).
 
 Record the date of each volume in a note if considered important. Such a note is particularly useful when the order of manufacture does not correspond to the order of the volume numeration (see <u>Note on manufacture statement</u>, <u>4.226.8.9</u>).
+
+For guidelines converting I or V to lowercase, or i, j, u, or v to uppercase, see <u>Letterforms I, V, i, j, u, and V</u> (<u>0.5.23.1</u>).
 
 ## Examples
 
@@ -141,6 +151,26 @@ DCRMR text:
 Markdown:  
 `*Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.`
 
+## Related elements
+
+Related elements are in the RDA Definition and Scope (X.X.2) section of an element page. It is anticipated that they will be the second thing in this section and given the number X.X.2.2.
+
+Related elements are listed as a bulleted (unordered) list. 
+
+Each element name is linked to the element page and followed by a brief explanation or definition.
+
+DCRMR text:  
+**Related element**. See:  
+* <u>Element name</u>, brief definition or explanation
+* <u>Element name</u>, brief definition or explanation
+* <u>Element name</u>, brief definition or explanation
+
+Markdown:  
+`**Related element**. See:  `   
+`* [Element name](/DCRMR/chapter-name/Element-name), brief definition or explanation`  
+`* [Element name](/DCRMR/chapter-name/Element-name), brief definition or explanation`  
+`* [Element name](/DCRMR/chapter-name/Element-name), brief definition or explanation`  
+
 ## To be determined if necessary
 
 Conditional statements (If x and y then z)
@@ -151,3 +181,4 @@ Ordered lists (a) , b), c) or 1), 2), 3))
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-09-08 |alt |Created page |
+|2020-09-13|alt|added in-text see references, related elements|

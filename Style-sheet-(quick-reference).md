@@ -7,17 +7,6 @@ Lorem ipsum text from lipsum.com.
 ## Alternative rules
 **Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-## Links (external)
-Follow URL (in parentheses) with {:target="_blank"}
-
-## Links (internal)
-
-Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
-
-Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
-
-See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
-
 ## Examples
 
 `>Example:  `  
@@ -28,6 +17,28 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 `>Element2 name: <CITE>Element2 text</CITE>  `  
 `>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)`  
 `>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)`
+
+## Glossary
+
+`## **Term**. `  
+`Definition of term. *See also* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+
+`## **Term**.  `  
+`1. First definition of term. 2. Second definition of term. 3. Third definition of term.`
+
+`## **Term in bold**.`  
+`*See* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+
+## Links (external)
+Follow URL (in parentheses) with {:target="_blank"}
+
+## Links (internal)
+
+Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
+
+Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
+
+See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 
 ## Lists
 

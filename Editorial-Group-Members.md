@@ -20,7 +20,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Ryan Hildebrand | 2020-present|
 | Elizabeth Hobart | 2018-present|
 | Francis Lapka | 2018-2020|
-| Deborah Leslie | 2018-present|
+| Deborah J. Leslie | 2018-present|
 | Michelle Mascaro | 2018-present|
 | Elizabeth O'Keefe | 2019-present|
 | Iris O'Brien | 2018-present|

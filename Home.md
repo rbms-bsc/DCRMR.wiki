@@ -28,6 +28,14 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 
+### Scripts and scary python things
+
+[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
+
+[How to use the DCRMR the book.ipynb](link goes here)
+
+[How to use the Appendix K generator.ipynb](link goes here)
+
 ## How to pages
 
 [How to change the cover art](https://github.com/rbms-bsc/DCRMR/wiki/How-to-change-the-cover-art)
@@ -43,8 +51,6 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
 [How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
-
-[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
 
 ## Templates for DCRMR
 
@@ -62,3 +68,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-08-19|kkd|Created page|
 |2020-09-02|kkd|updated links|
 |2020-09-08|alt|added style sheets|
+|2020-09-24|kkd|added instructions for new python scripts|

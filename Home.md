@@ -34,7 +34,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
 
-[How to use the Appendix K generator.ipynb](link goes here)
+[How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
 
 ## How to pages
 

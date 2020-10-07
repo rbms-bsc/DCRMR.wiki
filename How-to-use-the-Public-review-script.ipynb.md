@@ -6,7 +6,7 @@
 1. After Anaconda Navigator is installed, open the application from your Start menu.
 1. In the left-hand navigation pane, select "Environments."
 1. There will be a triangular "play" button next to the words "base (root)," left click this play button and click, "Open Python."
-1. At the command prompt, type "pip -V" to see if pip is already installed and its version.
+1. At the command prompt, type "pip -V" to see if pip is already installed and its version. **ALT note: I had to open in iPython; if I type "pip -V" in python, I'm told "name 'pip' is not defined".**
 1. If pip is not already installed, at the command prompt, type "install pip."
 1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
 

@@ -24,7 +24,7 @@ Element chapters - chapter numbers start at 1
 > 6 - Physical description  
 > 7 - Numbering of serials  
 > 8 - Series  
-> 9 - Notes  
+> 9 - Additional notes  
 > 10 - Identifiers  
 
 Appendices -- uses letters -- chapter numbering starts at A (I, V, and X are reserved for Introduction)

@@ -19,11 +19,16 @@ Unicode for brevigraphs, contractions, and other special characters:
 `&aelig;` -- &aelig;  
 `&oelig;` -- &oelig;  
 
+**ETA, Oct. 8, 2020**
+When creating the citation numbering scheme, one of the things we wanted to do was make sure there is space within the numbering and the element to integrate instructions from other manuals. 
 
+We did an experimental branch using Extent of manifestation to see what it would be like to integrate instructions and think through the process. We then used that experience to develop the citation scheme.
 
+If you'd like to see a specced out integrated text, visit [Extent of manifestion](https://github.com/rbms-bsc/DCRMR/blob/extent-integrated/_pages/Phys-desc/Extent-of-manifestation.md) in the [Extent integrated branch](https://github.com/rbms-bsc/DCRMR/tree/extent-integrated).
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
 | 2020-08-26 |alt |Started Unicode chart |
+| 2020-10-08 | alt | Added note re: specced integrated Extent of manifestation|

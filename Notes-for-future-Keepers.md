@@ -24,7 +24,23 @@ When creating the citation numbering scheme, one of the things we wanted to do w
 
 We did an experimental branch using Extent of manifestation to see what it would be like to integrate instructions and think through the process. We then used that experience to develop the citation scheme.
 
-If you'd like to see a specced out integrated text, visit [Extent of manifestion](https://github.com/rbms-bsc/DCRMR/blob/extent-integrated/_pages/Phys-desc/Extent-of-manifestation.md) in the [Extent integrated branch](https://github.com/rbms-bsc/DCRMR/tree/extent-integrated).
+If you'd like to see a specced out integrated text, visit [Extent of manifestion](https://github.com/rbms-bsc/DCRMR/blob/extent-integrated/_pages/Phys-desc/Extent-of-manifestation.md) in the [Extent integrated branch](https://github.com/rbms-bsc/DCRMR/tree/extent-integrated). Just note that this has Graphics at .4 instead of at .6, which is what's called for in the citation numbering scheme.
+
+**ETA Oct. 13, 2020**
+
+As the note above indicates, creating the citation numbering was a process. We started with an initial draft, but, based on experience and learning more about how to put the pieces together, it underwent significant revision. As a result, we find ourselves in the middle of re-numbering every citation in the entire text. 
+
+Hopefully, you never find yourself in the same situation. We can't say we recommend it, as it's incredibly time consuming. However, we're leaving you some notes should you find yourself needing to renumbering, either across large portions of the text or a single instruction.
+
+1. Remember to edit the links! DCRMR has a lot of internal links, and editing a citation number also means that all the connecting links need to be edited. 
+2. Work backwards! If you need to edit a lot of numbers (for example, you're developing an entirely new section and discover you have to adjust things), you want to prevent temporarily having two rules at the same number.
+
+Our workflow was to do this together. I (Amy) edited the 'target' file through the GitHub web interface, while kalan created a spreadsheet of old citations and corresponding new citations. A nice way to check the old/new citations is to look at Preview changes in your file prior to committing; they'll pop out. Then I committed the target file to the main branch. kalan, interacting with the repository via Github Desktop, then opened everything in Notepad++ and, using the old/new citation spreadsheet, did global find/replace to update the citations in other files, which we called auxiliary files. Then she committed her changes. Once her changes went through, we started over with the next target file. 
+
+During this process, it was important that we stayed in sync with each other, editing the target file and the all of the corresponding links, then the next target file and all of its corresponding links, as an auxiliary file might immediately become the next target file. If we'd edited separately, our commits would have clashed, and then GitHub would have squawked to us about conflicts.
+
+(Technically, one person could edit the target file and then edit the links. We did it as a joint project because it let us check each other's work and talk to another human being during a very tedious and sometimes confusing process. (It's very easy to trip yourself up.))
+
 
 ## Version history
 | Date | Initials | Comment |

@@ -24,7 +24,8 @@ Wrap the element text in `<CITE>` tags; this lets us set the formatting via CSS.
 
 If multiple elements are included in the example block, prefer to place each element on a separate line and label each element.  
 
-If multiple elements are included in the example block and they must be recorded as a single statement for clarity, use ISBD punctuation and, if applicable, add a super-element label (e.g., Publication statement).
+If multiple elements are included in the example block and they must be recorded as a single statement for clarity, use ISBD punctuation and, if applicable, add a super-element label (e.g., Publication statement). If using ISBD punctuation, add the following comment to the example:
+`(*Comment*: Example formatted with ISBD punctuation for clarity)` List the elements in the expected order; for example, Title proper followed by Note on title -- NOT Note on title followed by title proper, even if you're in the Note on title element page.
 
 Add two spaces at the end of each line; this creates the line break in GitHub Markdown. 
 
@@ -171,6 +172,21 @@ Markdown:
 `* controlled term 2`  
 `* controlled term 3`  
 
+## Lists - numbered (ordered)
+
+Introduce lists with a colon. 
+
+Do not use any punctuation at the end of the list item.
+
+Capitalize the the first word of each list item if they are elements; do not capitalize the first word of each list time if they are from controlled vocabularies or vocabulary encoding schemes.
+
+Markdown:
+
+`Etiam non ipsum vel erat:`  
+`1. Instruction 1`  
+`2. Instruction 2`  
+`3. Instruction 3`  
+
 ## Optional rules
 
 Optional rules and instructions are introduced by “Optionally”, formatted in italics and followed by a comma and then the text of the rule. The comma is not italicized.
@@ -209,10 +225,13 @@ Markdown:
 `* [Element name](/DCRMR/chapter-name/Element-name), brief definition or explanation`  
 `* [Element name](/DCRMR/chapter-name/Element-name), brief definition or explanation`  
 
-## To be determined if necessary
+## Miscellanea 
 
-Conditional statements (If x and y then z)  
-Ordered lists (a) , b), c) or 1), 2), 3))
+Conditional statements: prefer to present conditional statements (if x and y then z) and similar types of constructions (if ... or ... then; or ... or; etc.) in paragraph format instead of using line breaks.
+
+When specifying values to record in an element within the text, use quotation marks to indicate the value. For example:  
+DCRMR text:  
+If a manifestation is known to have multiple applied materials but not all can be readily identified, record "mixed materials".
 
 
 ## Version history

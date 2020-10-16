@@ -52,6 +52,11 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 `* controlled term 2`  
 `* controlled term 3`  
 
+`Mauris pellentesque ante vel vestibulum:`
+`1. Instruction 1`
+`2. Instruction 2`
+`3. Instruction 3`
+
 ## Optional rules
 
 *Optionally*, phasellus porttitor libero consectetur faucibus dapibus. Integer in elit.

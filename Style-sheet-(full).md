@@ -16,6 +16,16 @@ DCRMR text:
 Markdown:  
 `**Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.`
 
+## Emphasized text
+
+Use italics to emphasize text.
+
+DCRMR text:  
+Curabitur dictum rhoncus nunc *emphasized text* porttitor purus dapibus vitae.
+
+Markdown:  
+`Curabitur dictum rhoncus nunc *emphasized text* porttitor purus dapibus vitae.`
+
 ## Examples
 
 Prefer example text from the element only.  

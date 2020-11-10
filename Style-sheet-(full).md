@@ -249,6 +249,7 @@ Prefer "appendices" to "appendixes."
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
+|2020-11-10|eh|added 'appendices' decision|
 | 2020-09-08 |alt |Created page |
 |2020-09-13|alt|added in-text see references, related elements|
 |2020-10-10|efh|added decision on appendices|

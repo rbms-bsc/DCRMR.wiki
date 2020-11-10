@@ -19,8 +19,9 @@ Reindexed Log:
 2020-08-31 kKD  
 2020-09-03 kKD  
 2020-09-09 kKD  
-2020-09-24 kKD
-2020-09-28 kKD
+2020-09-24 kKD  
+2020-09-28 kKD  
+2020-11-10 ALT
 
 ## Version history
 | Date | Initials | Comment |

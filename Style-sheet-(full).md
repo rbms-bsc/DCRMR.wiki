@@ -243,6 +243,8 @@ When specifying values to record in an element within the text, use quotation ma
 DCRMR text:  
 If a manifestation is known to have multiple applied materials but not all can be readily identified, record "mixed materials".
 
+Prefer "appendices" to "appendixes."
+
 
 ## Version history
 | Date | Initials | Comment |

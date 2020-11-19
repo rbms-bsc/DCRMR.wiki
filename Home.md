@@ -71,3 +71,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-09-02|kkd|updated links|
 |2020-09-08|alt|added style sheets|
 |2020-09-24|kkd|added instructions for new python scripts|
+|2020-11-19|kkd|added info on new element pages|

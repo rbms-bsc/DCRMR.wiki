@@ -28,6 +28,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 
+[Keeper checklist when adding new element pages](https://github.com/rbms-bsc/DCRMR/wiki/Keeper-checklist-when-adding-new-element-pages)
+
 ### Scripts and scary python things
 
 [How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)

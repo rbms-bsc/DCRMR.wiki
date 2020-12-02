@@ -65,6 +65,29 @@ Examples of examples from DCRMR, formatted in markdown:
 `><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
 `>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet.</CITE>`
 
+In examples, we will always capitalize the first letters of the following elements:
+* Title proper
+* Alternative title
+* Parallel title proper
+* Edition
+* Place of publication, distribution, manufacture
+* Name of publisher, distributor, manufacturer (except for "publisher not identified")
+* Series title
+* Parallel title of series
+* All notes
+
+We will not capitalize the first letters of the following elements (except for proper names):
+* Other title information
+* Parallel other title information
+* Statement of responsibility (e.g., "by" instead of "By")
+* Date of publication, distribution, manufacture
+* Extent
+* Dimensions
+* Other physical details (300 $b)
+* Other title information of series
+* SoR related to series
+* Series numbering
+
 ## Glossary entries
 
 Terms are formatted in bold. 
@@ -253,3 +276,4 @@ Prefer "appendices" to "appendixes."
 | 2020-09-08 |alt |Created page |
 |2020-09-13|alt|added in-text see references, related elements|
 |2020-10-10|efh|added decision on appendices|
+|2020-12-02|efh|added decision on examples capitalization|

@@ -205,7 +205,7 @@ Markdown:
 `* controlled term 2`  
 `* controlled term 3`  
 
-## Lists - numbered (ordered)
+## Lists - alphabetized (ordered)
 
 Introduce lists with a colon. 
 
@@ -216,9 +216,9 @@ Capitalize the the first word of each list item if they are elements; do not cap
 Markdown:
 
 `Etiam non ipsum vel erat:`  
-`1. Instruction 1`  
-`2. Instruction 2`  
-`3. Instruction 3`  
+`a) Instruction 1`  
+`b) Instruction 2`  
+`c) Instruction 3`  
 
 ## Optional rules
 

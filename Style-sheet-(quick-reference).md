@@ -18,8 +18,8 @@ Use `*italics*` to emphasize text
 `>Example:  `  
 `>Element1 name: <CITE>Element1 text</CITE>  `  
 `>Element2 name: <CITE>Element2 text</CITE>  `  
-`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis.)`  
-`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu.)`
+`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis)`  
+`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu)`
 
 ## Glossary
 

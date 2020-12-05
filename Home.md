@@ -52,7 +52,9 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
-[How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
+[**depreciated 2020-12-05**How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
+
+[How to generate a sitemap and request reindexing via the Google Search Console]()
 
 ## Templates for DCRMR
 
@@ -72,3 +74,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-09-08|alt|added style sheets|
 |2020-09-24|kkd|added instructions for new python scripts|
 |2020-11-19|kkd|added info on new element pages|
+|2020-12-05|kkd|added braindump on Google reindexing|

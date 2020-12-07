@@ -54,7 +54,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [**depreciated 2020-12-05**How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
 
-[How to generate a sitemap and request reindexing via the Google Search Console]()
+[How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
 
 ## Templates for DCRMR
 

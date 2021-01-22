@@ -55,6 +55,10 @@ Within each element, the sections are numbered:
 > X.X.8 – Music  
 > X.X.9 – Cartographic  
 
+X.X.21 is used for DCRMR Elaboration on Scope; this is not used often. 
+
+X.X.25 is used for Related Elements; this is not used often.
+
 Most instructions will be in X.X.3, General rule.
 
 X.X.3 (e.g., instructions X.X.3.1, X.X.3.2, etc.) is reserved for a format-neutral General Rule.

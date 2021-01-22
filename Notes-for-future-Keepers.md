@@ -18,7 +18,7 @@ Unicode for brevigraphs, contractions, and other special characters:
 `&#255;` -- &#255;  
 `&aelig;` -- &aelig;  
 `&oelig;` -- &oelig;  
-`&#8208;` -- hyphen (used in 0.2.01.5, 0.4.38, and 0.4.62 to prevent -- from displaying as a single dash in deployment)
+`&#8208;` -- hyphen (used in 0.2.01.5, 0.4.38, 0.4.62, 1.23.33.1 to prevent -- from displaying as a single dash in deployment)
 
 **ETA, Oct. 8, 2020**
 When creating the citation numbering scheme, one of the things we wanted to do was make sure there is space within the numbering and the element to integrate instructions from other manuals. 

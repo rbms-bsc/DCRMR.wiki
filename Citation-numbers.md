@@ -46,8 +46,8 @@ Elements may be inserted as necessary, carrying the decimal further to achieve t
 Within each element, the sections are numbered:
 
 > X.X.1 – Element information  
-> X.X.2 – RDA definition and scope  
-> X.X.3 – General rule (truly format neutral)  
+> [X.X.2 – RDA definition and scope - not in current deployment due to copyright concerns; reserved for future use]
+> X.X.3 – Format-neutral  
 > X.X.4 – Text  
 > X.X.5 – Continuing resource  
 > X.X.6 – Still image  
@@ -56,6 +56,10 @@ Within each element, the sections are numbered:
 > X.X.9 – Cartographic  
 
 Most instructions will be in X.X.3, General rule.
+
+X.X.3 (e.g., instructions X.X.3.1, X.X.3.2, etc.) is reserved for a format-neutral General Rule.
+
+X.X.3_ (eg., X.X.31 with instructions X.X.31.1, X.X.31.2, etc.) is used for format-neutral rules.
 
 Text may include instructions from DCRM(B) and DCRM(S).
 
@@ -123,4 +127,5 @@ Becomes
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-09-13|alt|created page |
+{2021-01-22 | alt|tweaks in X.X.2 and X.X.3|
 

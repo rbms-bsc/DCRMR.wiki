@@ -205,13 +205,17 @@ Markdown:
 `* controlled term 2`  
 `* controlled term 3`  
 
-## Lists - alphabetized (ordered)
+## Lists - (ordered)
 
 Introduce lists with a colon. 
 
 Do not use any punctuation at the end of the list item.
 
 Capitalize the the first word of each list item if they are elements; do not capitalize the first word of each list time if they are from controlled vocabularies or vocabulary encoding schemes.
+
+Alphabetized lists preferred. However, numbered lists are sometimes appropriate to the text or necessitated by the display.
+
+When creating sub-lists, always check the display in deployment and adjust as necessary. (For example, an ordered list subordinate to an unordered list point may have to be coded as alphabetical or numeric, depending on what the display does.)
 
 Markdown:
 

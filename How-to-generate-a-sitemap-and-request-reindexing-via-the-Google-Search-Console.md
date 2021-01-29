@@ -11,11 +11,12 @@ Keepers and the DCRM RDA editor's Google account also have access to the [Google
 As the DCRMR text becomes more stable as time passes, i would say quarterly would be good.  During active development, i would say update the sitemap weekly or whenever a significant project milestone has been achieved.  Personally, i think it is best practice to run a dead link checker [(like this one)](https://www.deadlinkchecker.com/website-dead-link-checker.asp) before updating the sitemap.
 
 # How to create a new sitemap.xml and upload the new sitemap.xml to the GitHub repository
-Navigate to [xml-sitemaps.com](https://www.xml-sitemaps.com/) and type in "https://rbms-bsc.github.io/DCRMR/" follow the prompts to download the xml file to your desktop and then use Git Desktop (or Git Bash or whatever method you prefer), to replace [this file](https://github.com/rbms-bsc/DCRMR/blob/master/sitemap.xml) in the code repository.
+Navigate to [xml-sitemaps.com](https://www.xml-sitemaps.com/) and type in "https://bsc.rbms.info/" follow the prompts to download the xml file to your desktop and then use Git Desktop (or Git Bash or whatever method you prefer), to replace [this file](https://github.com/rbms-bsc/DCRMR/blob/master/sitemap.xml) in the code repository.
 
 # How to add new sitemap to the Google Search Console
-As mentioned previously, log into the [Google Search Console](https://cse.google.com/cse/) under >Index >Sitemaps and submit the location of the updated sitemap.
+As mentioned previously, log into the [Google Search Console](https://cse.google.com/cse/) under >Index >Sitemaps and submit the location of the updated sitemap.  There are two properties for DCRMR update the https://bsc.rbms.info/ one.
 
 |Date|Initials|Comment|
 |---|---|---|
 |2020-12-07|kkd|initial braindump|
+|2020-01-29|kkd|updates due to subdomain change|

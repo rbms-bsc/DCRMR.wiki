@@ -102,3 +102,12 @@ Replace images with text (review gdocs) or image (for publication) at the follow
 
 1.25.352.1 - format "Source of information reads" example text as smallcaps
 
+### Table of Contents
+
+Once all other edits are completed, insert a Table of Contents immediately before the Preface.
+
+In Word, you can automatically generate a ToC. Select References/Table of Contents/Automatic table. 
+
+After it generates, you'll need to insert a page break between the ToC add the Preface. 
+
+Then update the ToC page numbers. Select References/Update Table/Update page numbers only.

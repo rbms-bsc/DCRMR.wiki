@@ -9,7 +9,7 @@
 
 # Create a new Markdown file within the appropriate chapter the DCRMR
 Creating a new Markdown file can be done in several ways:
-1.  Use Notepad. Notepad++, OxygenXML, or your favorite file editor to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub or copy/pasted into GitHub at a future point.
+1.  Use Notepad, Notepad++, OxygenXML, or your favorite file editor to create a file on your local computer and save it with the file extension "*.md".  This file will be "pushed" to GitHub or copy/pasted into GitHub at a future point.
 1. Create a new file within the appropriate folder/chapter in the [_pages](https://github.com/rbms-bsc/DCRMR/tree/master/_pages) chapter/file directory by navigating within that folder/chapter and clicking the white "Create new file" button at the top-right corner of the screen.
 
 # Name the Markdown file
@@ -17,57 +17,23 @@ Creating a new Markdown file can be done in several ways:
 1. Regardless of where or how the new file is created, paste the contents of the [Preliminaries Template for DCRMR sub-page](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR) from your clipboard to the contents of the new Markdown file.  You won't need the template after this step.  If you have the template open in another tab, etc, feel free to close it.
 
 # Editing the new Markdown file's SAML header
-N.B. If you are editing the files in GitHub, it can be helpful to use the "soft wrap" feature (The default dropdown menu is set to "No wrap. Click this to change the wrap to "Soft wrap" This will wrap the lines on your screen
-1. The Markdown file will have the following section at the top:
+If you are editing the files in GitHub, it can be helpful to use the "soft wrap" feature (The default dropdown menu is set to "No wrap". Click this to change the wrap to "soft wrap" This will wrap the lines on your screen
 
-`---`
-
-`layout: single`
-
-`type: docs`
-
-`title: Name of preliminary featured on the page`
-
-`permalink: chapter-name/Name-of-preliminary-featured-on-the-page/`   **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
-
-`sidebar:`
-
-`   nav: "docs"`
-
-`---`
-
-**NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the entity fits into the web-page's hierarchical structure and link the file properly.  Here is an example of this area filled out correctly which can be extrapolated from:
-
-`---`
-
-`layout: single`
-
-`type: docs`
-
-`title: Scope and purpose`
-
-`permalink: preface/Scope-and-purpose/`  **N.B.** YAML header chapter names are in the Order of the Text Spreadsheet.
-
-`sidebar:`
-
-  `nav: "docs"`
-
-`---`
+The Markdown file will have a yaml section at the top.  **NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the entity fits into the web-page's hierarchical structure and link the file properly.  
 
 # Editing the new Markdown file's contents
 
 ## Preliminary's instructions
-1. Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=820222028) find the citation for your preliminary section.  Append this citation number as needed throughout the instructions while populating the DCRMR text within the preliminary Markdown files.  For example,
-`## roman#.1 Title of preliminary` becomes `## I.1 Examples`  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
+Using the [Order of text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=820222028) and the [Citation number documentation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers) find/create the citation for your preliminary section.  Append this citation number as needed throughout the instructions while populating the DCRMR text within the preliminary Markdown files.  It can be helpful to use the "find and replace all" function to change all the section headers and instruction numbering consistently.
 
 ## Editing the 'Title of preliminary section' Section and beyond.
 From here on out-- the structure of the preliminary sections will vary quite a bit by entity; therefore, it is difficult to give exacting guidance on populating the instructions.  However, this section can have important tips to remember as the work moves forward: 
 
-1. Consistently work back and forth between the Google Documents and GitHub Entity and work instruction by instruction.
+1. Consistently work back and forth between the approved editiorial Google Documents and GitHub Entity and work instruction by instruction.
 1. Generally, group the instructions into logical sections.  It is helpful to look at previously published DCRM manuals for guidance.  Remember to add section labels, anchor instructions, and add numbering as you go.  Every section should start with a chapter and section number.  Every instruction (i.e. paragraph of  text) should start with a chapter, section, and instruction number.
 1. Remember: everything is fixable!  Don't worry about messing up too much.  In order to have a final text, we gotta get through these rough initial steps.  Reach out for help if you need to!  Be gentle with yourself.  We are just making this up as we go and many of us have never done this before.  You are in extremely good company.
-1.  Tf the page you need to link to hasn't **ACTUALLY** been populated yet, the easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages) and the Order of the Text spreadsheet to figure out what the chapter and entity/prelim numbering is **supposed to be in the future** and use "X.X" for the as of yet unknown Section and Instruction numbering (e.g. 7.20.X.X).  The idea being that we can search the string "X.X" and find all occurrences of "X.X" in the web page as we further refine and tweak pages as they are fully populated to add an anchor to a particular instruction. 
-1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious.  Just like MARC and ISBD punctuation the parenthesis and ending punctuation matter greatly and are easy to miss.
+1.  If the page you need to link to hasn't **ACTUALLY** been populated yet, the easiest way to find the link to the entity is by browsing the navigation pane within the [DCRMR website's current deployment](https://github.com/rbms-bsc/DCRMR/deployments/activity_log?environment=github-pages) and the [Citation number documentation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers) to figure out what the chapter and entity/prelim numbering is **supposed to be in the future** and use "X.X" for unknown Section and Instruction numbering (e.g. 7.20.X.X).  The idea being that we can search the string "X.X" and find all occurrences of "X.X" in the web page as we further refine and tweak pages as they are fully populated to add an anchor to a particular instruction. 
+1. If the facilities are available, use a "preview mode" to look over your work before committing (that is, saving) the changes on GitHub.  Sometimes this preview mode makes small Markdown encoding errors more obvious.  Just like MARC and ISBD punctuation the parenthesis and ending punctuation matter greatly and are easy to miss.  If using a copy of the repo on your local machine, try testing the changes on the localhost.
 1. It is best practice to submit your change as a pull request rather than changing the master branch. i really don't care what the pull request is called at this point.  i might care in the future.  Right now, it really doesn't matter.  Points are awarded for creativity.
 1. After making your commit to the repo, you may get a scary email with the subject line "Page build warning" from GitHub about the theme not being supported by Github Pages.  Just ignore the email and trash the email.  We know the theme isn't supported by GitHub Pages and simply haven't had the time to turn off the emails and tweak the config yet.  
 
@@ -76,7 +42,7 @@ From here on out-- the structure of the preliminary sections will vary quite a b
 Examples formatting is at [Style sheet (full)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)) (which includes Markdown and several examples); a quick reference is at [Style sheet (quick reference)](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(quick-reference))
 
 ## Finishing up
-Now, that the rough draft of an preliminary page is completed.  There are only 20 more to go! ;)   No seriously, great work. Remember to commit (that is, save) your work to GitHub via a pull request. Remember. Creating a pull request is very similar to saving a MARC record to the online save file in Connexion. You and everyone else can see your work, but your work is not actually in the database yet. You can still make changes to your work as needed. If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
+Remember to commit (that is, save) your work to GitHub via a pull request. Remember. Creating a pull request is very similar to saving a MARC record to the online save file in Connexion. You and everyone else can see your work, but your work is not actually in the database yet. You can still make changes to your work as needed. If you would like to continue working on your file and are not ready to submit it to the Keepers of the Text, consider using a Draft Pull Request instead.
 
 Don't sweat the numbering or worry about making a mistake.  The keepers are looking over all the files very carefully.
 
@@ -93,3 +59,4 @@ Don't sweat the numbering or worry about making a mistake.  The keepers are look
 | 2020-08-19 |kkd |Created version history |
 | 2020-09-07 |alt |Edited examples |
 |2020-09-09|kkd|Removed citation coding in favor of Style sheet|
+|2021-04-13|kkd|Link updates and maintenance|

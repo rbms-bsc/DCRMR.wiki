@@ -32,7 +32,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ### Scripts and scary python things
 
-[How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
+[**depreciated 2021-04-13** How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
 
 [How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
 

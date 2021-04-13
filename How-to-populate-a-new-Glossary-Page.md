@@ -1,9 +1,9 @@
 # Scope and purpose
 
 This DCRMR Wiki page outlines steps for:
-* the [creation of glossary pages](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page/_edit#create-a-new-markdown-file-within-the-appropriate-chapter-the-dcrmr)
+* the creation of glossary pages
 * instructions on how to use the [glossary template](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
-* GitHub Markdown guidance on [glossary formatting](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page/_edit#formatting-the-markdown-files-contents).
+* GitHub Markdown guidance on [glossary formatting](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page#formatting-the-markdown-files-contents).
 
 *See* [Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary) for all glossary editorial guidelines and the [Glossary comparison](https://docs.google.com/document/d/1zNMFpvb7UbmXIQDYil57I4m0vm-OpO4V_O_T1hx-K8c/edit).
 
@@ -25,41 +25,7 @@ Creating a new Markdown file can be done in two ways (probably more):
 1. Regardless of where or how the file is created, paste the contents of the [Template: Glossary Page Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR) sub-page from your clipboard to the contents of the new Markdown file.
 
 # Markdown file's SAML header
-1. The Markdown file will have the following section at the top:
-
-`---`
-
-`layout: single`
-
-`type: docs`
-
-`title: Glossary Letter`
-
-`permalink: glossary/Letter/`
-
-`sidebar:`
-
-`   nav: "docs"`
-
-`---`
-
-**NB:** It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the glossary page fits into the web-page's hierarchical structure and link the file properly.  Here is an example of this area filled out correctly which can be extrapolated from:
-
-`---`
-
-`layout: single`
-
-`type: docs`
-
-`title: Glossary C`
-
-`permalink: glossary/C/`
-
-`sidebar:`
-
-  `nav: "docs"`
-
-`---`
+The Markdown file will have the following section at the top.   It is extremely important that this header be filled in properly and according to proper conventions for GitHub to understand where the glossary page fits into the web-page's hierarchical structure and link the file properly. 
 
 # Formatting the Markdown file's contents
 
@@ -69,17 +35,8 @@ Creating a new Markdown file can be done in two ways (probably more):
 1. The relationship will be followed by the entry/reference.
 1. The Entry/reference will be formatted in bold and acts as a link between entries within the glossary.
 
-For example:
-
-`## **Term in bold.** 
-[Definition of term].  *See also* **[bolded see also term](/DCRMR/glossary/Letter/#bolded-see-also-term).**`
-
-becomes:
-
-## **Title proper.**
-The chief title of a publication, together with any title information preceding the chief title and any alternative title.  This definition excludes parallel titles and any other title information following the chief title.  *See also* **[Chief title](/DCRMR/glossary/C/#chief-title).**
-
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+| 2021-04-13 |kkd |Update links and maintenance |

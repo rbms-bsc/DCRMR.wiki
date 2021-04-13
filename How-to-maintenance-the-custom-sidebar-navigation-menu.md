@@ -4,7 +4,7 @@ The Jekyll theme of the DCRMR website is called [Minimal Mistakes](https://githu
 
 # Setup and organization principles
 
-The custom sidebar navigation menu should always reflect [The Order of the Text](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) as according to the DCRMR Editors.  Overall, the custom sidebar navigation menu is organized by DCRMR chapter and then entity.  The Chapter is represented by a whole number.  Each Entity is represented by a decimal number allowing for expansion.  For more information and best practices, see the Editorial Guidelines wiki on DCRMR citation numbering.
+The custom sidebar navigation menu should always reflect [The Order of the Text](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) as according to the DCRMR Editors.  Overall, the custom sidebar navigation menu is organized by DCRMR chapter and then entity.  The Chapter is represented by a whole number.  Each Entity is represented by a decimal number allowing for expansion.  For more information and best practices see the [citation number documentation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers).
 
 # Maintenance of the custom sidebar navigation menu
 
@@ -22,45 +22,47 @@ This is an example of a correctly formatted navigation.yml file
 
 `  - title: "Chapter of DCRMR"
 
-    url: /chapter-of-DCRMR/
+    url: /DCRMR/chapter-of-DCRMR/
 
     children:
 
       - title: "Entity number one"
 
-        url: /chapter-of-DCRMR/Entity-number-one/
+        url: /DCRMR/chapter-of-DCRMR/Entity-number-one/
 
       - title: "Entity number two"
 
-        url: /chapter-of-DCRMR/Entity-number-two/
+        url: /DCRMR/chapter-of-DCRMR/Entity-number-two/
 
       - title: "Entity number three"
 
-        url: /chapter-of-DCRMR/Entity-number-three/
+        url: /DCRMR/chapter-of-DCRMR/Entity-number-three/
 
       - title: "Entity number four"
 
-        url: /chapter-of-DCRMR/Entity-number-four/`
+        url: /DCRMR/chapter-of-DCRMR/Entity-number-four/`
 
 This is an excerpt from the navigation.yml file
 
-`  - title: "Chapter 1. Title"
+`
+    
+    - title: "Chapter 1. Title"
 
-    url: /title/
+    url: /DCRMR/title/
 
     children:
 
       - title: "Title of manifestation"
 
-        url: /title/Title-of-manifestation/
+        url: /DCRMR/title/Title-of-manifestation/
 
       - title: "Title proper"
 
-        url: /title/Title-proper/
-
-      - title: "Parallel title proper"`
+        url: /DCRMR/title/Title-proper/
+`
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-08-19 |kkd |Created version history |
+|2021-04-13 |kkd|Update to current practice|

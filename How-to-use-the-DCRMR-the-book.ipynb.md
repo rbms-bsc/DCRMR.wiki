@@ -1,12 +1,29 @@
+# How to install Anaconda Navigator
+1. Download the [Anaconda Navigator installer](https://www.anaconda.com/products/individual) that is compatible with your operating system.  
+1. If you have a Windows machine and unsure if your architecture is 32-bit or 64-bit, right-click on "This PC" in File Explorer and select "properties."  Locate this information under "System type:"  Usually, architectures are x64-bit these days.  Refer to the official [Anaconda install docs](https://docs.anaconda.com/anaconda/install/).
+
+# How to install pip (it may already be installed)
+1. After Anaconda Navigator is installed, open the application from your Start menu.
+1. In the left-hand navigation pane, select "Environments."
+1. There will be a triangular "play" button next to the words "base (root)," left click this play button and click, "Open iPython."
+1. At the command prompt, type "pip -V" to see if pip is already installed and its version. 
+1. If pip is not already installed, at the command prompt, type "install pip."
+1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
+
+# How to install pypandoc (and pymarc if you are so inclined!)
+1. Click on the triangular "play" button, click "Open with iPython"
+1. To install [pypandoc](https://anaconda.org/anaconda/pypandoc) at the command prompt, type "conda install -c anaconda pypandoc".
+1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
+1. To install [pymarc](https://gitlab.com/pymarc/pymarc) at the command prompt, type "pip install pymarc".
+1.  You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
+
 # How to install python-docx
 
-1. Very similar to how pypandoc is installed [as described here](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb#how-to-install-pypandoc-and-pymarc-if-you-are-so-inclined).  
+1. Very similar to how pypandoc is installed [as described above].
 
 2. Make sure you have [python-docx](https://python-docx.readthedocs.io/en/latest/) installed. In Anaconda, select Environment; there's a list of libraries on the right hand side, and you can scroll down for python-docx. Alternatively, click on the triangle next to "base (root)" and select "open with iPython." At the command prompt type "pip list"; this will generate a list of your installed libraries. Scroll to see if python-docx is included. 
 
 3. If you don't have python-docx installed, at the command prompt in iPython type "pip install python-docx".
-
-4. You will also need pypandoc installed ([instructions here](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb#how-to-install-pypandoc-and-pymarc-if-you-are-so-inclined))
 
 # Downloading and strategically placing the *.md files and python script
 
@@ -30,7 +47,7 @@ Remember: the script has to reside in the same folder as the ALL of the files yo
 
 # Update the contents list so it matches the current Order of the Text.
 
-1. The script contains a list of filenames as is depicted in the current Order of the Text.  The Order of the Text changes over time.  You will want to check all the list entries to make sure all files are accounted for, the file names (including capitalization) are correct.  If the script chokes, it probably will choke because a file the script is anticipating is either missing from the folder or named incorrectly (it will whine about a package missing).  All filenames should end in '.md.docx'.
+The script contains a list of filenames as is depicted in the current Order of the Text.  The Order of the Text changes over time.  You will want to check all the list entries to make sure all files are accounted for, the file names (including capitalization) are correct.  If the script chokes, it probably will choke because a file the script is anticipating is either missing from the folder or named incorrectly (it will whine about a package missing).  All filenames should end in '.md.docx'.
 
 # How to run the script
 
@@ -43,3 +60,10 @@ Remember: the script has to reside in the same folder as the ALL of the files yo
 1. You may want to change the name of the file to include the date it was generated. 
 
 2. When you open merged.docx in Word, you may want to add a header with the date the file was generated and a footer with the page number.
+
+3. See [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/%5Bin-progress%5D-DCRMR-the-book---post-processing) for next steps.
+
+|Date|Initials|Comment|
+|---|---|---|
+|2020-08-19|kkd|Created page|
+|20212-04-13|kkd|Updated page and links; depreciated Public review script instructions and added relevant sections here |

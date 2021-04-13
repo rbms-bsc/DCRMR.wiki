@@ -26,13 +26,13 @@ Navigate to the [list of open DCRMR repository pull requests](https://github.com
 View the page in the most [recent website deployment](https://github.com/rbms-bsc/DCRMR/deployments) to guarantee the newly deployed page actually shows up and deploys as intended.  If it doesn't show up, troubleshoot the following:
 * Try a hard refresh of your browser cache of the webpage (Ctrl + F5)
 * Double-check the permalink in the YAML header, the file name, and the file extension to make sure everything was composed correctly.
-* Double-check the [navigational yaml file](https://github.com/rbms-bsc/DCRMR/blob/master/_data/navigation.yml), the appropriate chapter level file (e.g. [PPDM](https://github.com/rbms-bsc/DCRMR/blob/master/_pages/PPDM/PPDM.md), and the format level [Table of Contents](https://github.com/rbms-bsc/DCRMR/blob/master/_pages/Docs.md) to make sure the navigational links between the various pages are formatted correctly.  Annoyingly, sometimes the *.md file is following proper and correct conventions while the website itself is not.  What can i say, you get what you pay for and we are doing this work for free. :)  Mistakes happen.  GitHub versioning helps make those mistakes more forgiving.
+* Double-check the [navigational yaml file](https://github.com/rbms-bsc/DCRMR/blob/master/_data/navigation.yml) and the appropriate chapter level file (e.g. [PPDM](https://github.com/rbms-bsc/DCRMR/blob/master/_pages/PPDM/PPDM.md) to make sure the navigational links between the various pages are formatted correctly. 
 * Try to create a local version of the website on your localhost using bundle jekyll exec serve method in GitBash and then keep an eye on the GitBash error log, sometimes the errors become more obvious that way.
 
 # Spreadsheets spreadsheets spreadsheets
 1. Assuming the web page shows up as intended, add the link to the deployment of that page to the [order of the text spreadsheet](https://docs.google.com/spreadsheets/d/1nP4uJPxj6gbfWPcPusKxAqxBXbQW9HG8uoU1SxZMqq0/edit#gid=0) in the "Ghub" Link column.
 1. Annotate your paper copy of DCRM(B) with the new numbering.
-1. Add new numbering to the [Appendix K](
+1. Add new numbering to the [Appendix K](https://github.com/rbms-bsc/DCRMR/blob/master/_pages/Appendices/Appendix-k.md).
 
 ## Version history
 | Date | Initials | Comment |

@@ -36,7 +36,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
 
-[How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
+[**depreciated 2021-04-13** How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
 
 ## How to pages
 
@@ -52,7 +52,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
-[**depreciated 2020-12-05**How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
+[**depreciated 2020-12-05** How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
 
 [How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
 

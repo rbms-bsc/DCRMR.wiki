@@ -58,12 +58,12 @@ Examples of examples from DCRMR, formatted in markdown:
 `><CITE>Philadelphia printed, London reprinted</CITE>`  
 
 `>Example:  `  
-`>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `
+`>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `  
 `>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI)  `
 
 `>Example:  `  
 `><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
-`>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet</CITE>`
+`>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet</CITE>`  
 
 In examples, we will always capitalize the first letters of the following elements:
 * Title proper

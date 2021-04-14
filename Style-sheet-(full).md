@@ -44,7 +44,7 @@ Text that is not part of an element is enclosed in parentheses and preceded by a
 Markdown:  
 
 `>Example:  `  
-`><CITE>Example text</CITE>`
+`><CITE>Example text</CITE>  `
 
 `>Example:  `  
 `>Element1 name: <CITE>Element1 text</CITE>  `  
@@ -59,7 +59,7 @@ Examples of examples from DCRMR, formatted in markdown:
 
 `>Example:  `  
 `>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `
-`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI)`
+`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI)  `
 
 `>Example:  `  
 `><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  

@@ -7,6 +7,10 @@ Lorem ipsum text from lipsum.com.
 ## Alternative rules
 **Alternative rule**. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
+## Element names
+
+Always capitalize element names, including those modified for clarity (e.g., given in plural instead of singular).
+
 ## Emphasized text
 Use `*italics*` to emphasize text
 

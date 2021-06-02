@@ -12,7 +12,7 @@ Note: preliminaries and appendices that use citations follow the same format -- 
 ## Chapters (first part of citation)
 
 Preface - no numbering  
-Introduction - numbered in roman numerals  
+Introduction - chapter number is lowercase i  
 Preliminaries - chapter 0  
 Element chapters - chapter numbers start at 1  
 

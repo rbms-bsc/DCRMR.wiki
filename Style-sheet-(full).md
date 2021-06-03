@@ -20,10 +20,12 @@ Markdown:
 
 Capitalize element names. 
 
+DCRMR text:
 Nam gravida tellus nisl Note on edition statement, in condimentum tellus pulvinar lobortis.
 
 Capitalize element names that have been pluralized or otherwise altered for clarity.
 
+DCRMR text:
 Donec a pulvinar ante Statements of responsibility relating to title proper.
 
 ## Emphasized text

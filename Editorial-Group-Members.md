@@ -34,5 +34,5 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
-| 2021-07-02 |efh |Updated |
+| 2021-07-02 |efh |Updated for 2021/2022 roster |
 | 2020-09-14 |efh |Created page |

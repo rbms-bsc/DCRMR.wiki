@@ -193,7 +193,7 @@ If an edition statement is a grammatically inseparable part of the <u>Title prop
 
 If the leaves are numbered on one side but printed on both sides, record this fact in a <u>Note on extent of manifestation</u> (see <u>5.201.3.2</u>).
 
-Record the date of each volume in a note if considered important. Such a note is particularly useful when the order of manufacture does not correspond to the order of the volume numeration (see <u>Note on manufacture statement</u>, <u>4.226.8.9</u>).
+Record the date of each volume in a note if considered important. Such a note is particularly useful when the order of manufacture does not correspond to the order of the volume numeration (see <u>Note on manufacture statement, 4.226.8.9</u>).
 
 For guidelines converting I or V to lowercase, or i, j, u, or v to uppercase, see <u>Letterforms I, V, i, j, u, and V</u> (<u>0.5.23.1</u>).
 

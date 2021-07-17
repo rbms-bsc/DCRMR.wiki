@@ -174,10 +174,10 @@ Markdown:
 If making a parenthetical see reference to an element, include both the element name and the element instruction or start of the element instructions, separated by commas
 
 DCRMR text:  
-Suspendisse ac iaculis nisi (see <u>Element name</u>, <u>X.X.X.X</u>).
+Suspendisse ac iaculis nisi (see <u>Element name, X.X.X.X</u>).
 
 Markdown:  
-`Suspendisse ac iaculis nisi (see [Element name](/DCRMR/chapter-name/Element-name), [X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
+`Suspendisse ac iaculis nisi (see [Element name, X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
 
 If making an in-text see reference to an element, follow the element name by the element instruction in parentheses.
 

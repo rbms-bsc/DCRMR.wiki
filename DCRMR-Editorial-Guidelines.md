@@ -54,6 +54,18 @@ For formatting, including examples, see [Style sheet (full)](https://github.com/
 * Spell out numbers under one hundred.
 * Do not precede “if considered important” with a comma.
 
+## Preferred phrasing
+In DCRMR, prefer the following phrasing:
+
+* "In most cases" instead of "in general" or "generally"
+* "unless specifically instructed otherwise" instead of "unless instructed otherwise" or "unless instructed otherwise by specific instructions"
+* For "too numerous to list exhaustively" instructions, use this phrasing (substituting an appropriate phrase for X, e.g., "places of publication"):
+* *  <i>Optionally</i>, if the X are considered too numerous to list exhaustively and some may be omitted without significant loss of identification, all after the third may be omitted. Supply in square brackets a phrase in the language and script of the cataloging agency to convey the nature of the omitted information. Include the number of omitted X in the supplied phrase. Do not use the mark of omission.
+* Use "em dash" instead of "dash"
+* Use "be reasonably surmised" instead of "reasonably be surmised"
+* For instructions on not omitting any of the first five or six words, use this construction: "Do not omit any of the first five words (or, if the Title proper begins with an article, the first six words)"
+
+
 ## Editorial workspace
 * If editing elements of publication, manufacturer, and/or distribution, edit all three if applicable. 
 * In our instructions for Date of manifestation, keep our instructions on how to record, e.g., Julian and Old Style dates, as is. However, we’ll likely want a policy statement at Name of timespan pointing to our instructions.
@@ -70,3 +82,4 @@ For formatting, including examples, see [Style sheet (full)](https://github.com/
 | 2020-08-19 |kkd |Created version history |
 | 2020-08-27 |alt |Added example encoding |
 |2020-09-09|alt|Added link to style sheet|
+|2021-09-01|efh|Added preferred phrasing section|

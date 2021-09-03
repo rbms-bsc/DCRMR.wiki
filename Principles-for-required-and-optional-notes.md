@@ -5,7 +5,7 @@ All notes should be marked as either required (using the word "always") or optio
 * Notes relating to corrected, adjusted, or supplied information (e.g., A Londres [that is, Paris])
 * Notes relating to Romanization
 
-In most cases, notes not in these categories will not be considered required. Although catalogers and institutions may make their own decisions for local implementation, for DCRMR, we will limit required notes for several reasons:
+In most cases, notes not in these categories will not be considered required. A note may be deemed important and may typically be added to a catalog record, but may still be labeled "if considered important." Although catalogers and institutions may make their own decisions for local implementation, for DCRMR, we will limit required notes for several reasons:
 
 * We wish to encourage use of DCRMR by removing obstacles. Requiring a large number of notes would create a barrier and lead to more time-consuming cataloging.
 * Make a clear distinction between cataloging requirements and optional recommendations.

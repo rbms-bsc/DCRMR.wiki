@@ -53,6 +53,8 @@ Add two spaces at the end of each line; this creates the line break in GitHub Ma
 
 Text that is not part of an element is enclosed in parentheses and preceded by an italicized label followed by a colon. The colon following the label is not italicized in, e.g., “*Source of information reads*:".  
 
+Do not italicize book titles in examples, including in parenthetical comments.
+
 Markdown:  
 
 `>Example:  `  
@@ -283,6 +285,8 @@ DCRMR text:
 If a manifestation is known to have multiple applied materials but not all can be readily identified, record "mixed materials".
 
 Prefer "appendices" to "appendixes."
+
+Book titles: in the text, italicize book titles unless it is a link; for example, Gaskill's *A new introduction to bibliography* BUT [Descriptive Cataloging of Rare Materials (Books)](https://rbms.info/dcrm/dcrmb/). In examples, do not italicize book titles.
 
 
 ## Version history

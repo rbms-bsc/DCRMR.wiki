@@ -30,8 +30,8 @@ Donec a pulvinar ante Statements of responsibility relating to title proper.
 
 Generally, do not precede an element name with "the" unless it's followed by the word "element".
 
-DCRMR text:
-... transcribe as Element name ...
+DCRMR text:  
+... transcribe as Element name ...  
 ... in the Element name element ... 
 
 ## Emphasized text

@@ -2,7 +2,7 @@ All notes should be marked as either required (using the word "always") or optio
 
 * Notes relating to transposition
 * Notes relating to information transcribed from a source other than the title page (or series title page for series statements)
-* Notes relating to corrected, adjusted, or supplied information (e.g., A Londres [that is, Paris])
+* Notes relating to corrected, adjusted, or supplied information (e.g., "A Londres [that is, Paris]")
 * Notes relating to Romanization
 
 In most cases, notes not in these categories will not be considered required. Some notes may generally be added by catalogers as a matter of course, and still be labeled “if considered important.”  While catalogers and institutions make their own decisions for local implementation, DCRMR will limit required notes for several reasons:

@@ -7,8 +7,8 @@ All notes should be marked as either required (using the word "always") or optio
 
 In most cases, notes not in these categories will not be considered required. Some notes may generally be added by catalogers as a matter of course, and still be labeled “if considered important.”  While catalogers and institutions make their own decisions for local implementation, DCRMR will limit required notes for several reasons:
 
-* We wish to encourage use of DCRMR by removing obstacles. Requiring a large number of notes would create a barrier and lead to more time-consuming cataloging.
-* Make a clear distinction between cataloging requirements and optional recommendations.
+* We wish to encourage use of DCRMR by removing obstacles. Requiring a large number of notes would create a barrier and lead to more time-consuming cataloging
+* Make a clear distinction between cataloging requirements and optional recommendations
 * Aid in ongoing revision
 * Aid in training new catalogers
 

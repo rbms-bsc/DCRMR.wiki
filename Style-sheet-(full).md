@@ -149,11 +149,13 @@ Markdown:
 
 External links are formatted so they open in a new tab; this is done by following the link with {:target="_blank"}
 
+Links to elements or instrunctions RDA Toolkit are prefaced with "RDA Toolkit:".
+
 DCRMR text:  
-If nonnormalized transcription is considered important, follow <u>RDA Guidelines on basic transcription</u> and consistently apply it throughout the resource description
+Optionally, retain original capitalization and punctuation following <u>RDA Toolkit: RDA Guidelines on basic transcription</u> and consistently apply it throughout the resource description.
 
 Markdown:  
-`If nonnormalized transcription is considered important, follow [RDA Guidelines on basic transcription](https://beta.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-fd2213e6-ae72-3e6f-8f0a-be3fc0e8d728){:target="_blank"} and consistently apply it throughout the resource description.`
+`Optionally, retain original capitalization and punctuation following [RDA Toolkit: RDA Guidelines on basic transcription](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-fd2213e6-ae72-3e6f-8f0a-be3fc0e8d728){:target="_blank"} and consistently apply it throughout the resource description.`
 
 ### Links (internal)
 

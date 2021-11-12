@@ -26,7 +26,7 @@ TOC {:toc}
 
 ### Tables
 
-I.01.6 - Insert a new row and add headers in table of abbreviations; delete imported headers, which are in a separate table.
+i.01.6 - Insert a new row and add headers in table of abbreviations; delete imported headers, which are in a separate table.
 
 0.4.15.1 - delete Early letterforms table. For review gdocs, replace with text "[Table: see 
 0.4.15.1, Early letterforms and symbols]". For full-text PDF, replace with /DCRMR/assets/pictures/transcription/early letterforms and symbols.png.
@@ -47,31 +47,32 @@ NOTE: this allows the navigation bar and table of contents to work correctly
 Lists import incorrectly. Sometimes list items collapse into a paragraph with no line breaks; other times a "+" or "*" imported, but Word doesn't recognize it as a list; sometimes a list is converted to a numbered list that doesn't start at "1". 
 
 Check and reformat unordered lists at:
-I.01.4.1
-0.1.34.1
-0.1.35.1 (make sure numbered sub-list under "Preferred sources of information in different languages or scripts" is correct)
-0.3.1.1
-0.4.25.1 
-0.4.31.4 
-0.4.31.5 
-0.4.88.2 
-0.4.94.05
-1.21.381.1 
-6.22.31.1
-6.23.3.1
-6.27.3.1
-9.3.25.1
-9.4.25.1
+* i.01.4.1
+* 0.1.34.1
+* 0.1.35.1 (make sure numbered sub-list under "Preferred sources of information in different languages or scripts" is correct)
+* 0.3.1.1
+* 0.4.25.1 
+* 0.4.31.4 
+* 0.4.31.5 
+* 0.4.88.2 
+* 0.4.94.05
+* 1.21.381.1 
+* 6.21.4235.1
+* 6.22.31.1
+* 6.23.3.1
+* 6.27.3.1
+* 9.3.25.1
+* 9.4.25.1
 
 Convert numbered list to lettered list ("a) ... b) ... c)")
-1.21.372.1
-3.21.37.1
-3.21.37.3
-9.34.3.2
-9.45.3.2
+* 1.21.372.1
+* 3.21.37.1
+* 3.21.37.3
+* 9.34.3.2
+* 9.45.3.2
 
 Convert imported numbered list to correctly numbered list ("1) ... 2) ... 3) ...")
-9.31.3.4
+* 9.3.38.4
 
 ### Images
 

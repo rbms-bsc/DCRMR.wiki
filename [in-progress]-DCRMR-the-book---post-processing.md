@@ -22,7 +22,7 @@ Can use global find/replace:
 TOC {:toc}
 {:target="_blank"}
 
-"Contents:" at the top of each element. Often, there's also a stray number that needs to be deleted as well; I think it's an artifact of some sort of list numbering created by the conversion process. NOTE: do not use a global delete for "Contents:" -- it is wanted on Chapter pages and in some Examples.
+"Contents:" at the top of each element. Often, there's also a stray number that needs to be deleted as well; I think it's an artifact of some sort of list numbering created by the conversion process. NOTE: do not use a global delete for "Contents:" -- it is wanted on Chapter pages and in some Examples. In Appendix K, retain "DCRM Contents" and re-enter the DCRM content list.
 
 ### Tables
 

@@ -126,6 +126,9 @@ Edit smallcaps, using deployment as guide, at:
 * 0.4.24.1
 * 1.25.352.1
 
+Indent Examples
+* don't forget the transposition exemplars in Element order on chapter pages for Chapter 1 (Title), 2 (Statement of Responsibility), 3 (Edition), 5 (PPDM), and Chapter 8 (Series)
+
 ### Table of Contents
 
 Once all other edits are completed, insert a Table of Contents immediately before the Preface.

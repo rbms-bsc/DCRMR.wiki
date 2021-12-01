@@ -46,7 +46,7 @@ Elements may be inserted as necessary, carrying the decimal further to achieve t
 Within each element, the sections are numbered:
 
 > X.X.1 – Element information  
-> [X.X.2 – RDA definition and scope - not in current deployment due to copyright concerns; reserved for future use]  
+> X.X.2 – RDA definition and scope 
 > X.X.3 – Format-neutral  
 > X.X.4 – Text  
 > X.X.5 – Continuing resource  

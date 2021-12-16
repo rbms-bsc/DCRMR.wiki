@@ -296,6 +296,9 @@ Prefer "appendices" to "appendixes."
 
 Book titles: in the text, italicize book titles unless it is a link; for example, Gaskill's *A new introduction to bibliography* BUT [Descriptive Cataloging of Rare Materials (Books)](https://rbms.info/dcrm/dcrmb/). In examples, do not italicize book titles.
 
+Exceptions: preface the exception with "*Exception*:" and begin the text with a capital letter. Note that the colon is outside of the italicized text.
+`*Exception*: Donec egestas condimentum velit`
+
 
 ## Version history
 | Date | Initials | Comment |

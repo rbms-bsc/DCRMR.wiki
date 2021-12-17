@@ -26,16 +26,15 @@ TOC {:toc}
 
 ### Tables
 
-i.01.6 - Insert a new row and add headers in table of abbreviations; delete imported headers, which are in a separate table.
+i.01.6 - Bold table headers; you may have to adjust the width of the Abbreviation column
 
-0.4.15.1 - delete Early letterforms table. For review gdocs, replace with text "[Table: see 
-0.4.15.1, Early letterforms and symbols]". For full-text PDF, replace with /DCRMR/assets/pictures/transcription/early letterforms and symbols.png.
+0.4.15.1 - delete Early letterforms table. Replacement method as of Dec. 16, 2021: screencap the table in deployment and insert the images in the Word doc; you'll have to do it in small sections -- I've been doing one screencap per row. 
 
-0.4.16.1 - delete Brevigraphs table. For review gdocs, replace with text "[Table: see 0.4.16.1, Brevigraphs]". For full-text PDF, replace with /DCRMR/assets/pictures/transcription/early contractions 01.png ; /DCRMR/assets/pictures/transcription/early contractions 02.png ; /DCRMR/assets/pictures/transcriptions/early contractions 03.png.
+0.4.16.1 - delete Brevigraphs table. Replacement method as of Dec. 16, 2021: copy and paste brevigraphs table from DCRM(B)4 Word document. Once the images are replaced, this will no longer be effective. If transcription decisions change, this will no longer be effective.
 
-0.4.74.2 - delete Forms of W table. For review gdocs, replace with text "[Table: see 0.4.74.2, Forms of W]". For full-text PDF, replace with /DCRMR/assets/pictures/vv w.png.
+0.4.74.2 - replace broken images in Forms of W table from /DCRMR/assets/pictures/. Bold heading row.
 
-Appendix J - bold heading row. Add borders to edge of table and between rows.
+Appendix J - bold heading row. Add borders to edge of table and between rows (outside boarders and inside horizontal borders).
 
 Appendix K - bold heading rows. Add borders to edge of table and between rows.
 

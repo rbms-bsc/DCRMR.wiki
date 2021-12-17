@@ -40,10 +40,15 @@ Appendix K - bold heading rows. Add borders to edge of table and between rows.
 
 ### Formatting
 
-Reformat Element headers from Style "Title" to Style "Heading 1". Recommend updating Heading 1 styleto match Title.
+Reformatting the style allows the navigation bar and table of contents to work correctly.
+
+Reformat Element headers from Style "Title" to Style "Heading 1". Recommend updating Heading 1 style to match Title (highlight Title, then select Update Heading 1 to match selection).
+
 NOTE: make sure each chapter and element page has a header
+
 NOTE: in Preface, convert "Editor" etc. to "Heading 2"
-NOTE: this allows the navigation bar and table of contents to work correctly
+
+NOTE: you can customize your keyboard shortcuts in Word to make assigning Style Heading 1 faster; File - Options - Customize Ribbon - Keyboard Shortcuts: Customize - Categories: Styles - Commands: Heading 1
 
 ### Lists
 
@@ -86,7 +91,7 @@ Convert imported numbered list to correctly numbered list ("1) ... 2) ... 3) ...
 Subfield markers ($) do not import correctly. Check:
 * Appendix A - A1
 * Appendix A - A2
-* Appendix A - A7
+* Appendix A - A6
 
 ### Images
 
@@ -102,13 +107,13 @@ Delete navigation arrows that imported at the of each .md file. You may need to 
 
 Replace images with text (review gdocs) or image (for publication) at the following instructions:
 
-0.4.16.3 - delete images in Example. For review gdocs, replace with text "[Image: [th]e]". For full-text PDF, replace with /DCRMR/assets/pictures/transcription/ye.png. 
+0.4.16.3 - delete images in Example; replace with /DCRMR/assets/pictures/transcription/ye.png. 
 
 0.4.23.4 - insert image in Example; DCRMR/assets/pictures/transcription/And-Iehu-said-Vnto.png
 
-0.4.61.1 - delete image in Example. For review gdocs, replace with text "[Image: [rum]]". For full-text PDF, replace with /DCRMR/assets/pictures/[rum]-1.png.
+0.4.61.1 - delete image in Example; replace with /DCRMR/assets/pictures/[rum]-1.png.
 
-0.4.62.1 - delete image in "Amico[rum?] example. For review gdocs, replace with text "[Image: [rum]]". For full-text PDF, replace with /DCRMR/assets/pictures/[rum]-1.png.
+0.4.62.1 - delete image in "Amico[rum?] example; replace with /DCRMR/assets/pictures/[rum]-1.png.
 
 6.215.44.2 - delete images in example comments. Replace with appropriate image from /DCRMR/assets/pictures/phys-desc/.
 
@@ -116,12 +121,12 @@ Replace images with text (review gdocs) or image (for publication) at the follow
 
 ### Formatting tweaks
 
-Edit superscripts, using deployment as guide, at:
+Edit superscripts [Word shortcut keys: ctrl + shift + +], using deployment as guide, at:
 * 0.4.385.2
 * 0.4.86.1
 * 6.215.44.3
 
-Edit smallcaps, using deployment as guide, at:
+Edit smallcaps [Word shortcut keys: ctrl + shift + K], using deployment as guide, at:
 * 0.4.24.1
 * 1.25.352.1
 
@@ -132,8 +137,18 @@ Indent Examples
 
 Once all other edits are completed, insert a Table of Contents immediately before the Preface.
 
-In Word, you can automatically generate a ToC. Select References/Table of Contents/Automatic table. 
+In Word, you can automatically generate a ToC. Select References/Table of Contents/Custom table of contents. "Show levels: 1" will have it show Heading 1 entries, which is the Element-level.
 
 After it generates, you'll need to insert a page break between the ToC add the Preface. 
 
 Then update the ToC page numbers. Select References/Update Table/Update page numbers only.
+
+### Uploading and posting
+
+Export the file as a PDF. 
+
+Deprecate the previous PDF and upload this one to the GitHub Repository. The PDFs live in /DCRMR/assets/pdfs.
+
+Change the file name of the previous PDF to "DCRM RDA edition YYYY MM DD", where "YYYY MM DD" is the date it was compiled (present in the header).
+
+Upload the new PDF. If necessary, change its name to "DCRM RDA edition". The link in the Preface should still work, since the filename is the same.

@@ -37,7 +37,7 @@ DCRMR is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike
 
 **When transcribing a misprint or inaccuracy, DCRMR instruct catalogers to follow it with either "sic" or with "that is" and the correction, all enclosed in square brackets. Why do we still use the Latin term "sic" but now use "that is" instead of the Latin abbreviation "i.e?"**
 
-
+Although the Latin abbreviations "i.e." and "sic" are permitted in the previous DCRM manuals and well known within the rare materials and scholarly communities, they are not unique to rare materials researchers. There is, therefore, not a compelling rare materials-specific reason to deviate from RDA on the use of "that is" over "i.e." to correct transcribed misprints or inaccuracies. However, "sic" (an abbreviation of the Latin phrase "sic erat scriptum," meaning "thus it was written") has essentially entered the English lexicon, and has no good English alternative.
 
 **Who is responsible for maintaining DCRMR?**
 

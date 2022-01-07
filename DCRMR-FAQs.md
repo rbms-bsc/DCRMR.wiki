@@ -49,6 +49,8 @@ DCRMR is written and maintained by the RBMS RDA Editorial Group, a subgroup of t
 
 **I have a correction, comment, or question about DCRMR. How do I contact the editors?**
 
+You may contact the editors via email: dcrm.rda@gmail.com
+
 
 ## Version history
 | Date | Initials | Comment |

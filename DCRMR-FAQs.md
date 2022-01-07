@@ -45,7 +45,7 @@ DCRMR is written and maintained by the RBMS RDA Editorial Group, a subgroup of t
 
 **How often is DCRMR updated?**
 
-
+Unlike previous DCRM manuals, which were published as discrete editions, DCRMR is an integrating resource that will be updated regularly. The Editorial Group will closely monitor updates to the RDA Toolkit, which generally happen quarterly, and make any necessary revisions to DCRMR to ensure that it remains compliant with RDA. Before making any major changes to DCRMR, such as incorporating instructions for additional formats, the Editorial Group will solicit and carefully consider community feedback and gain approval from the RBMS Executive Committee.
 
 **I have a correction, comment, or question about DCRMR. How do I contact the editors?**
 

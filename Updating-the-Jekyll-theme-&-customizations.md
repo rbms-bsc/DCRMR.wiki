@@ -137,12 +137,13 @@ To get you started, try performing some of the following tasks and asking yourse
 12) Try to type a URL to an individual citation.  Does it work?  Does it navigate to the correct spot?  
 13) Try to use the header from an Element Page TOC to navigate down to a section.  Does it navigate to the right spot?  
 14) Look at a few TOCs throughout the text, especially in heavily used areas (transcription, for example) do the levels of the TOC look correct?  
+15) Look at small caps formatting (see 0.4.21.1) make sure it looks ok.
 
 # How much time should i spend testing the updated theme?
 No more than 1-2 hours at the very most.  Previous theme tests have take from anywhere from 15 to an hour (30 minutes would be ideal).  If there is something really really wrong, it will make itself apparent to a sharp eye quickly.  We are just trying to catch the bigger things before merging with the master.
 
 # What if the GitHub Pages build fails?
-If the build fails, step through the summary of the build on the Actions page.  There will be a clue to which part of the build is choking.  The build failing could be due to a modification being added or code being removed incorrectly.
+If the build fails, step through the summary of the build on the Actions page.  There will be a clue to which part of the build is choking.  The build failing could be due to a modification being added or code being removed incorrectly.  If the GitHub Pages build fails after merging with master or any other problems are encountered revert to previous state.
 
 # Version history
 | Date| Initials |Comment|

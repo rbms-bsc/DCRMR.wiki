@@ -38,6 +38,10 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [**depreciated 2021-04-13** How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
 
+## DCRMR Development
+
+[DRAFT: Updating the Jekyll theme & customizations](https://github.com/rbms-bsc/DCRMR/wiki/Updating-the-Jekyll-theme-&-customizations)
+
 ## How to pages
 
 [How to change the cover art](https://github.com/rbms-bsc/DCRMR/wiki/How-to-change-the-cover-art)
@@ -75,3 +79,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-09-24|kkd|added instructions for new python scripts|
 |2020-11-19|kkd|added info on new element pages|
 |2020-12-05|kkd|added braindump on Google reindexing|
+|2022-01-11|kkd|added draft for jekyll updates|

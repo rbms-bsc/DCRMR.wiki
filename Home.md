@@ -82,3 +82,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-11-19|kkd|added info on new element pages|
 |2020-12-05|kkd|added braindump on Google reindexing|
 |2022-01-11|kkd|added draft for jekyll updates|
+|2022-01-13|kkd|added draft for forks/branches|

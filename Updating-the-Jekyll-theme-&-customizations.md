@@ -104,8 +104,7 @@ change font families to serif
 ## _sass/_variables.scss
 change system typefaces  
 `/* system typefaces */  
-$serif: Lora, "Palatino Linotype", Georgia, Times, serif !default;
-
+$serif: Lora, "Palatino Linotype", Georgia, Times, serif !default;  
 $sans-serif: "IBM Plex Sans", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", sans-serif !default;  
 `
 ## _data/navigation.yml

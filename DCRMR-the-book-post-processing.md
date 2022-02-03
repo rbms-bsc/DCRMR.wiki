@@ -55,7 +55,7 @@ Appendix K - bold heading rows. Add borders to edge of table and between rows.
 
 Reformatting the style allows the navigation bar and table of contents to work correctly.
 
-Reformat Element headers from Style "Title" to Style "Heading 1". Recommend updating Heading 1 style to match Title (highlight Title, then select Update Heading 1 to match selection). 
+Reformat Element headers to Style "Heading 1". Recommend updating Heading 1 style to match Title (highlight Title, then select Update Heading 1 to match selection). 
 
 NOTE: make sure each chapter and element page has a header. One way to find relevant pages is to search for "Element information" (this will get you to the top of the element pages) and "Contents:" (this will get you to the chapter pages, although you'll need to scroll up). However, you will need to manually skim the Preface, Introduction, General rules, Appendices, and Under Construction (Chapter 4, 4.21, 5.1, Chapter 7, 7.21).
 
@@ -64,8 +64,6 @@ NOTE: in Preface, convert "Editor" etc. to "Heading 3"
 NOTE: you can customize your keyboard shortcuts in Word to make assigning Style Heading 1 faster; File - Options - Customize Ribbon - Keyboard Shortcuts: Customize - Categories: Styles - Commands: Heading 1. [ALT: customizations saved locally as "DCRMR"; Ctrl+1 = Header 1, etc.]
 
 ### Lists
-
-Lists import incorrectly. Sometimes list items collapse into a paragraph with no line breaks; other times a "+" or "*" imported, but Word doesn't recognize it as a list; sometimes a list is converted to a numbered list that doesn't start at "1". 
 
 Unordered lists that need checking:
 * Acknowledgments -- delete extra line breaks

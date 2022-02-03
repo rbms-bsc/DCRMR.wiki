@@ -1,3 +1,9 @@
+### General Word things
+
+Under Style Set, selection Custom - DCRMR. (ALT has this saved locally; in the future, we'll try to get something consistent within the script or in a location where it can be imported.)
+
+In Styles, modify Hyperlink -- change the font size to 11, un-select bold.
+
 ### Cover
 
 Insert cover. If you're using GitHub Desktop, you can find it in /DCRMR/assets/pictures.
@@ -21,18 +27,25 @@ Can use global find/replace:
 {: .no_toc .text-delta }
 TOC {:toc}
 {:target="_blank"}
+[from new scripts]
+layout: single type: docs title: 
+sidebar: nav: "docs" ---
 
-"Contents:" at the top of each element. Often, there's also a stray number that needs to be deleted as well; I think it's an artifact of some sort of list numbering created by the conversion process. NOTE: do not use a global delete for "Contents:" -- it is wanted on Chapter pages and in some Examples. In Appendix K, retain "DCRM Contents" and re-enter the DCRM content list.
+Permalinks following page titles. NOTE: you can't use a global delete because the URL varies by page.
+
+"Contents:" at the top of each element. NOTE: do not use a global delete for "Contents:" -- it is wanted on Chapter pages and in some Examples. In Appendix K, retain "DCRM Contents" and re-enter the DCRM content list.
+
+Delete hyperlinks -- select all text (ctrl+A) then hit Ctrl+Shift+F9
 
 ### Tables
 
 i.01.6 - Bold table headers; you may have to adjust the width of the Abbreviation column
 
-0.4.15.1 - delete Early letterforms table. Replacement method as of Dec. 16, 2021: screencap the table in deployment and insert the images in the Word doc; you'll have to do it in small sections -- I've been doing one screencap per row. 
+0.4.15.1 - the Early letterforms table doesn't import. Replacement method as of Feb. 3, 2022: screencap the table in deployment and insert the images in the Word doc; you'll have to do it in small sections -- I've been doing one screencap per row. Don't forget to add the footnote "[a]See 0.4.23.1."
 
-0.4.16.1 - delete Brevigraphs table. Replacement method as of Dec. 16, 2021: copy and paste brevigraphs table from DCRM(B)4 Word document. Once the images are replaced, this will no longer be effective. If transcription decisions change, this will no longer be effective.
+0.4.16.1 - Bold table title and table headers. Format to add All borders.
 
-0.4.74.2 - replace broken images in Forms of W table from /DCRMR/assets/pictures/. Bold heading row.
+0.4.74.2 - Bold table title. Format to add All borders.
 
 Appendix J - bold heading row. Add borders to edge of table and between rows (outside boarders and inside horizontal borders).
 
@@ -42,13 +55,13 @@ Appendix K - bold heading rows. Add borders to edge of table and between rows.
 
 Reformatting the style allows the navigation bar and table of contents to work correctly.
 
-Reformat Element headers from Style "Title" to Style "Heading 1". Recommend updating Heading 1 style to match Title (highlight Title, then select Update Heading 1 to match selection).
+Reformat Element headers from Style "Title" to Style "Heading 1". Recommend updating Heading 1 style to match Title (highlight Title, then select Update Heading 1 to match selection). C
 
-NOTE: make sure each chapter and element page has a header
+NOTE: make sure each chapter and element page has a header. One way to find relevant pages is to search for "Element information" (this will get you to the top of the element pages) and "Contents:" (this will get you to the chapter pages, although you'll need to scroll up). However, you will need to manually skim the Preface, Introduction, General rules, Appendices, and Under Construction (Chapter 4, 4.21, Chapter 7, 7.21).
 
-NOTE: in Preface, convert "Editor" etc. to "Heading 2"
+NOTE: in Preface, convert "Editor" etc. to "Heading 3"
 
-NOTE: you can customize your keyboard shortcuts in Word to make assigning Style Heading 1 faster; File - Options - Customize Ribbon - Keyboard Shortcuts: Customize - Categories: Styles - Commands: Heading 1
+NOTE: you can customize your keyboard shortcuts in Word to make assigning Style Heading 1 faster; File - Options - Customize Ribbon - Keyboard Shortcuts: Customize - Categories: Styles - Commands: Heading 1. [ALT: customizations saved locally as "DCRMR"; Ctrl+1 = Header 1, etc.]
 
 ### Lists
 

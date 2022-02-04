@@ -1,69 +1,67 @@
 # How to install Anaconda Navigator
+1. If you have a Windows machine and unsure if your architecture is 32-bit or 64-bit, right-click on "This PC" in File Explorer and select "properties."  Locate this information under "System type:".  Usually, architectures are x64-bit these days. 
 1. Download the [Anaconda Navigator installer](https://www.anaconda.com/products/individual) that is compatible with your operating system.  
-1. If you have a Windows machine and unsure if your architecture is 32-bit or 64-bit, right-click on "This PC" in File Explorer and select "properties."  Locate this information under "System type:"  Usually, architectures are x64-bit these days.  Refer to the official [Anaconda install docs](https://docs.anaconda.com/anaconda/install/).
+1. Refer to the official [Anaconda install docs](https://docs.anaconda.com/anaconda/install/) for your operating system.
 
-# How to install pip (it may already be installed)
+# How to check which packages are in your current Anaconda environment.
 1. After Anaconda Navigator is installed, open the application from your Start menu.
-1. In the left-hand navigation pane, select "Environments."
-1. There will be a triangular "play" button next to the words "base (root)," left click this play button and click, "Open iPython."
-1. At the command prompt, type "pip -V" to see if pip is already installed and its version. 
-1. If pip is not already installed, at the command prompt, type "install pip."
-1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
+1. Select Environments.
+1. Scroll down and review the current list of installed packages on the right.
 
-# How to install pypandoc (and pymarc if you are so inclined!)
-1. Click on the triangular "play" button, click "Open with iPython"
-1. To install [pypandoc](https://anaconda.org/anaconda/pypandoc) at the command prompt, type "conda install -c anaconda pypandoc".
-1. You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
-1. To install [pymarc](https://gitlab.com/pymarc/pymarc) at the command prompt, type "pip install pymarc".
-1.  You should see the package downloading to your environment and installing followed by a happy success message.  If this doesn't happen, stop and seek help.
+# Which packages do i need to run DCRMR the book.ipynb?
+You will need the following packages to run the script.
+* pip (usually comes pre-installed)
+* os (usually comes pre-installed)
+* docx
+* pypandoc
+* docxcompose
 
-# How to install python-docx
+# How do i install the packages i need?  
+1. In the left-hand navigation pane, select "Environments".
+1. Locate the triangular "play" button next to the words "base (root)". 
+1. Click the play button.
+1. Click "Open iPython".
+1. At the command prompt, type "[package name] -V" (without the brackets) to see if the package is already installed and its version. 
+1. If the package is not already installed, you will need to install it using the following commands respectively:
+*  install pip
+*  install os
+*  pip install python-docx
+*  conda install -c anaconda pypandoc
+*  pip install docxcompose
+*  (Optionally) pip install pymarc
 
-1. Very similar to how pypandoc is installed [as described above].
-
-2. Make sure you have [python-docx](https://python-docx.readthedocs.io/en/latest/) installed. In Anaconda, select Environment; there's a list of libraries on the right hand side, and you can scroll down for python-docx. Alternatively, click on the triangle next to "base (root)" and select "open with iPython." At the command prompt type "pip list"; this will generate a list of your installed libraries. Scroll to see if python-docx is included. 
-
-3. If you don't have python-docx installed, at the command prompt in iPython type "pip install python-docx".
+7. You should see the packages downloading to your environment and installing followed by a success message.  If this doesn't happen, stop and seek help.
 
 # Downloading and strategically placing the *.md files and python script
+1. Using Github, sync the most current version of the *.md files **FROM THE APPROPRIATE BRANCH**.  The Markdown files are located within the _pages folder and organized by chapter subfolders.
+2. Create a temporary folder on your local desktop or other preferred location.
+3. Copy and paste the contents of the GitHub-synced chapter folders to this temporary folder.  Reminder: We recommend copy/pasting these files out of the GitHub-synced location because we do not want the "*.docx" files created through this process accidentally pushed to GitHub.
+4. Copy/paste the DCRMRthebook.ipynb out of the GitHub desktop repository directory into that same temporary folder.  Remember: the script has to reside in the same folder as the ALL of the *.md files you want to process. Also, if you right-click and save-as in a browser, the script may not work. 
+5. Make sure the *.md hierarchy is flat (i.e., all the *.md files of the various chapter subfolders must be organized into a root folder).
 
-1. Clone/sync the most current version of the files in the _pages folder to your local desktop. If you use Git Desktop to keep these files synced with GitHub, I recommend moving these directories out of the synced location because we really don't accidentally want the '`*`.docx" files synced back to GitHub as well.
-
-1. Wherever it is that you've decided to plop the contents of the _pages folder containing all of the repositories' downloaded "*.md" files, place the DCRMRthebook.ipynb there, and make sure the hierarchy is flat (i.e. copy all the *.md files out of the various subfolders into one root folder).  Copy the DCRMRthebook.ipynb file out of the GitHub desktop directory; if you right-click and save-as in your browser, it may not work. 
-
-Remember: the script has to reside in the same folder as the ALL of the files you want to process. 
-
-# Get the script ready to go in Jupyter Notebooks
-
-1. In Anaconda, launch Jupyter Notebook.
-
-2. Navigate to the folder with the script and *.md files.
-
+# Get the script ready to go in Jupyter Notebook
+1. In Anaconda Navigator, launch Jupyter Notebook.
+2. Use Jupyter Notebook to navigate to the folder with the script and *.md files.
 3. Double click DCRMRthebook.ipynb to open the file.
 
-4. (If necessary) Put your cursor in the first cell, which starts "import pymarc". In the menu, select "Insert" and "Insert cell above". Type "pwd" in the cell. Click "Run". This will give you the location of the folder you're in; for example, "C:\\Users\\username\\Desktop\\CurrentFolder".
+# Creating the *.docx files
+1. (If necessary) Put your cursor in the first cell (starts with "import pypandoc") and click the "Run" button (or press Cntl+Enter). 
+2. Run the second cell.  The output from the second cell will be the location of the folder you're in; for example, "C:\\Users\\username\\Desktop\\CurrentFolder".
+3. In the third cell, change 'path\to\directory' to your current location by copy and pasting the output from the second cell; for example, change "directory = 'path\to\directory'" to "directory = 'C:\\Users\\username\\Desktop\\CurrentFolder'".
+4. Run the third cell. 
+5. Run the fourth cell.  As the fourth cell runs, an alphabetical printout of the files created will display below. Wait until all files have been created.  The last one is usually "Year-degree-granted".
 
-5. In the directory cell ("directory = 'path\to\directory'"), change 'path\to\directory' to your current location; for example, change "directory = 'path\to\directory'" to "directory = 'C:\\Users\\username\\Desktop\\CurrentFolder'".
-
-# Update the contents list so it matches the current Order of the Text.
-
-The script contains a list of filenames as is depicted in the current Order of the Text.  The Order of the Text changes over time.  You will want to check all the list entries to make sure all files are accounted for, the file names (including capitalization) are correct.  If the script chokes, it probably will choke because a file the script is anticipating is either missing from the folder or named incorrectly (it will whine about a package missing).  All filenames should end in '.md.docx'.
-
-# How to run the script
-
-1. Basically this is the exact same script and has the exact same functionality as the Public review script [as described here](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb#how-to-run-the-script) except with an extra function added at the end.  The extra function at the end uses python-docx to collocate all the files together into a single MS Word document.
-
-1. If the script is successful, you will see a new file in the same directory called 'merged.docx'.  Upon initial opening, Word may give you an error that the file is corrupted (this is due to the table formatting in several areas of the text), but confirm that you want to recover the file and the text, although not exactly beautiful or well formatted, the contents should appear.
+# Combining all *.docx files into one 
+1. Before running the fifth cell, update the list of files so it matches the current Order of the Text.  The Order of the Text changes over time.  You will want to check all the list entries to make sure all files are accounted for and that the file names (including capitalization and hyphens) are correct.  If the script chokes, it probably will choke because a file the script is anticipating is either missing from the folder or named incorrectly (that is, there will be an error message regarding a missing package).  All filenames should end in '.md.docx', be surrounded by single quotes, and a comma needs to between each entry.  You are able to add a hard return if it helps with the lengthy display.
+2. After the Order of the Text is updated, run the fifth cell.
+3. Wait patiently.  The composer that combines all the files can take up to 3 or more minutes to complete.
+4. If the script is successful, a new file will appear in the same directory as the individual *.docx files called '_composed.docx'.  
 
 # Post-processing
-
-1. You may want to change the name of the file to include the date it was generated. 
-
-2. When you open merged.docx in Word, you may want to add a header with the date the file was generated and a footer with the page number.
-
-3. See [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/%5Bin-progress%5D-DCRMR-the-book---post-processing) for next steps.
+See [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing) for next steps.
 
 |Date|Initials|Comment|
 |---|---|---|
 |2020-08-19|kkd|Created page|
-|20212-04-13|kkd|Updated page and links; depreciated Public review script instructions and added relevant sections here |
+|2021-04-13|kkd|Updated page and links; depreciated Public review script instructions and added relevant sections here |
+|2022-02-04|kkd|Updated script and documentation to use docxcompser library which fixed many formatting problems from version 1|

@@ -6,11 +6,11 @@ No! All existing DCRM manuals will remain available for use. DCRMR is intended t
 
 **What is day 1 for DCRMR?**
 
-DCRMR will be available for use when approved by the RBMS Executive Committee. Since the original DCRM suite will not be deprecated, there won't be an official "Day 1." Instead, institutions may feel free to adopt the standard as soon as it's approved. For the current status, please see the [preface](https://bsc.rbms.info/DCRMR/preface/). 
+DCRMR was approved for use by the RBMS Executive Committee on February 2, 2022. Since the original DCRM suite will not be deprecated, there isn't an official "Day 1." Instead, institutions may feel free to adopt the standard as soon as they would like. For the current status, please see the [preface](https://bsc.rbms.info/DCRMR/preface/). 
 
 **Are you waiting on LC/PCC to implement?**
 
-No. At this time, the Library of Congress and Program for Cooperative Cataloging are planning to implement the new Toolkit in October 2022. DCRMR will likely be published in its first iteration before then. Catalogers wishing to use DCRMR may use it as soon as it's approved by the RBMS Executive Committee. However, catalogers will not be able to create BIBCO-compliant DCRMR records (042 = pcc) until PCC implements the new Toolkit and guidance for creating DCRMR/PCC records has been approved. 
+No. At this time, the Library of Congress and Program for Cooperative Cataloging are planning to implement the new Toolkit in October 2022. The first iteration of DCRMR has already been published, and catalogers wishing to use DCRMR are free to use it. However, catalogers will not be able to create BIBCO-compliant DCRMR records (042 = pcc) until PCC implements the new Toolkit and guidance for creating DCRMR/PCC records has been approved. 
 
 **How much does DCRMR cost?**
 
@@ -45,7 +45,7 @@ DCRMR is written and maintained by the RBMS RDA Editorial Group, a subgroup of t
 
 **How often is DCRMR updated?**
 
-Unlike previous DCRM manuals, which were published as discrete editions, DCRMR is an integrating resource that will be updated regularly. The Editorial Group will closely monitor updates to the RDA Toolkit, which generally happen quarterly, and make any necessary revisions to DCRMR to ensure that it remains compliant with RDA. Before making any major changes to DCRMR, such as incorporating instructions for additional formats, the Editorial Group will solicit and carefully consider community feedback and gain approval from the RBMS Executive Committee.
+Unlike previous DCRM manuals, which were published as discrete editions, DCRMR is an integrating resource that will be updated regularly. The Editorial Group will closely monitor updates to the RDA Toolkit, which generally happen quarterly, and make any necessary revisions to DCRMR to ensure that it remains aligned with RDA. Before making any major changes to DCRMR, such as incorporating instructions for additional formats, the Editorial Group will solicit and carefully consider community feedback and gain approval from the RBMS Executive Committee.
 
 **I have a correction, comment, or question about DCRMR. How do I contact the editors?**
 
@@ -57,3 +57,4 @@ You may contact the editors via email: dcrm.rda@gmail.com
 | ---| ---| ---|
 | 2022-01-05 |efh |Created page |
 | 2022-01-07 |jlg |Made additions to page |
+| 2022-02-06 |jlg |Made updates to page |

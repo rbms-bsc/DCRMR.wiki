@@ -10,7 +10,7 @@ DCRMR was approved for use by the RBMS Executive Committee on February 2, 2022. 
 
 **Are you waiting on LC/PCC to implement?**
 
-No. At this time, the Library of Congress and Program for Cooperative Cataloging are planning to implement the new Toolkit in October 2022. The first iteration of DCRMR has already been published, and catalogers wishing to use DCRMR are free to use it. However, catalogers will not be able to create BIBCO-compliant DCRMR records (042 = pcc) until PCC implements the new Toolkit and guidance for creating DCRMR/PCC records has been approved. 
+No. At this time, the Library of Congress and Program for Cooperative Cataloging are planning to implement the new Toolkit no earlier than October 2022. The first iteration of DCRMR has already been published, and catalogers wishing to use DCRMR are free to use it. However, catalogers will not be able to create BIBCO-compliant DCRMR records (042 = pcc) until PCC implements the new Toolkit and guidance for creating DCRMR/PCC records has been approved. 
 
 **How much does DCRMR cost?**
 

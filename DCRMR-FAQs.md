@@ -34,6 +34,17 @@ DCRMR is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike
 
 **How do I link to a specific citation?**
 
+DCRMR includes citation numbers within the text, usually formatted X.X.X.X, and you can link to a specific citation. (For more information on citation numbers, see [DCRMR Wiki: Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers).) Citations numbers are usually given on the paragraph level, and you can find them at the beginning of the paragraph.
+
+To create a link to a specific citation, you take the URL for the web page and append a pound sign (#) followed by the citation number (X.X.X.X). 
+
+For example, [Designation of edition](https://bsc.rbms.info/DCRMR/edition/Designation-of-edition/) has a [General rule](https://bsc.rbms.info/DCRMR/edition/Designation-of-edition/#3223-general-rule), and the first paragraph of the General rule has the citation number 3.22.3.1. 
+
+The URL for Designation of edition is `https://bsc.rbms.info/DCRMR/edition/Designation-of-edition/`. To create at link to the first paragraph of the General rule, add a pound sign (#) followed by the citation number (3.22.3.1): `https://bsc.rbms.info/DCRMR/edition/Designation-of-edition/#3.22.3.1`.
+
+[Transcription](https://bsc.rbms.info/DCRMR/general-rules/Transcription/) contains instructions on [Punctuation](https://bsc.rbms.info/DCRMR/general-rules/Transcription/#043-punctuation), including an alternative rule about transcribing punctuation as it appears on the source at 0.4.31.4. 
+
+The URL for Transcription is `https://bsc.rbms.info/DCRMR/general-rules/Transcription/`. To create a link to the alternative rule, add a pound sign (#) followed by the citation number (0.4.31.4): `https://bsc.rbms.info/DCRMR/general-rules/Transcription/#0.4.31.4`.
 
 **When transcribing a misprint or inaccuracy, DCRMR instruct catalogers to follow it with either "sic" or with "that is" and the correction, all enclosed in square brackets. Why do we still use the Latin term "sic" but now use "that is" instead of the Latin abbreviation "i.e?"**
 
@@ -58,3 +69,4 @@ You may contact the editors via email: dcrm.rda@gmail.com
 | 2022-01-05 |efh |Created page |
 | 2022-01-07 |jlg |Made additions to page |
 | 2022-02-06 |jlg |Made updates to page |
+| 2022-02-08 |alt| added link instructions|

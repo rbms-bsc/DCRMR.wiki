@@ -41,7 +41,7 @@ In GitHub Desktop, click the Repository menu and click “Show in Explorer”.  
 
 # How do i create a local environment?
 1. Right click within the repository’s Explorer window that appears and select “Git bash here”.  If you are a mac user, you'll have to navigate to the repo's root folder in some similar fashion.
-1. If this is the first time you are compiling a local environment, you will have to install the bundle first.  In the Git terminal, type the following command: `bundle install`.
+1. If this is the first time you are compiling a local environment, you will have to install the bundle first.  In the Git terminal, type the following command: `bundle install`.  ([More on bundle install](https://bundler.io/))
 1. In the Git terminal, type the following command:
 `bundle exec jekyll serve`
 1. Wait for the website to compile.

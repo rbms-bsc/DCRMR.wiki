@@ -27,14 +27,14 @@ Use `*italics*` to emphasize text
 
 ## Glossary
 
-`## **Term**. `  
-`Definition of term. *See also* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+`<a name="Term">Term</a>  `  
+`Definition of term. See also [Term 2](/DCRMR/glossary/#Term-2).`
 
-`## **Term**.  `  
-`1. First definition of term. 2. Second definition of term. 3. Third definition of term.`
+`<a name="Term-with-multiple-words">Term with multiple words</a>  `  
+`1\. First definition of term. 2. Second definition of term. 3. Third definition of term. See also [Term 2](/DCRMR/glossary/#Term-2) and [Term 3](/DCRMR/glossary/#Term-3).  `
 
-`## **Term in bold**.`  
-`*See* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+`<a name="Term">Term</a>  `  
+`See [Term 2](/DCRMR/glossary/#Term-2).`
 
 ## Links (external)
 Follow URL (in parentheses) with {:target="_blank"}

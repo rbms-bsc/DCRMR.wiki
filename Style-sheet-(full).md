@@ -110,33 +110,37 @@ We will not capitalize the first letters of the following elements (except for p
 
 ## Glossary entries
 
-Terms are formatted in bold. 
+For terms comprising multiple words, the second and subsequent words are lowercase.
 
-Cross-referenced terms are formatted as links and preceded by "see" or "see also" in italics.
+Add two spaces after the term in markdown; this creates the line break.
 
-Each term is entered as a second-level heading, using the `##`.
+When creating the anchor for a term comprising multiple words, add a hyphen between the words; the second and subsequent words of the term are lowercase.
 
-If a term has multiple definitions, number them; do not format as list.
+Cross-referenced terms are formatted as links and preceded by "see" or "see also".
+
+If a term has multiple definitions, number them; do not format as list. In order to prevent markdown from auto-formatting it as a list, insert a "&#92;" between the "1" and "." (i.e., "1&#92;. First definition").
 
 DCRMR text:  
-**Term**.  
-Definition of term. *See also* **<u>Term 2</u>**.
 
-**Term**.  
-1. First definition of term. 2. Second definition of term. 3. Third definition of term.
+<u>Term</u>   
+Definition of term. See also <u>Term 2</u>.
 
-**Term**.  
-*See* **<u>Term 2</u>**.
+<u>Term with multiple words</u>  
+1\. First definition of term. 2. Second definition of term. 3. Third definition of term. See also <u>Term 2</u> and <u>Term 3</u>.
+
+<u>Term</u>   
+See <u>Term 2</u>.
 
 Markdown:  
-`## **Term**. `  
-`Definition of term. *See also* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
 
-`## **Term**.  `  
-`1. First definition of term. 2. Second definition of term. 3. Third definition of term.`
+`<a name="Term">Term</a>  `  
+`Definition of term. See also [Term 2](/DCRMR/glossary/#Term-2).`
 
-`## **Term in bold**.`  
-`*See* **[Term 2](/DCRMR/glossary/Letter/#Term-2)**.`
+`<a name="Term-with-multiple-words">Term with multiple words</a>  `  
+`1\. First definition of term. 2. Second definition of term. 3. Third definition of term. See also [Term 2](/DCRMR/glossary/#Term-2) and [Term 3](/DCRMR/glossary/#Term-3).  `
+
+`<a name="Term">Term</a>  `  
+`See [Term 2](/DCRMR/glossary/#Term-2).`
 
 ## Links (all)
 
@@ -308,3 +312,4 @@ Exceptions: preface the exception with "*Exception*:" and begin the text with a 
 |2020-09-13|alt|added in-text see references, related elements|
 |2020-10-10|efh|added decision on appendices|
 |2020-12-02|efh|added decision on examples capitalization|
+|2022-03-07|alt|glossary formatting|

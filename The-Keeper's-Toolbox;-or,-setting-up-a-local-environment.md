@@ -56,11 +56,14 @@ After the ruby gems are installed, you will still have to install the bundle its
 1. Wait for the website to compile.
 1. Open your favorite browser window and navigate to: 
 `http://localhost:4000/DCRMR/preface/`.
-1. Make changes to the repository as needed and test the changes locally before committing and pushing back to remote.  Again, please review the official GitHub documentation on [Git Commit](https://github.com/git-guides/git-commit) and [Git Push](https://github.com/git-guides/git-push).  Also make sure to review the documentation on [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches).
+1. Make changes to the repository as needed and test the changes locally by viewing on localhost and working back and forth between Notepad++ and the localhost.
 
 **N.B.** Keep an eye on the domain throughout the development process.  There are various links (e.g., clicking on the cover image or doing a search) that will take you back to the production version of the website.  This generally just causes mirthful Keeper confusion rather than harm.  
 
 **N.B.** Always be aware and LOOK at where your commits are going  (this will also show at the top of a Git Terminal) to see whether you are in the production or forked repository AND which branch you are committing to within that repository.  You should never make changes to the master repository without testing and/or editorial permission.  Commits should generally be made on a branch.
 
+## Okay, i like what i did.  How do i make those changes appear in GitHub?
+Save your changes.  Open GitHub Desktop.  Review the changed files.  Comment and commit to the repository.  Push the changes back to remote.  Again, please review the official GitHub documentation on [Git Commit](https://github.com/git-guides/git-commit) and [Git Push](https://github.com/git-guides/git-push).  Also make sure to review the local documentation on [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches).
+
 # How do i stop the local development environment when i’m done?
-In the terminal window tasked with compiling the website on localhost, type Ctrl+C.  Remember to commit and push your changes to the repository using GitHub Desktop.
+In the terminal window tasked with compiling the website on localhost, type Ctrl+C.  

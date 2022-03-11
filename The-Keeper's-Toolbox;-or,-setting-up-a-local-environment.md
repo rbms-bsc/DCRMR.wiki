@@ -45,7 +45,7 @@ After navigating to the root structure of the repository, you will need to insta
 `gem install algolia`  
 
 # Okay, my gems are installed.  What next?
-After the ruby gems are installed, you will still have to install the bundle itself. ([More on bundle](https://dzone.com/articles/rails-bundle-install-and-gemfile-So You may also have to add a Gemfile if one is not present.  Again, GitBash within the root directory from the cloned repository on your desktop and type the following:  
+After the ruby gems are installed, you will still have to install the bundle itself. ([More on bundle](https://dzone.com/articles/rails-bundle-install-and-gemfile-So) You may also have to add a Gemfile if one is not present.  Again, GitBash within the root directory from the cloned repository on your desktop and type the following:  
 `bundle install`  
 `git add Gemfile Gemfile.lock`
 

@@ -40,14 +40,14 @@ Notepad++ is a life changing experience.  Prepare your body by [following these 
 In GitHub Desktop, click the Repository menu and click “Show in Explorer”.  A window should appear displaying the root structure of the repository as it exists on your machine.
 
 # How do i install the ruby gems that i need?
-After navigating to the root structure of the repository, you will need to install several ruby gems.  [More on installing bundler](https://bundler.io/) Right-click within the "DCRMR" folder and select "GitBash here".  (If you are a mac user, you'll have to navigate to the repo's root folder in some similar fashion.)  In the Git terminal type the following:
-`gem install bundler`
-`gem install algolia`
+After navigating to the root structure of the repository, you will need to install several ruby gems.  [More on installing bundler](https://bundler.io/) Right-click within the "DCRMR" folder and select "GitBash here".  (If you are a mac user, you'll have to navigate to the repo's root folder in some similar fashion.)  In the Git terminal type the following:  
+`gem install bundler`  
+`gem install algolia`  
 
 # Okay, my gems are installed.  What next?
-After the ruby gems are installed, you will still have to install the bundle itself. ([More on bundle](https://dzone.com/articles/rails-bundle-install-and-gemfile-So You may also have to add a Gemfile if one is not present.  Again, GitBash within the root directory from the cloned repository on your desktop and type the following:
-`bundle install`
-'git add Gemfile Gemfile.lock'
+After the ruby gems are installed, you will still have to install the bundle itself. ([More on bundle](https://dzone.com/articles/rails-bundle-install-and-gemfile-So You may also have to add a Gemfile if one is not present.  Again, GitBash within the root directory from the cloned repository on your desktop and type the following:  
+`bundle install`  
+`git add Gemfile Gemfile.lock`
 
 # How do i create a local environment?
 1. Right click within the repository’s Explorer window that appears and select “Git bash here”.  
@@ -59,6 +59,7 @@ After the ruby gems are installed, you will still have to install the bundle its
 1. Make changes to the repository as needed and test the changes locally before committing and pushing back to remote.  Again, please review the official GitHub documentation on [Git Commit](https://github.com/git-guides/git-commit) and [Git Push](https://github.com/git-guides/git-push).  Also make sure to review the documentation on [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches).
 
 **N.B.** Keep an eye on the domain throughout the development process.  There are various links (e.g., clicking on the cover image or doing a search) that will take you back to the production version of the website.  This generally just causes mirthful Keeper confusion rather than harm.  
+
 **N.B.** Always be aware and LOOK at where your commits are going  (this will also show at the top of a Git Terminal) to see whether you are in the production or forked repository AND which branch you are committing to within that repository.  You should never make changes to the master repository without testing and/or editorial permission.  Commits should generally be made on a branch.
 
 # How do i stop the local development environment when i’m done?

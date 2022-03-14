@@ -40,7 +40,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## DCRMR Development
 
-[The Keeper's Toolbox; or, setting up-a local environment](https://github.com/rbms-bsc/DCRMR/wiki/The-Keeper's-Toolbox;-or,-setting-up-a-local-environment)
+[The Keeper's Toolbox; or, setting up a local environment](https://github.com/rbms-bsc/DCRMR/wiki/The-Keeper's-Toolbox;-or,-setting-up-a-local-environment)
 
 [Updating the Jekyll theme & customizations](https://github.com/rbms-bsc/DCRMR/wiki/Updating-the-Jekyll-theme-&-customizations)
 

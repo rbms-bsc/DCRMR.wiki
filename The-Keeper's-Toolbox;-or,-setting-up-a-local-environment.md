@@ -14,7 +14,7 @@ The workflow listed below is one that we've tried and tested and found to be tru
 For Windows users, we strongly recommend downloading Git Bash from [Git for Windows](https://gitforwindows.org/).  This will allow you to contextually right click and run Git from the command terminal within the current windows folder structure (i.e., this saves a lot of time changing directories through endless folders and inevitably getting annoyed and/or lost).
 
 # How do i install Ruby?  
-You install Ruby by following the instructions appropriate to your operating system as listed below:
+You install Ruby by following the instructions appropriate to your operating system as listed below.  Our current recommendation is to install Ruby 2.6.9 with DevKit:
 * [Windows](https://jekyllrb.com/docs/installation/windows/)
 * [MacOS](https://jekyllrb.com/docs/installation/macos/)
 

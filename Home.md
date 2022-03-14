@@ -40,6 +40,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## DCRMR Development
 
+[The Keeper's Toolbox; or, setting up-a local environment](https://github.com/rbms-bsc/DCRMR/wiki/The-Keeper's-Toolbox;-or,-setting-up-a-local-environment)
+
 [Updating the Jekyll theme & customizations](https://github.com/rbms-bsc/DCRMR/wiki/Updating-the-Jekyll-theme-&-customizations)
 
 [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches)
@@ -83,3 +85,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 |2020-12-05|kkd|added braindump on Google reindexing|
 |2022-01-11|kkd|added draft for jekyll updates|
 |2022-01-13|kkd|added draft for forks/branches|
+|2022-03-14|kkd|added draft for toolbox|

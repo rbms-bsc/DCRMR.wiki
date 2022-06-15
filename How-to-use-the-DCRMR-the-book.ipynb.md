@@ -12,7 +12,7 @@
 You will need the following packages to run the script.
 * pip (usually comes pre-installed)
 * os (usually comes pre-installed)
-* docx
+* python-docx
 * pypandoc
 * docxcompose
 

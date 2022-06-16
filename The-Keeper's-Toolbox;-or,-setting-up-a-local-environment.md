@@ -52,6 +52,9 @@ After the ruby gems are installed, you will still have to install the bundle its
 `bundle install`  
 `git add Gemfile Gemfile.lock`
 
+# Install fonts
+Make sure that the [DCRMR preferred fonts](https://github.com/rbms-bsc/DCRMR/wiki/%5BDRAFT%5D-Preferred-fonts) are installed.  If not, install them.
+
 # How do i create a local environment?
 1. Right click within the repository’s Explorer window that appears and select “Git bash here”.  
 1. In the Git terminal, type the following command:

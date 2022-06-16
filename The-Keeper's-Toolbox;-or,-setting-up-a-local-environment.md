@@ -44,7 +44,7 @@ After navigating to the root structure of the repository, you will need to insta
 `gem install bundler`  
 `gem install algolia`  
 
-When installing Ruby 3.0 and above, you will also need to run:
+When installing Ruby 3.0 and above, you will also need to run:  
 `bundle add webrick`
 
 # Okay, my gems are installed.  What next?

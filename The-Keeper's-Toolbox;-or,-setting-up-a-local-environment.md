@@ -14,7 +14,7 @@ The workflow listed below is one that we've tried and tested and found to be tru
 For Windows users, we strongly recommend downloading Git Bash from [Git for Windows](https://gitforwindows.org/).  This will allow you to contextually right click and run Git from the command terminal within the current windows folder structure (i.e., this saves a lot of time changing directories through endless folders and inevitably getting annoyed and/or lost).
 
 # How do i install Ruby?  
-You install Ruby by following the instructions appropriate to your operating system as listed below.  Our current recommendation is to install Ruby 2.6.9 with DevKit:
+You install Ruby by following the instructions appropriate to your operating system as listed below.  
 * [Windows](https://jekyllrb.com/docs/installation/windows/)
 * [MacOS](https://jekyllrb.com/docs/installation/macos/)
 
@@ -43,6 +43,9 @@ In GitHub Desktop, click the Repository menu and click “Show in Explorer”.  
 After navigating to the root structure of the repository, you will need to install several ruby gems.  [More on installing bundler](https://bundler.io/) Right-click within the "DCRMR" folder and select "GitBash here".  (If you are a mac user, you'll have to navigate to the repo's root folder in some similar fashion.)  In the Git terminal type the following:  
 `gem install bundler`  
 `gem install algolia`  
+
+When installing Ruby 3.0 and above, you will also need to run:
+'bundle add webrick'
 
 # Okay, my gems are installed.  What next?
 After the ruby gems are installed, you will still have to install the bundle itself. ([More on bundle](https://dzone.com/articles/rails-bundle-install-and-gemfile-So)) You may also have to add a Gemfile if one is not present.  Again, GitBash within the root directory from the cloned repository on your desktop and type the following:  

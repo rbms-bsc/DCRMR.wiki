@@ -10,7 +10,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Name| Dates |
 | ---| ---|
 | kalan Knudson Davis | 2020-present|
-| Matthew John Murphy | 2022-present|
+| Matthew J. Murphy | 2022-present|
 | Audrey Pearson | 2018-2019|
 | Amy Tims | 2019-present|
 # Membership
@@ -29,7 +29,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Francis Lapka | 2018-2020|
 | Deborah J. Leslie | 2018-present|
 | Michelle Mascaro | 2018-2021|
-| Matthew John Murphy | 2021-present|
+| Matthew J. Murphy | 2021-present|
 | Elizabeth O'Keefe | 2019-present|
 | Iris O'Brien | 2018-present|
 | Audrey Pearson | 2018-2019|

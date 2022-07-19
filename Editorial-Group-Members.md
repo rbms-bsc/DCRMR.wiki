@@ -17,6 +17,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Name| Dates |
 | ---| ---|
 | Liz Adams | 2021-present|
+| Erin Blake | 2022-present|
 | Amy Brown | 2018-2022|
 | kalan Knudson Davis | 2018-present|
 | Laura Doublet | 2022-present|

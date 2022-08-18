@@ -60,34 +60,34 @@ no modifications needed
 
 ## _Sass
 blockquote, cite, and smallcaps heavily modified  
-`blockquote {  
-  background: $lighter-gray;  
-  margin: 0em 0em 0em 0;  
-  margin-bottom: 0em;  
-  margin-top: 0em;  
-  line-height: 1.3;  
-  padding-top: 0em;  
-  padding-right: 0em;  
-  padding-bottom: 0em;  
-  padding-left: .5em;  
-  border-left: 1.5em solid $background-color;  
-  font-size: 17px;  
-  table{  
-  border: 0px solid black;  
-  }  
-  cite {  
-    font-family: $sans-serif;  
-    font-style: normal;  
-	 font-weight: normal;  
-    font-size: 17 px;  
-    &:before {  
-      padding-right: 0px;  
-    }  
-  }  
-  smallcaps {  
-	font-variant: small-caps;  
-	}  
-}  
+`blockquote {
+  background: $lighter-gray; 
+  margin: 0em 0em 0em 0;
+  margin-bottom: 0em;
+  margin-top: 0em;
+  margin-left: 1.5em;
+  line-height: 1.3;
+  padding-top: 0em;
+  padding-right: 1em;
+  padding-bottom: 0em;
+  padding-left: .5em;
+  font-size: 17px;
+  table{
+  border: 0px solid black;
+  }
+  cite {
+	font-family: $sans-serif;
+    font-style: normal; 
+	 font-weight: 500;  
+    font-size: 17 px;
+    &:before {
+      padding-right: 0px;
+    }
+  }
+  smallcaps {
+	font-variant: small-caps; 
+	}
+} 
 `
 ## _sass/_navigation.scss
 change font families to serif
@@ -105,7 +105,7 @@ change font families to serif
 change system typefaces  
 `/* system typefaces */  
 $serif: Lora, "Palatino Linotype", Georgia, Times, serif !default;  
-$sans-serif: "IBM Plex Sans", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", sans-serif !default;  
+$sans-serif: "IBM Plex Sans", "Inconsolata", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", sans-serif !default;  
 `
 ## _data/navigation.yml
 no modifications needed.  Verify that there were no major structural changes or additions
@@ -149,6 +149,7 @@ If the build fails, step through the summary of the build on the Actions page.  
 | Date| Initials |Comment|
 |---|---|---|
 |2022-01-11|kKD|initial draft; plan to revise and train the trainer next minimal mistakes release cycle|
+|2022-08-18|kKD|updated for font and examples formatting updates|
 
 
 

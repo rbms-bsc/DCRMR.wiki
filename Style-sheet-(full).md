@@ -48,6 +48,8 @@ Markdown:
 
 Prefer example text from the element only.  
 
+Examples are preceded by the bolded label "**Example:**"; the colon is bolded.
+
 Wrap the element text in `<CITE>` tags; this lets us set the formatting via CSS.
 
 If multiple elements are included in the example block, prefer to place each element on a separate line and label each element.  
@@ -63,25 +65,25 @@ Do not italicize book titles in examples, including in parenthetical comments.
 
 Markdown:  
 
-`>Example:  `  
+`>**Example:**  `  
 `><CITE>Example text</CITE>  `
 
-`>Example:  `  
+`>**Example:**  `  
 `>Element1 name: <CITE>Element1 text</CITE>  `  
 `>Element2 name: <CITE>Element2 text</CITE>  `  
-`>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis)  `  
-`>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu)  `  
+`>>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis)  `  
+`>>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu)  `  
 
 Examples of examples from DCRMR, formatted in markdown:
 
-`>Example:  `  
+`>**Example**:  `  
 `><CITE>Philadelphia printed, London reprinted</CITE>`  
 
-`>Example:  `  
+`>**Example**:  `  
 `>Publication statement: <CITE>London : Printed for A. Millar, over-against Catharine-Street in the Strand, M,DCC,LI [1751]</CITE>  `  
-`>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI)  `
+`>>(*Source of information reads*: London: Printed for A. Millar, over-against Catharine-street in the Strand. M,DCC,LI)  `
 
-`>Example:  `  
+`>**Example**:  `  
 `><CITE>The coast of the United States of North America : from New York to St. Augustine / drawn and regulated according the latest surveys and astronomical observations by Edmund Blunt ; D.R. Harrison, sc.</CITE>  `  
 `>Note on statement of responsibility: <CITE>Engraver statement appears at head of title, on the top right corner of the sheet</CITE>`  
 

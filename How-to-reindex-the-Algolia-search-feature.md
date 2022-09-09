@@ -3,7 +3,7 @@
 1. Locate the app associated with the DCRMR webpage.
 1. Click "API Keys" from the left-hand menu.
 1. Copy the Admin API Key to your clipboard (DO NOT use the Search-Only API Key)
-1. Navigate to the root directory of the repository that is synced with your local machine (e.g. C:\blah\blah\blah\DCRMR); make sure that you're on the MasterBranch in GitHub Desktop.
+1. Navigate to the root directory of the repository that is synced with your local machine (e.g. C:\blah\blah\blah\DCRMR); make sure that you're on the main branch in GitHub Desktop.
 1. Open Git Bash on your computer and navigate to the root directory.
 1. Type the following command to re-index the Algolia search app:
 > ALGOLIA_API_KEY=your_admin_api_key bundle exec jekyll algolia

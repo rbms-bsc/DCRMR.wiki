@@ -9,11 +9,11 @@ The most recent release of Minimal mistakes [is here](https://mmistakes.github.i
 
 # How do i update the rbms-bsc/DCRMR with a new release?
 We recommend following the Minimal Mistakes instructions to update files manually.  There are enough tweaks and changes within the DCRMR repository’s code that the process, although tedious, is well-worth doing by hand.  
-1) Start by making a new branch within the rbms-bsc/dcrmr repository.  
+1) Start by making a new development branch within the rbms-bsc/dcrmr repository.  
 2) Open Github Desktop and navigate to this branch within the repository.  
 3) Download the latest release of Minimal Mistakes and replace the files within the theme branch with their updated counterparts from the latest Minimal Mistakes release.  
-4) Make the customizations as listed below and commit all changes back to the theme branch.  
-5) Test before opening a pull request and merging with the master branch.
+4) Make the customizations as listed below and commit all changes back to the development branch.  
+5) Test before opening a pull request and merging with the main branch.
 
 # How long does it take to update the rbms-bsc/DCRMR with a new release?
 Depending on familiarity with the structure of the code repository, plan on anywhere from 4-6 hours.
@@ -117,10 +117,10 @@ no modifications needed.  Verify that there were no major structural changes or 
 no modifications needed.  Verify that there were no major structural changes or additions
 
 # How do i test an updated theme?
-Use the best practices for forks and branches documentation to change the source of a test fork to the branch with the theme updates
+Use the best practices for forks and branches documentation to change the source of a development fork to the branch with the theme updates
 
 # What exactly should i be looking for when i am testing an updated theme?
-You are looking to make sure the DCRMR test fork functions as the production environment does.  A good way to compare the test fork with the production environment is to have the bsc.rbms.info environment on one screen and the test fork open on another screen and perform go through the test tasks and questions simultaneously.  Keep an eye on the URL throughout the testing process.  Don't accidently test the wrong website by mistake.
+You are looking to make sure the DCRMR development fork functions as the production environment does.  A good way to compare the development fork with the production environment is to have the production bsc.rbms.info environment on one screen and the development fork open on another screen and perform go through the test tasks and questions simultaneously.  Keep an eye on the URL throughout the testing process.  Don't accidently test the wrong website by mistake.
 
 To get you started, try performing some of the following tasks and asking yourself the following questions:
 1)  Use the left-menu to navigate to an Element Page.  
@@ -129,7 +129,7 @@ To get you started, try performing some of the following tasks and asking yourse
 4)  Click on an Element hyperlink within a DCRMR instruction to navigate to  another Element Page.  
 5)  Verify the left-menu is advancing to the Element page within the text (N.B. doesn't work for Chapter Pages, Element Pages only).  
 6)  Verify the footer text regarding licensing looks correct and no copyright symbol is present.  
-7)  Analyze the overall look of the test site.  Are all the fonts and formatting generally the same as the production site?  
+7)  Analyze the overall look of the development site.  Are all the fonts and formatting generally the same as the production site?  
 8) Does the top header have all the correct options?  Is there anything extra or anything missing?  Click on them, do they work?  
 9) Use the search function.  Does it work?  (Note, the results will be for the bsc.rbms.info site and that is ok, just don’t accidentally test the wrong website by clicking on one)  
 10) Look at the example formatting.  Does the font look correct?  Is the CSS displaying the example text as it should?  
@@ -140,10 +140,10 @@ To get you started, try performing some of the following tasks and asking yourse
 15) Look at small caps formatting (see 0.4.21.1) make sure it looks ok.
 
 # How much time should i spend testing the updated theme?
-No more than 1-2 hours at the very most.  Previous theme tests have take from anywhere from 15 to an hour (30 minutes would be ideal).  If there is something really really wrong, it will make itself apparent to a sharp eye quickly.  We are just trying to catch the bigger things before merging with the master.
+No more than 1-2 hours at the very most.  Previous theme tests have take from anywhere from 15 to an hour (30 minutes would be ideal).  If there is something really really wrong, it will make itself apparent to a sharp eye quickly.  We are just trying to catch the bigger things before merging with the main.
 
 # What if the GitHub Pages build fails?
-If the build fails, step through the summary of the build on the Actions page.  There will be a clue to which part of the build is choking.  The build failing could be due to a modification being added or code being removed incorrectly.  If the GitHub Pages build fails after merging with master or any other problems are encountered revert to previous state.
+If the build fails, step through the summary of the build on the Actions page.  There will be a clue to which part of the build is choking.  The build failing could be due to a modification being added or code being removed incorrectly.  If the GitHub Pages build fails after merging with main or any other problems are encountered revert to previous state.
 
 # Version history
 | Date| Initials |Comment|

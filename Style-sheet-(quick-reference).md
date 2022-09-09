@@ -78,5 +78,5 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 * <u>Element name</u>, brief definition or explanation
 
 ## Creation & latest update
-| Created | 2020-09-08 | alt | --- |
-| Latest update | 2022-09-09| alt | glossary update (lowercase term, italicize conjunctions)|
+Created: 2020-09-08 by alt  
+Latest update: 2022-09-09 by alt (glossary update (lowercase term, italicize conjunctions))

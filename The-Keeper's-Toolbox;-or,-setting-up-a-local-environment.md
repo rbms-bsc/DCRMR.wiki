@@ -5,7 +5,7 @@ This wiki documentation will walk through installing software and readying an en
 Let's say the RBMS RDA Editorial Group has requested a series of small css formatting tweaks.  Without using the localhost, you would have to git commit, git push, wait for GitHub Pages to build and deploy those changes, see if you actually like the results, and then start the whole process over again if you don't with making yet more tweaks.  Using these instructions can help you test out changes such as this in *almost* real-time.  It also helps to spot typos or other formatting errors while adding new instructions by previewing work done before committing that work to GitHub.
 
 # What tools will i need to install?
-You will need to install Ruby, the Ruby Jekyll gem, the Aligolia gem, the bundler gem, Notepad++, and GitHub Desktop.  If you are a Windows user, we also recommend installing Git Bash.  Mostly, you’ll only need to follow the instructions for installation once at the initial setup per machine. 
+You will need to install Ruby, the Ruby Jekyll gem, the Algolia gem, the bundler gem, Notepad++, and GitHub Desktop.  If you are a Windows user, we also recommend installing Git Bash.  Mostly, you’ll only need to follow the instructions for installation once at the initial setup per machine. 
 
 # Do i **HAVE** to use these tools?  What if i like using X tool or Y method instead?
 The workflow listed below is one that we've tried and tested and found to be true (and relatively easy to teach to new Keepers).  We've tried to stick with tools that are free and/or open source (in the spirit of DCRMR).  You do what works for you.  You are the Keeper now.  This is what has been working for us (and in all transparency, in a largely Windows-based environment).
@@ -31,9 +31,9 @@ We strongly recommend following [these prompts](https://desktop.github.com/) to 
 Notepad++ is a life changing experience.  Prepare your body by [following these instructions](https://notepad-plus-plus.org/downloads/) for your own operating system.
 
 # How do i clone the remote repository to my machine?
-1. Open Github Desktop.
+1. Open GitHub Desktop.
 1. Select the File menu and click “Clone a repository” (or follow the instructions [Cloning a repository from GitHub to GitHub Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)).  Generally, you'll only have to clone the repository to your local machine once during the initial setup.
-1. Copy and paste the https://blah.git from the bright green code dropdown button on the middle of the repository code page on the repository website (You will have to do this twice in two different folder structures.  Once for production: rbms-bsc / DCRMR and once for development: dcrmr/ dcrmr.github.io)
+1. Copy and paste the https://blah.git from the bright green code dropdown button on the middle of the repository code page on the repository website (You will have to do this twice in two different folder structures.  Once for production: rbms-bsc/DCRMR and once for development: dcrmr/ dcrmr.github.io)
 1. Fetch the origin for good measure.
 
 # Where is the cloned repository on my machine?
@@ -66,7 +66,7 @@ Make sure that the [DCRMR preferred fonts](https://github.com/rbms-bsc/DCRMR/wik
 
 **N.B.** Keep an eye on the domain throughout the development process.  There are various links (e.g., clicking on the cover image or doing a search) that will take you back to the production version of the website.  This generally just causes mirthful Keeper confusion rather than harm.  
 
-**N.B.** Always be aware and LOOK at where your commits are going  (this will also show at the top of a Git Terminal) to see whether you are in the production or forked repository AND which branch you are committing to within that repository.  You should never make changes to the master repository without testing and/or editorial permission.  Commits should generally be made on a branch.
+**N.B.** Always be aware and LOOK at where your commits are going  (this will also show at the top of a Git Terminal) to see whether you are in the production or forked repository AND which branch you are committing to within that repository.  You should never make changes to the main branch without testing and/or editorial permission.  Commits should generally be made on a development branch.
 
 ## Okay, i like what i did.  How do i make those changes appear in GitHub?
 Save your changes.  Open GitHub Desktop.  Review the changed files.  Comment and commit to the repository.  Push the changes back to remote.  Again, please review the official GitHub documentation on [Git Commit](https://github.com/git-guides/git-commit) and [Git Push](https://github.com/git-guides/git-push).  Also make sure to review the local documentation on [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches).

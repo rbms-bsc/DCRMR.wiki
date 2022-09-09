@@ -27,14 +27,14 @@ Use `*italics*` to emphasize text
 
 ## Glossary
 
-`<a name="Term">Term</a>  `  
-`Definition of term. See also [Term 2](/DCRMR/glossary/#Term-2).`
+`<a name="term">term</a>  `  
+`Definition of term. *See also* [term 2](/DCRMR/glossary/#term-2).`
 
-`<a name="Term-with-multiple-words">Term with multiple words</a>  `  
-`1\. First definition of term. 2. Second definition of term. 3. Third definition of term. See also [Term 2](/DCRMR/glossary/#Term-2) and [Term 3](/DCRMR/glossary/#Term-3).  `
+`<a name="term-with-multiple-words">term with multiple words</a>  `  
+`1\. First definition of term. 2. Second definition of term. 3. Third definition of term. *See also* [term 2](/DCRMR/glossary/#term-2) *and* [term 3](/DCRMR/glossary/#term-3).  `
 
-`<a name="Term">Term</a>  `  
-`See [Term 2](/DCRMR/glossary/#Term-2).`
+`<a name="term">term</a>  `  
+`*See* [term 2](/DCRMR/glossary/#term-2).`
 
 ## Links (external)
 Follow URL (in parentheses) with {:target="_blank"}
@@ -77,8 +77,8 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 * <u>Element name</u>, brief definition or explanation
 * <u>Element name</u>, brief definition or explanation
 
-## Version history
+## Creation & latest update
 | Date | Initials | Comment |
 | ---| ---| ---|
 | 2020-09-08 | alt | Created page |
-| 2020-09-13| alt | additions|
+| 2022-09-09| alt | glossary update (lowercase term, italicize conjunctions)|

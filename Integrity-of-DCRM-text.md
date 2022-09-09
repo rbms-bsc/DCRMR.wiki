@@ -3,7 +3,7 @@ Do not change wording in future modules unless it clarifies an ambiguity, correc
 
 # Goal: 
 Don't want to make cosmetic changes that might lead someone to think there's a substantial change. Rare materials catalogers with the relevant background should be able to move between modules and see only the substantial differences.
-Note: this doesn't mean that DCRM(B) is the "master" copy as such. DCRM is cumulative. If Serials, Music, Manuscripts, etc., publishes something new that's relevant first, that's the text to use. See and for new text.
+Note: this doesn't mean that DCRM(B) is the "main" copy as such. DCRM is cumulative. If Serials, Music, Manuscripts, etc., publishes something new that's relevant first, that's the text to use. See and for new text.
 
 ## Appendices 
 Appendixes A through G are fixed, standard, DCRM appendixes, so if you skip one, you have to have a page for it saying it's not used for that module; appendixes from H onward can be reassigned as needed for each module.

@@ -120,6 +120,8 @@ When creating the anchor for a term comprising multiple words, add a hyphen betw
 
 Cross-referenced terms are formatted as links and preceded by "see" or "see also". "See" and "see also" are italicized, as are conjunctions in the cross-reference statement.
 
+When there are multiple cross-references, cross-referenced terms are listed in alphabetical order. 
+
 If a term has multiple definitions, number them; do not format as list. In order to prevent markdown from auto-formatting it as a list, insert a "&#92;" between the "1" and "." (i.e., "1&#92;. First definition").
 
 DCRMR text:  
@@ -309,4 +311,4 @@ Exceptions: preface the exception with "*Exception*:" and begin the text with a 
 ## Creation & latest update
 
 Created: 2020-09-08 by alt  
-Latest update: 2022-09-09 by alt (glossary update (lowercase term, italicize conjunctions))
+Latest update: 2022-09-12 by alt (glossary update (multiple x-refs))

@@ -69,5 +69,5 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [**depreciated 2022-09-15** Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR)
 
 ## Creation & latest update
-Created: 2020-08-19 by kKD
+Created: 2020-08-19 by kKD  
 Latest update: 2022-09-15 by kKD (added depreciated docs section)

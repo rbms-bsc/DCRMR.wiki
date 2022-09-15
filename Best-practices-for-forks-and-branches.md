@@ -49,7 +49,6 @@ The DCRMR+Graphics instructions are currently under public review with the Bibli
 # The internal/external review is over.  Should i delete the development fork?
 No.  You shouldn’t have to delete the fork.  You can delete the GitHub Pages environment (Settings > Environments > Trash can icon).  This will remove the development website from Github pages when you don’t want it publicly available.  You can redeploy the environment again later as needed.  In the event you need to delete a fork the instructions are here (Settings > Options > Danger Zone > Delete this repository).  DO NOT DELETE THE rbms-bsc / DCRMR repository by mistake lest you upset the Keepers mightily.
 
-# Version history
-| Date| Initials |Comment|
-|---|---|---|
-|2022-01-13|kKD|initial draft|
+## Creation & latest update  
+Created: 2022-01-03 by kKD  
+Latest update: 2022-08-24 by kKD (main branch switchover)

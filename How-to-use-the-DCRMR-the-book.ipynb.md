@@ -60,8 +60,6 @@ You will need the following packages to run the script.
 # What do i do next?
 See [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing) for next steps.
 
-|Date|Initials|Comment|
-|---|---|---|
-|2020-08-19|kkd|Created page|
-|2021-04-13|kkd|Updated page and links; depreciated Public review script instructions and added relevant sections here |
-|2022-02-04|kkd|Updated script and documentation to use docxcompser library which fixed many formatting problems from version 1|
+## Creation & latest update  
+Created: 2020-08-19 by kKD  
+Latest update: 2022-02-04 by kKD (updated python packages to use docxcompser after revising script)

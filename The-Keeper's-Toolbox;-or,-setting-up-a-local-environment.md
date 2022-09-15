@@ -73,3 +73,7 @@ Save your changes.  Open GitHub Desktop.  Review the changed files.  Comment and
 
 # How do i stop the local development environment when i’m done?
 In the terminal window tasked with compiling the website on localhost, type Ctrl+C.  
+
+## Creation & latest update  
+Created: 2022-03-02 by kKD  
+Latest update: 2022-09-09 by kKD (main branch switchover)

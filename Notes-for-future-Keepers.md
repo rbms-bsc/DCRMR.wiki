@@ -42,11 +42,6 @@ During this process, it was important that we stayed in sync with each other, ed
 
 (Technically, one person could edit the target file and then edit the links. We did it as a joint project because it let us check each other's work and talk to another human being during a very tedious and sometimes confusing process. (It's very easy to trip yourself up.))
 
-
-## Version history
-| Date | Initials | Comment |
-| ---| ---| ---|
-| 2020-08-19 |kkd |Created version history |
-| 2020-08-26 |alt |Started Unicode chart |
-| 2020-10-08 | alt | Added note re: specced integrated Extent of manifestation|
-| 2020-04-14 | kkd | maintenance |
+## Creation & latest update  
+Created: 2020-08-18 by rbms-bsc   
+Latest update: 2021-04-14 by kKD  (link maintenance)

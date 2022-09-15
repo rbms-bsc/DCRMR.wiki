@@ -8,8 +8,6 @@
 6. Upload a the new XML-sitemap to [Google Console](https://search.google.com/search-console/welcome) (this forces Google to reindex the website).
 7. Update the order of the text for any relevant scripts contained in the Python scripts for Keepers folder.
 
-
-|date|initials|notes|
-|---|---|---|
-|2020-11-19|kkd|initial braindump|
-|2021-04-14|kkd|Update links and maintenance|
+## Creation & latest update  
+Created: 2020-11-19 by kKD  
+Latest update: 2021-04-14 by kKD (link maintenance)

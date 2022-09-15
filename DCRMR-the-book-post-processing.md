@@ -145,3 +145,7 @@ Deprecate the previous PDF and upload this one to the GitHub Repository. The PDF
 Change the file name of the previous PDF to "DCRM RDA edition YYYY MM DD", where "YYYY MM DD" is the date it was compiled (present in the header).
 
 Upload the new PDF. If necessary, change its name to "DCRM RDA edition". The link in the Preface should still work, since the filename is the same.
+
+## Creation & latest update  
+Created: 2022-02-03 by alt  
+Latest update: 2022-02-03 by alt (updated due to revised script)

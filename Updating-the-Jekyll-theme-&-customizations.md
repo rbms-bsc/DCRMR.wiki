@@ -145,11 +145,8 @@ No more than 1-2 hours at the very most.  Previous theme tests have take from an
 # What if the GitHub Pages build fails?
 If the build fails, step through the summary of the build on the Actions page.  There will be a clue to which part of the build is choking.  The build failing could be due to a modification being added or code being removed incorrectly.  If the GitHub Pages build fails after merging with main or any other problems are encountered revert to previous state.
 
-# Version history
-| Date| Initials |Comment|
-|---|---|---|
-|2022-01-11|kKD|initial draft; plan to revise and train the trainer next minimal mistakes release cycle|
-|2022-08-18|kKD|updated for font and examples formatting updates|
-
+## Creation & latest update  
+Created: 2022-01-11 by kKD  
+Latest update: 2022-09-09 by kKD  (main branch switchover)
 
 

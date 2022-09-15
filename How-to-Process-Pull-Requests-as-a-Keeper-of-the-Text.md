@@ -34,8 +34,6 @@ View the page in the most [recent website deployment](https://github.com/rbms-bs
 1. Annotate your paper copy of DCRM(B) with the new numbering.
 1. Add new numbering to the [Appendix K](https://github.com/rbms-bsc/DCRMR/blob/master/_pages/Appendices/Appendix-k.md).
 
-## Version history
-| Date | Initials | Comment |
-| ---| ---| ---|
-| 2020-08-19 |kkd | Created version history |
-| 2021-04-13 |kkd | link maintenance and updates |
+## Creation & latest update  
+Created: 2020-08-19 by kKD  
+Latest update: 2021-04-13 by kKD (link maintenance)

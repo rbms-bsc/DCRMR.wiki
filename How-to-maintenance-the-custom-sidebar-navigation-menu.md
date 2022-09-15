@@ -61,8 +61,6 @@ This is an excerpt from the navigation.yml file
         url: /DCRMR/title/Title-proper/
 `
 
-## Version history
-| Date | Initials | Comment |
-| ---| ---| ---|
-| 2020-08-19 |kkd |Created version history |
-|2021-04-13 |kkd|Update to current practice|
+## Creation & latest update  
+Created: 2022-06-30 by kKD  
+Latest update: 2021-04-13 by kKD (subdomain switchover)

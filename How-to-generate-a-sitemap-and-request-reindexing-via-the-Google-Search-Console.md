@@ -16,8 +16,6 @@ Navigate to [xml-sitemaps.com](https://www.xml-sitemaps.com/) and type in "https
 # How to add new sitemap to the Google Search Console
 As mentioned previously, log into the [Google Search Console](https://cse.google.com/cse/) under >Index >Sitemaps and submit the location of the updated sitemap.  There are two properties for DCRMR update the https://bsc.rbms.info/ one.
 
-|Date| Initials |Comment|
-|---|---|---|
-|2020-12-07|kkd|initial braindump|
-|2020-01-29|kkd|updates due to subdomain change|
-|2021-04-13|kkd|update links and maintenance |
+## Creation & latest update  
+Created: 2020-12-07 by kKD  
+Latest update: 2021-04-13 by kKD (subdomain switchover)

@@ -40,34 +40,34 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 
-## Depreciated Documentation
+## Deprecated Documentation
 
-[**depreciated 2022-09-15** DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
+[**Deprecated 2022-09-15** DCRM Editorial Guidelines and Errata](https://github.com/rbms-bsc/DCRMR/wiki/DCRM-Editorial-Guidelines-and-Errata)
 
-[**depreciated 2022-09-15** How to populate a new Entity Markdown file](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Entity-Markdown-file)
+[**Deprecated 2022-09-15** How to populate a new Entity Markdown file](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Entity-Markdown-file)
 
-[**depreciated 2022-09-15** How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)
+[**Deprecated 2022-09-15** How to populate a new Glossary page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Glossary-Page)
 
-[**depreciated 2022-09-15** How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
+[**Deprecated 2022-09-15** How to populate a new Prelims page](https://github.com/rbms-bsc/DCRMR/wiki/How-to-populate-a-new-Prelims-Page)
 
-[**depreciated 2020-12-05** How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
+[**Deprecated 2020-12-05** How to reindex the Algolia search feature](https://github.com/rbms-bsc/DCRMR/wiki/How-to-reindex-the-Algolia-search-feature)
 
-[**depreciated 2021-04-13** How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
+[**Deprecated 2021-04-13** How to use the Appendix K generator.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Appendix-K-generator.ipynb)
 
-[**depreciated 2021-04-13** How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
+[**Deprecated 2021-04-13** How to use the Public review script.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-Public-review-script.ipynb)
 
-[**depreciated 2022-09-15** Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary)
+[**Deprecated 2022-09-15** Preparing the glossary](https://github.com/rbms-bsc/DCRMR/wiki/Preparing-the-glossary)
 
-[**depreciated 2022-09-15** Roles, succession planning, and account access](https://github.com/rbms-bsc/DCRMR/wiki/Roles,-Succession-planning,-and-account-access)
+[**Deprecated 2022-09-15** Roles, succession planning, and account access](https://github.com/rbms-bsc/DCRMR/wiki/Roles,-Succession-planning,-and-account-access)
 
-[**depreciated 2022-09-15** Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
+[**Deprecated 2022-09-15** Chapter Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Chapter-Template-for-DCRMR)
 
-[**depreciated 2022-09-15** Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR)
+[**Deprecated 2022-09-15** Entity Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Entity-Template-for-DCRMR)
 
-[**depreciated 2022-09-15** Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
+[**Deprecated 2022-09-15** Glossary Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Glossary-Page-Template-for-DCRMR)
 
-[**depreciated 2022-09-15** Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR)
+[**Deprecated 2022-09-15** Preliminaries Template for DCRMR](https://github.com/rbms-bsc/DCRMR/wiki/Template:-Preliminaries-Template-for-DCRMR)
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-09-15 by kKD (added depreciated docs section)
+Latest update: 2022-09-15 by kKD (added deprecated docs section)

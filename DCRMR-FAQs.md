@@ -64,5 +64,5 @@ You may contact the editors via email: dcrm.rda@gmail.com
 
 
 ## Creation & latest update
-Created: 2022-01-05 by efh
+Created: 2022-01-05 by efh  
 Latest update: 2022-09-28 by jlg (updated timeline on LC/PCC adoption of Official RDA Toolkit)

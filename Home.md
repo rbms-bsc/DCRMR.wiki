@@ -24,7 +24,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
 
-[Keeper checklist when adding new element pages](https://github.com/rbms-bsc/DCRMR/wiki/Keeper-checklist-when-adding-new-element-pages)
+[Renaming or adding element pages: best practices and checklist](https://github.com/rbms-bsc/DCRMR/wiki/Renaming-or-adding-element-pages:-best-practices-and-checklist)
 
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 

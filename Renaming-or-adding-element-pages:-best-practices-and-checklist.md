@@ -33,15 +33,16 @@ Commit named [2022-09-28 Manifestation described by architectural changes](https
 
 
 # Checklist for adding an element page in DCRMR
-It is easier to just copy and paste a short *.md file (e.g, Note on identifier for manifestation is fairly short) than to create one a completely new one from scratch. 
+It is easier to just copy and paste a short *.md file (e.g, Note on [identifier for manifestation](https://bsc.rbms.info/DCRMR/identifiers/Note-on-identifier-for-manifestation/) is fairly short) than to create one a completely new one from scratch. 
 1. Copy and paste an *.md file into the appropriate _pages subfolder
 2. Open the file and edit the title and permalink at the top of the file in the yaml section
+3. Replace contents of file with [placeholder text](https://bsc.rbms.info/DCRMR/mathematical-details/) or editor approved text from the release.
 3. Adjust the embedded links within navigational arrows on the previous and next pages following the new *.md file according to the order of the text.
 4. Add the title and permalink on the chapter page according to the order of the text.
-4. Add the title and permalink to the navigation.yml file within the _data folder.  
-5. Add the file to the order of the text within the DCRMRthebook.ipynb within the _Python Scripts for Keepers folder. 
-6. Test the navigation between the pages on localhost.
-7. Commit changes.
+5. Edit the navigation.yml file within the _data folder to add the title and permalink to the page. 
+6. Add the file to the order of the text within the DCRMRthebook.ipynb within the _Python Scripts for Keepers folder. 
+7. Test the navigation between the pages on localhost.
+8. Commit changes.
 
 # Before merging the release into the main branch
 1. Run a broken link checker and fix any broken links

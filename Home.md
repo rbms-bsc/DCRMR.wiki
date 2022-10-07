@@ -4,6 +4,26 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Table of Contents
 
+## General information
+
+[DCRMR FAQs](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-FAQs)  
+
+[Major changes from DCRM(B)](https://github.com/rbms-bsc/DCRMR/wiki/Major-changes-from-DCRM(B))  
+
+[Preferred fonts](https://github.com/rbms-bsc/DCRMR/wiki/Preferred-fonts)  
+
+[Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)  
+
+[**DRAFT 2022-10-07** Changelog versioning system](https://github.com/rbms-bsc/DCRMR/wiki/Changelog-versioning-system)  
+
+## RBMS RDA Editorial Group information
+
+[Editorial Group members](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-Members)  
+
+[Onboarding new group members](https://github.com/rbms-bsc/DCRMR/wiki/Onboarding-new-group-members)  
+
+[Editor transitions and onboarding](https://github.com/rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding)  
+
 ## Editorial guidance
 
 [Closing GitHub issues](https://github.com/rbms-bsc/DCRMR/wiki/Closing-GitHub-issues)
@@ -11,6 +31,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [DCRMR Editorial Guidelines](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-Editorial-Guidelines)
 
 [Integrity of the DCRM text](https://github.com/rbms-bsc/DCRMR/wiki/Integrity-of-DCRM-text)
+
+[Principles for required and optional notes](https://github.com/rbms-bsc/DCRMR/wiki/Principles-for-required-and-optional-notes)  
 
 [Style sheet - full](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full))
 
@@ -70,4 +92,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-09-15 by kKD (added deprecated docs section)
+Latest update: 2022-10-07 by ALT (updated TOC to include all wiki pages; added TOC categories for General information and RBMS RDA Editorial Group information)

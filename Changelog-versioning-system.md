@@ -1,5 +1,3 @@
-**DRAFT DRAFT DRAFT** 
-
 ## What is a changelog?
 
 A changelog is traditionally used in versioned software to keep a chronological record of all of the changes made in each version of a project. 
@@ -116,4 +114,4 @@ DCRMR’s versioning borrows heavily from the implementation of semantic and chr
 ## Creation & latest update
 
 Created: 2022-10-06 by alt  
-Latest update: YYYY-MM-DD
+Latest update: 2022-11-05 by alt, removed draft status

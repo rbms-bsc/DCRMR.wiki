@@ -127,9 +127,11 @@ Becomes
 > X.X.x.05  
 > X.X.x.1  
 
-## Version history
-| Date | Initials | Comment |
-| ---| ---| ---|
-| 2020-09-13|alt|created page |
-{2021-01-22 | alt|tweaks in X.X.2 and X.X.3|
+## Deprecation 
 
+**Placeholder, added Nov. 5, 2022**
+
+## Creation & latest update
+
+Created: 2020-09-13 by alt  
+Latest update: 2022-11-05 by alt (added placeholder for deprecation)

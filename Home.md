@@ -18,6 +18,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)  
 
+[**PLACEHOLDER** Deprecated citation numbers list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list
+
 [**DRAFT Nov. 5, 2022** Temporary citation numbers for editorial work](https://github.com/rbms-bsc/DCRMR/wiki/Temporary-citation-numbers-for-editorial-work)
 
 ## RBMS RDA Editorial Group information
@@ -96,4 +98,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-1105 by ALT (added citation number section and added citation pages for temporary and deprecated citation numbers; removed DRAFT from Changelog page)
+Latest update: 2022-11-05 by ALT (added citation number section and added citation pages for temporary and deprecated citation numbers; removed DRAFT from Changelog page)

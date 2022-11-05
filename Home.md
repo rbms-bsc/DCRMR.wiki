@@ -12,9 +12,13 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Preferred fonts](https://github.com/rbms-bsc/DCRMR/wiki/Preferred-fonts)  
 
+[Changelog versioning system](https://github.com/rbms-bsc/DCRMR/wiki/Changelog-versioning-system)  
+
+## Citation numbers  
+
 [Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)  
 
-[**DRAFT 2022-10-07** Changelog versioning system](https://github.com/rbms-bsc/DCRMR/wiki/Changelog-versioning-system)  
+[**DRAFT Nov. 5, 2022** Temporary citation numbers for editorial work](https://github.com/rbms-bsc/DCRMR/wiki/Temporary-citation-numbers-for-editorial-work)
 
 ## RBMS RDA Editorial Group information
 
@@ -92,4 +96,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-10-07 by ALT (updated TOC to include all wiki pages; added TOC categories for General information and RBMS RDA Editorial Group information)
+Latest update: 2022-1105 by ALT (added citation number section and added citation pages for temporary and deprecated citation numbers; removed DRAFT from Changelog page)

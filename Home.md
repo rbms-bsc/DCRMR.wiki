@@ -64,6 +64,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing)
 
+[**PLACEHOLDER 2022-06-11** How to use the CitationDumper.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-CitationDumper.ipynb)
+
 [Updating the Jekyll theme & customizations](https://github.com/rbms-bsc/DCRMR/wiki/Updating-the-Jekyll-theme-&-customizations)
 
 [How to change the cover art](https://github.com/rbms-bsc/DCRMR/wiki/How-to-change-the-cover-art)
@@ -100,4 +102,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-06 by ALT (added placeholder page link for interim citation numbers)
+Latest update: 2022-11-06 by ALT (added placeholder page link for interim citation numbers, how to use CitationDumper.ipynb)

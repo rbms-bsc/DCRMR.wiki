@@ -2,7 +2,7 @@
 **2022-11-05**  
 **TESTING OPTIONS, 2022-11-06 -- IGNORE ANYTHING YOU SEE ON THIS PAGE**  
 
-cutting and pasting from .txt file
+## cutting and pasting from .txt file
 
 i.01.1
 i.01.11
@@ -13,10 +13,12 @@ i.01.13
 i.01.13.1
 i.01.14  
 
-cutting and pasting from Excel  
+## cutting and pasting from Excel  
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
+
+
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -87,12 +89,27 @@ i.01.14
 
 </html>
 
-Exporting excel as tab separated file, then cutting and pasting
+## Exporting excel as tab separated file, then cutting and pasting
 
+i.01.1
+i.01.11
+i.01.11.1
+i.01.12
+i.01.12.1
+i.01.13
+i.01.13.1
+i.01.14
 
+## cutting and pasting from text and then manually adding teh two-space line breaks
 
-
-
+i.01.1  
+i.01.11  
+i.01.11.1  
+i.01.12  
+i.01.12.1  
+i.01.13  
+i.01.13.1  
+i.01.14  
 
 
 ## Creation & latest update  

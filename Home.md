@@ -18,15 +18,15 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)  
 
-[**PLACEHOLDER** Deprecated citation numbers list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list)
+[**DRAFT Nov. 6, 2022** Deprecated citation numbers list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list)
 
 [**DRAFT Nov. 5, 2022** Temporary citation numbers for editorial work](https://github.com/rbms-bsc/DCRMR/wiki/Temporary-citation-numbers-for-editorial-work)
 
 [**PLACEHOLDER** Interim citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Interim-citation-numbers)  
 
-[**PLACEHOLDER** Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)  
+[**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
 
-[**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))
+[**PLACEHOLDER** Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
 
 ## RBMS RDA Editorial Group information
 
@@ -61,6 +61,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 [Renaming or adding element pages: best practices and checklist](https://github.com/rbms-bsc/DCRMR/wiki/Renaming-or-adding-element-pages:-best-practices-and-checklist)
 
 [**PLACEHOLDER 2022-11-08** Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text)  
+
+[**PLACEHOLDER 2022-11-08** How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
 
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
@@ -108,4 +110,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-08 by ALT (added placeholder page link for: text integration for keepers; citation number maintenance and deprecation)
+Latest update: 2022-11-08 by ALT (added placeholder page link for: text integration for keepers; citation number maintenance and deprecation; how to sync the development fork)

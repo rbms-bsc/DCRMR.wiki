@@ -58,6 +58,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Renaming or adding element pages: best practices and checklist](https://github.com/rbms-bsc/DCRMR/wiki/Renaming-or-adding-element-pages:-best-practices-and-checklist)
 
+[**PLACEHOLDER 2022-11-08** Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text)  
+
 [How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
 
 [How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
@@ -104,4 +106,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-06 by ALT (added placeholder page link for interim citation numbers, how to use CitationDumper.ipynb, procedures for renumbering the text)
+Latest update: 2022-11-08 by ALT (added placeholder page link for text integration for keepers)

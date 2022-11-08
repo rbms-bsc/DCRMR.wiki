@@ -24,6 +24,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [**PLACEHOLDER** Interim citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Interim-citation-numbers)  
 
+[**PLACEHOLDER** Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)  
+
 [**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))
 
 ## RBMS RDA Editorial Group information
@@ -106,4 +108,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-08 by ALT (added placeholder page link for text integration for keepers)
+Latest update: 2022-11-08 by ALT (added placeholder page link for: text integration for keepers; citation number maintenance and deprecation)

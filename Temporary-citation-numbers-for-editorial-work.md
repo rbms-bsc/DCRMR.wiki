@@ -23,7 +23,7 @@ Temporary citation numbers:
    * The Keepers of the Text will review all locations that need citation numbers, flagged by temporary citation numbers that include an "X.X", and assign a citation number as appropriate
 * Do not need to appear in order – they can be out of order due to drafted text being rearranged in the gdocs
    * The Keepers of the Text will review all locations that need citation numbers, and they will assign numbers that are in order
-Don’t change a temporary citation number; if you assign a new temporary citation number, it will break any cross-references that point to the former temporary citation number
+   * Don’t change a temporary citation number; if you assign a new temporary citation number, it will break any cross-references that point to the former temporary citation number
 
 General guidance about assigning temporary citation numbers follows. If you have any questions or aren’t sure what to do when assigning a temporary citation number, please contact the Keepers of the Text.
 
@@ -89,14 +89,14 @@ Inserted section, with new instructions:
 
 ### Inserted elements  
 
-Do not assign a temporary citation number to a new element. Contact the Keepers of the Text, who will assign the element a citation number and update the site architecture in the development fork so that the new element has a place to go.
+Do not assign a temporary citation number to a new element. Contact the Keepers of the Text, who will assign the element a citation number and update the site architecture in the development branch so that the new element has a place to go.
 
 When assigning temporary citation numbers within a new element:
 * look to the guidance in [DCRMR Wiki: Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)
 * end all section numbers with "0X.X"
 * end all instruction numbers with "X.X" 
 * do not worry about if the temporary citation numbers are "correct"; all numbers will be reviewed and finalized by the Keepers of the Text
-contact the Keepers of the Text if you’re not sure what to do
+* contact the Keepers of the Text if you’re not sure what to do
 
 ## A note on interim citation numbers (i.e., the .Y.Y numbers)
 
@@ -121,4 +121,4 @@ The Keepers flag the latter with .Y.Y so that they know those numbers can be cha
  
 ## Creation & latest update
 Created: 2022-11-05 by ALT  
-Latest update: YYYY-MM-DD
+Latest update: 2022-11-10 by ALT

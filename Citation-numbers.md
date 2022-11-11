@@ -129,9 +129,18 @@ Becomes
 
 ## Deprecation 
 
-**Placeholder, added Nov. 5, 2022**
+**DRAFT 2022-11-10**
+
+Citation numbers are not reused. 
+
+A citation number may be deprecated if:
+* an element is deprecated
+* text, either of an individual instruction or a distinct section, is moved or deleted
+* an instruction is substantively edited and becomes, in effect, an entirely new instruction
+
+Deprecated citation numbers will be placed on the [Deprecated citation number list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list). Deprecated citation numbers may include two-part citation numbers for elements, three-part citation numbers for sections, and four-part citation numbers for individual instructions.
 
 ## Creation & latest update
 
 Created: 2020-09-13 by alt  
-Latest update: 2022-11-05 by alt (added placeholder for deprecation)
+Latest update: 2022-11-11 by alt (added deprecation section draft)

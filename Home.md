@@ -60,7 +60,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Renaming or adding element pages: best practices and checklist](https://github.com/rbms-bsc/DCRMR/wiki/Renaming-or-adding-element-pages:-best-practices-and-checklist)
 
-[**PLACEHOLDER 2022-11-08** Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text)  
+[Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text)  
 
 [**PLACEHOLDER 2022-11-08** How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
 
@@ -110,4 +110,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-08 by ALT (noted interim citation number page as draft)
+Latest update: 2022-11-11 by ALT (updated status of procedures for integrating text for keepers page)

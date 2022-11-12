@@ -26,7 +26,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
 
-[**PLACEHOLDER** Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
+[Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
 
 ## RBMS RDA Editorial Group information
 
@@ -110,4 +110,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-11 by ALT (updated status of procedures for integrating text for keepers page)
+Latest update: 2022-11-11 by ALT (updated status of citation number maintenance and deprecation)

@@ -1,7 +1,4 @@
-**DRAFT DRAFT DRAFT DRAFT  
-Nov. 6, 2022**  
-
-Deprecated citation numbers list, current to release 2022.2.0.0 (Nov. XX, 2022).
+Deprecated citation numbers list, current to release 2022.2.0.0 (Nov. 15, 2022).
 
 1.215.31  
 1.215.31.1  
@@ -72,4 +69,4 @@ Deprecated citation numbers list, current to release 2022.2.0.0 (Nov. XX, 2022).
 
 ## Creation & latest update  
 Created: 2022-11-05 by ALT  
-Latest update: 2022-11-06 by ALT (added deprecated citation numbers list for release 2022.2.0.0)
+Latest update: 2022-11-15 by ALT (removed draft status)

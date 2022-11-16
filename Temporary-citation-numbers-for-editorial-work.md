@@ -1,6 +1,3 @@
-**DRAFT DRAFT DRAFT**  
-**2022-11-05**
-
 ## Temporary citation numbers
 
 When editing DCRMR text, especially when integrating instructions from new formats, an editorial group member may need to assign a temporary citation number for a new instruction or section. 
@@ -121,4 +118,4 @@ The Keepers flag the latter with .Y.Y so that they know those numbers can be cha
  
 ## Creation & latest update
 Created: 2022-11-05 by ALT  
-Latest update: 2022-11-10 by ALT
+Latest update: 2022-11-15 by alt (removed draft status)

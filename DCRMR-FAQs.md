@@ -1,4 +1,4 @@
-We received a number of questions during the public review for DCRMR. A few came up more than once, so we wanted to compile the answers to these frequently asked questions in one convenient place. We will expand the list as needed.
+We received a number of questions during the public review for DCRMR. A few came up more than once, so we wanted to compile the answers to these frequently asked questions in one convenient place.  We have expanded the FAQ during subsequent releases.
 
 **Will the earlier DCRM manuals (e.g., DCRM(B)) be deprecated?**
 
@@ -14,7 +14,7 @@ No. At this time, the Library of Congress and Program for Cooperative Cataloging
 
 **How much does DCRMR cost?**
 
-DCRMR is free to all users! The electronic text is available [here](https://bsc.rbms.info/DCRMR) and a downloadable PDF is available [here](https://bsc.rbms.info/assets/pdfs/DCRM%20RDA%20edition.pdf).
+DCRMR is free to all users! The electronic text is available [here](https://bsc.rbms.info/DCRMR) and a downloadable PDF is available in the [PDF folder](https://github.com/rbms-bsc/DCRMR/tree/main/assets/pdfs).
 
 **Why the change for vv/w transcription?**
 
@@ -27,6 +27,10 @@ Statements of extent for rare books could become quite lengthy if catalogers wro
 **Why are there blank chapters for chapters 4 and 7? What about other format-specific information?**
 
 Chapters 4 and 7 are placeholders and will be written when we integrate instructions for cartographic materials (chapter 4) and serials (chapter 7). Other format-specific chapters from the earlier DCRM manuals will be included in other existing chapters. For example, Musical Presentation Statement (chapter 3 in DCRM(M)) is no longer a separate element in RDA and instead will be recorded as part of extent. State (chapter 2 in DCRM(G)) will be incorporated in DCRMR chapter 3 (edition).
+
+**Are citation numbers reused?**
+
+No, citation numbers are not reused. For more about the deprecation of citation numbers, see [DCRMR Wiki: Citation numbers: Deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers#deprecation).
 
 **Is DCRMR under copyright?**
 
@@ -46,7 +50,12 @@ The URL for Designation of edition is `https://bsc.rbms.info/DCRMR/edition/Desig
 
 The URL for Transcription is `https://bsc.rbms.info/DCRMR/general-rules/Transcription/`. To create a link to the alternative rule, add a pound sign (#) followed by the citation number (0.4.31.4): `https://bsc.rbms.info/DCRMR/general-rules/Transcription/#0.4.31.4`.
 
-**When transcribing a misprint or inaccuracy, DCRMR instruct catalogers to follow it with either "sic" or with "that is" and the correction, all enclosed in square brackets. Why do we still use the Latin term "sic" but now use "that is" instead of the Latin abbreviation "i.e?"**
+**How do I link to a specific term in the glossary?**
+
+To create a link to a specific term in the glossary, you take the URL for the glossary (https://bsc.rbms.info/DCRMR/glossary) and append a pound sign (#) followed by the term. The term needs to be in lowercase. If the term includes multiple words, put a hyphen (-) between each word.
+For example, URL for [chronogram](https://bsc.rbms.info/DCRMR/glossary/#chronogram) is `https://bsc.rbms.info/DCRMR/glossary#chronogram`. The URL for [other title information](https://bsc.rbms.info/DCRMR/glossary/#other-title-information) is `https://bsc.rbms.info/DCRMR/glossary/#other-title-information`.
+
+**When transcribing a misprint or inaccuracy, DCRMR instructs catalogers to follow it with either "sic" or with "that is" and the correction, all enclosed in square brackets. Why do we still use the Latin term "sic" but now use "that is" instead of the Latin abbreviation "i.e?"**
 
 Although the Latin abbreviations "i.e." and "sic" are permitted in the previous DCRM manuals and well known within the rare materials and scholarly communities, they are not unique to rare materials researchers. There is, therefore, not a compelling rare materials-specific reason to deviate from RDA on the use of "that is" over "i.e." to correct transcribed misprints or inaccuracies. However, "sic" (an abbreviation of the Latin phrase "sic erat scriptum," meaning "thus it was written") has essentially entered the English lexicon, and has no good English alternative.
 
@@ -56,7 +65,9 @@ DCRMR is written and maintained by the RBMS RDA Editorial Group, a subgroup of t
 
 **How often is DCRMR updated?**
 
-Unlike previous DCRM manuals, which were published as discrete editions, DCRMR is an integrating resource that will be updated regularly. The Editorial Group will closely monitor updates to the RDA Toolkit, which generally happen quarterly, and make any necessary revisions to DCRMR to ensure that it remains aligned with RDA. Before making any major changes to DCRMR, such as incorporating instructions for additional formats, the Editorial Group will solicit and carefully consider community feedback and gain approval from the RBMS Executive Committee.
+Unlike previous DCRM manuals, which were published as discrete editions, DCRMR is an integrating resource that will be updated regularly. The Editorial Group will closely monitor updates to the RDA Toolkit, which generally happen quarterly, and make any necessary revisions to DCRMR to ensure that it remains aligned with RDA. Before making any major changes to DCRMR, such as incorporating instructions for additional formats, the Editorial Group will solicit and carefully consider community feedback and gain approval from the RBMS Bibliographic Standards Committee.
+
+A history of changes to DCRMR can be viewed on the [Changelog page](https://bsc.rbms.info/DCRMR/changelog).
 
 **I have a correction, comment, or question about DCRMR. How do I contact the editors?**
 
@@ -65,4 +76,4 @@ You may contact the editors via email: dcrm.rda@gmail.com
 
 ## Creation & latest update
 Created: 2022-01-05 by efh  
-Latest update: 2022-09-28 by jlg (updated timeline on LC/PCC adoption of Official RDA Toolkit)
+Latest update: 2022-11-15 by alt (updates for release 2022.2.0.0)

@@ -129,8 +129,6 @@ Becomes
 
 ## Deprecation 
 
-**DRAFT 2022-11-10**
-
 Citation numbers are not reused. 
 
 A citation number may be deprecated if:
@@ -143,4 +141,4 @@ Deprecated citation numbers will be placed on the [Deprecated citation number li
 ## Creation & latest update
 
 Created: 2020-09-13 by alt  
-Latest update: 2022-11-11 by alt (added deprecation section draft)
+Latest update: 2022-11-11 by alt (removed 'draft' designation from deprecation section)

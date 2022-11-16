@@ -14,8 +14,10 @@ As the DCRMR text becomes more stable as time passes, i would say quarterly woul
 Navigate to [xml-sitemaps.com](https://www.xml-sitemaps.com/) and type in "https://bsc.rbms.info/" follow the prompts to download the xml file to your desktop and then use Git Desktop (or Git Bash or whatever method you prefer), to replace [this file](https://github.com/rbms-bsc/DCRMR/blob/main/sitemap.xml) in the code repository.
 
 # How to add new sitemap to the Google Search Console
-As mentioned previously, log into the [Google Search Console](https://cse.google.com/cse/) under >Index >Sitemaps and submit the location of the updated sitemap.  There are two properties for DCRMR update the https://bsc.rbms.info/ one.
+As mentioned previously, log into the [Google Search Console](https://search.google.com/u/3/search-console?resource_id=https://bsc.rbms.info/) under >Index >Sitemaps and submit the location of the updated sitemap.  There are two properties for DCRMR update the https://bsc.rbms.info/ one.
+
+NOTE: Log in as dcrm.rda[at]gmail[dot]com, which is the owner of the property (https://bsc.rbms.info/DCRMR/*) in Google Search Console.
 
 ## Creation & latest update  
 Created: 2020-12-07 by kKD  
-Latest update: 2022-09-15 by kKD (main branch switchover)
+Latest update: 2022-11-15 by alt (changed URL for Google Search Console)

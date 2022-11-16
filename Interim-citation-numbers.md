@@ -1,6 +1,3 @@
-**DRAFT DRAFT DRAFT**
-**2022-11-10**
-
 When working in the DCRMR development branch, there may be two kinds of citation numbers needed:
 * citation numbers that have been previously included in a release (published) and that, therefore, **cannot be changed** without formally being deprecated  
 and
@@ -70,4 +67,4 @@ See [DCRMR Wiki: Citation number maintenance and deprecation](https://github.com
 ## Creation & latest update
 
 Created: 2022-11-06 by alt  
-Latest update: 2022-11-10 (added draft text)
+Latest update: 2022-11-15 (removed draft status)

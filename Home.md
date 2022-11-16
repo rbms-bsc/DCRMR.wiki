@@ -18,11 +18,11 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Citation-numbers)  
 
-[**DRAFT 2022-11-06** Deprecated citation numbers list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list)
+[Deprecated citation numbers list](https://github.com/rbms-bsc/DCRMR/wiki/Deprecated-citation-numbers-list)
 
-[**DRAFT 2022-11-05** Temporary citation numbers for editorial work](https://github.com/rbms-bsc/DCRMR/wiki/Temporary-citation-numbers-for-editorial-work)
+[Temporary citation numbers for editorial work](https://github.com/rbms-bsc/DCRMR/wiki/Temporary-citation-numbers-for-editorial-work)
 
-[**DRAFT 2022-11-10** Interim citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Interim-citation-numbers)  
+[Interim citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Interim-citation-numbers)  
 
 [**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
 
@@ -110,4 +110,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-11 by ALT (updated status of citation number maintenance and deprecation)
+Latest update: 2022-11-15 by ALT (removed draft status from deprecated citation numbers list, temporary citation numbers page, and interim citation numbers page)

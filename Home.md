@@ -24,10 +24,6 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Interim citation numbers](https://github.com/rbms-bsc/DCRMR/wiki/Interim-citation-numbers)  
 
-[**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
-
-[Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
-
 ## RBMS RDA Editorial Group information
 
 [Editorial Group members](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-Members)  
@@ -52,33 +48,48 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Keepers Guidance
 
+[**PLACEHOLDER 2022-11-22** Development cycle overview for keepers](https://github.com/rbms-bsc/DCRMR/wiki/Development-cycle-overview-for-keepers)
+
+[Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
+
+### Development cycle: the text
+
+[Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text) 
+
+[**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
+
+[Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
+
+[**PLACEHOLDER 2022-06-11** How to use the CitationDumper.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-CitationDumper.ipynb)
+
+[How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
+
+[DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing)
+[Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches)
+
+### Development cycle: the repository
+
 [The Keeper's Toolbox; or, setting up a local environment](https://github.com/rbms-bsc/DCRMR/wiki/The-Keeper's-Toolbox;-or,-setting-up-a-local-environment)
 
-[Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches)
+[**PLACEHOLDER 2022-11-22** How to create a new branch and publish it to the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-new-branch-and-publish-it-to-the-development-fork)
+
+[**PLACEHOLDER 2022-11-22** How to create a development fork environment](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-development-fork-environment)
+
+[**PLACEHOLDER 2022-11-08** How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
+
+[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)  
+
+[How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
+
+### Updating architecture and assets
 
 [How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)
 
 [Renaming or adding element pages: best practices and checklist](https://github.com/rbms-bsc/DCRMR/wiki/Renaming-or-adding-element-pages:-best-practices-and-checklist)
 
-[Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text)  
-
-[**PLACEHOLDER 2022-11-08** How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
-
-[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)
-
-[How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
-
-[How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
-
-[DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing)
-
-[**PLACEHOLDER 2022-06-11** How to use the CitationDumper.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-CitationDumper.ipynb)
-
 [Updating the Jekyll theme & customizations](https://github.com/rbms-bsc/DCRMR/wiki/Updating-the-Jekyll-theme-&-customizations)
 
 [How to change the cover art](https://github.com/rbms-bsc/DCRMR/wiki/How-to-change-the-cover-art)
-
-[Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 
 ## Deprecated Documentation
 
@@ -110,4 +121,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-15 by ALT (removed draft status from deprecated citation numbers list, temporary citation numbers page, and interim citation numbers page)
+Latest update: 2022-11-22 by ALT (added placeholder pages for Development cycle overview for keepers, How to create a new branch ..., How to create a development fork environment; reorganized home page)

@@ -46,8 +46,8 @@ It is easier to just copy and paste a short *.md file (e.g, Note on [identifier 
 
 # Release cycle into the main branch
 1. Before merging the release into the main branch, run a broken link checker and fix any broken links
-2. After merging the release into the main branch, Use [XML-sitemaps](https://www.xml-sitemaps.com/) to generate and upload a new site map to the root folder.
-2. Use a bugfix to add the new XML-sitemap to [Google Console](https://search.google.com/search-console/welcome) (this forces Google to reindex the website).
+2. After merging the release into the main branch, use [XML-sitemaps](https://www.xml-sitemaps.com/) to generate and upload a new site map to the root folder.
+2. Upload the new XML-sitemap to [Google Console](https://search.google.com/search-console/welcome) (this forces Google to reindex the website).
 
 ## Creation & latest update  
 Created: 2020-11-19 by kKD  

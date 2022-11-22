@@ -19,7 +19,7 @@ Occasionally a DCRMR release will call for an RDA element to be renamed or for n
 [9.34 — On carrier unit with](/DCRMR/additional-notes/On-carrier-unit-with/)   
 ...   
 `
-5. Edit the navigation.yml file within the _data folder to reflect the title and permalink to the page.  
+5. Edit the navigation.yml file within the _data folder to reflect the title and permalink to the page (see [DCRMR Wiki: How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)).  
 `      - title: "9.34 — On carrier unit with"  
         url: /DCRMR/additional-notes/On-carrier-unit-with/`  
 6. Update the order of the text within the DCRMRthebook.ipynb within the _Python Scripts for Keepers folder.  
@@ -39,16 +39,16 @@ It is easier to just copy and paste a short *.md file (e.g, Note on [identifier 
 3. Replace contents of file with [placeholder text](https://bsc.rbms.info/DCRMR/mathematical-details/) or editor approved text from the release.
 3. Adjust the embedded links within navigational arrows on the previous and next pages following the new *.md file according to the order of the text.
 4. Add the title and permalink on the chapter page according to the order of the text.
-5. Edit the navigation.yml file within the _data folder to add the title and permalink to the page. 
+5. Edit the navigation.yml file within the _data folder to add the title and permalink to the page (see [DCRMR Wiki: How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)). 
 6. Add the file to the order of the text within the DCRMRthebook.ipynb within the _Python Scripts for Keepers folder. 
 7. Test the navigation between the pages on localhost.
 8. Commit changes.
 
-# Before merging the release into the main branch
-1. Run a broken link checker and fix any broken links
-2. Use [XML-sitemaps](https://www.xml-sitemaps.com/) to generate and upload a new site map to the root folder.
-2. Upload a the new XML-sitemap to [Google Console](https://search.google.com/search-console/welcome) (this forces Google to reindex the website).
+# Release cycle into the main branch
+1. Before merging the release into the main branch, run a broken link checker and fix any broken links
+2. After merging the release into the main branch, Use [XML-sitemaps](https://www.xml-sitemaps.com/) to generate and upload a new site map to the root folder.
+2. Use a bugfix to add the new XML-sitemap to [Google Console](https://search.google.com/search-console/welcome) (this forces Google to reindex the website).
 
 ## Creation & latest update  
 Created: 2020-11-19 by kKD  
-Latest update: 2022-09-28 by kKD (added renaming pages section)
+Latest update: 2022-11-22 by kKD (added link to navigation.yml wiki documentation)

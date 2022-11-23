@@ -64,14 +64,15 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
 
-[DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing)
+[DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRMR-the-book-post-processing)  
+
 [Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches)
 
 ### Development cycle: the repository
 
 [The Keeper's Toolbox; or, setting up a local environment](https://github.com/rbms-bsc/DCRMR/wiki/The-Keeper's-Toolbox;-or,-setting-up-a-local-environment)
 
-[**PLACEHOLDER 2022-11-22** How to create a new branch and publish it to the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-new-branch-and-publish-it-to-the-development-fork)
+[How to create a new branch on rbms bsc and publish it to the dcrmr development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-new-branch-on-rbms-bsc-and-publish-it-to-the-dcrmr-development-fork)
 
 [**PLACEHOLDER 2022-11-22** How to create a development fork environment](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-development-fork-environment)
 

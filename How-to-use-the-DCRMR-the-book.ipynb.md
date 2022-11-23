@@ -1,5 +1,4 @@
 # How do i install Anaconda Navigator?
-1. If you have a Windows machine and unsure if your architecture is 32-bit or 64-bit, right-click on "This PC" in File Explorer and select "properties."  Locate this information under "System type:".  Usually, architectures are x64-bit these days. 
 1. Download the [Anaconda Navigator installer](https://www.anaconda.com/products/individual) that is compatible with your operating system.  
 1. Refer to the official [Anaconda install docs](https://docs.anaconda.com/anaconda/install/) for your operating system.
 
@@ -62,4 +61,4 @@ See [DCRMR the book post processing](https://github.com/rbms-bsc/DCRMR/wiki/DCRM
 
 ## Creation & latest update  
 Created: 2020-08-19 by kKD  
-Latest update: 2022-02-04 by kKD (updated python packages to use docxcompser after revising script)
+Latest update: 2022-11-23 by kKD (removed architecture note)

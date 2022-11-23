@@ -1,5 +1,3 @@
-# How to sync the development fork
-
 When changes have been committed to the DCRMR Development branch, the development environment (i.e., the development website) has to be synced in order to display those changes.  This documentation will walk through the steps of syncing the development fork, which is the basis of the development environment.  
 
 1. Open the Github Desktop application and “Fetch origin” for the rbms-bsc/DCRMR repository for the current development branch to bring any changes down to your local remote clone, if needed.

@@ -60,7 +60,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
 
-[**PLACEHOLDER 2022-06-11** How to use the CitationDumper.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-CitationDumper.ipynb)
+[How to use the DCRMR CitationDumper.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-CitationDumper.ipynb)
 
 [How to use the DCRMRthebook.ipynb](https://github.com/rbms-bsc/DCRMR/wiki/How-to-use-the-DCRMR-the-book.ipynb)
 
@@ -121,4 +121,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-22 by ALT (added placeholder pages for Development cycle overview for keepers, How to create a new branch ..., How to create a development fork environment; reorganized home page)
+Latest update: 2022-11-23 by kKD (updated placeholder pages)

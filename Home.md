@@ -48,7 +48,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Keepers Guidance
 
-[**PLACEHOLDER 2022-11-22** Development cycle overview for keepers](https://github.com/rbms-bsc/DCRMR/wiki/Development-cycle-overview-for-keepers)
+[Development cycle overview for keepers](https://github.com/rbms-bsc/DCRMR/wiki/Development-cycle-overview-for-keepers)
 
 [Notes for future Keepers](https://github.com/rbms-bsc/DCRMR/wiki/Notes-for-future-Keepers)
 

@@ -56,7 +56,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Procedures for integrating updated text into DCRMR for keepers of the text](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-integrating-updated-text-into-DCRMR-for-keepers-of-the-text) 
 
-[**PLACEHOLDER** Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
+[Procedures for renumbering the text (keepers)](https://github.com/rbms-bsc/DCRMR/wiki/Procedures-for-renumbering-the-text-(keepers))  
 
 [Citation number maintenance and deprecation](https://github.com/rbms-bsc/DCRMR/wiki/Citation-number-maintenance-and-deprecation)
 
@@ -74,11 +74,11 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [How to create a new branch on rbms bsc and publish it to the dcrmr development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-new-branch-on-rbms-bsc-and-publish-it-to-the-dcrmr-development-fork)
 
-[**PLACEHOLDER 2022-11-22** How to create a development fork environment](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-development-fork-environment)
+[How to create a development fork environment](https://github.com/rbms-bsc/DCRMR/wiki/How-to-create-a-development-fork-environment)
 
-[**PLACEHOLDER 2022-11-08** How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
+[How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)  
 
-[How to process pull requests as a Keeper of the Text](https://github.com/rbms-bsc/DCRMR/wiki/How-to-Process-Pull-Requests-as-a-Keeper-of-the-Text)  
+[How to merge a pull request](https://github.com/rbms-bsc/DCRMR/wiki/How-to-merge-a-pull-request)  
 
 [How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
 
@@ -122,4 +122,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-23 by kKD (updated placeholder pages)
+Latest update: 2022-11-25 by kKD (updated placeholder pages)

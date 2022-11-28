@@ -34,7 +34,7 @@ Highlight the affected citation number(s) and add a comment to the gdoc, "Text m
 
 The Keepers of the Text will update the citation number(s) -- and all corresponding cross-references -- when they edit the text in the development branch. 
 
-## Inserted instructions 
+## Inserted text
 
 ### Single instruction
 
@@ -63,7 +63,7 @@ With inserted instructions:
 1.2.32.X.Xb  
 1.2.32.2  
 
-### Inserted sections
+### Single section
 
 Use the chapter number and element number. For the section number, add "0X.X" (zero-X-X) to the previous section number. 
 
@@ -83,6 +83,33 @@ Inserted section, with new instructions:
 1.29.340.1X.X  
 1.29.340.2X.X  
 1.29.340.3X.X  
+
+### Multiple sections 
+
+Use the chapter number and element number. For the section number, add "0aX.X" (zero-a-X-X), "0bX.X" (zero-b-X-X), etc. to the previous section number. 
+
+Original sequence:  
+1.21.34  
+1.21.35  
+
+With two inserted sections:  
+1.21.34  
+1.21.340aX.X  
+1.21.340bX.X  
+1.21.35  
+
+For instructions in an inserted section, use the chapter and element numbers. Use the temporary section number, which ends in "0a", "0b", etc.  
+
+Number the instructions sequentially, following the number with "X.X".
+
+Inserted sections, with new instructions:   
+1.21.340aX.X  
+1.21.340a.1X.X  
+1.21.340a.2X.X  
+[etc.]  
+1.21.340bX.X  
+1.21.340b.1X.X  
+1.21.340b.2X.X  
 
 ### Inserted elements  
 
@@ -118,4 +145,4 @@ The Keepers flag the latter with .Y.Y so that they know those numbers can be cha
  
 ## Creation & latest update
 Created: 2022-11-05 by ALT  
-Latest update: 2022-11-15 by alt (removed draft status)
+Latest update: 2022-11-28 by alt (added instructions for more than one inserted section)

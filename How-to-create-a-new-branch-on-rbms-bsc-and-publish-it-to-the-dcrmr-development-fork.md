@@ -34,6 +34,7 @@ Where [YYYY-DD-Branch-Name] is replaced by the name of the newly created branch.
 16. Using your favorite browser, navigate to the [dcrmr-development](https://github.com/dcrmr-development/dcrmr-development.github.io) fork on github.com and select the newly created branch from the branches drop-down menu.  
 ![A screen capture of GitHub.com with the name of the development fork and a branch from the branch dropdown menu outlined with green boxes.](https://github.com/rbms-bsc/DCRMR/blob/main/assets/pictures/wiki/Create-new-branch-publish-to-dev-fork/image3.png)  
 17. You will now be able to deploy the development environment from this newly created branch (See [DCRMR Wiki: Best practices for forks and branches](https://github.com/rbms-bsc/DCRMR/wiki/Best-practices-for-forks-and-branches)) or sync the fork with ongoing development work with the branch in the rbms/bsc repository (See [DCRMR: Wiki: How to sync the development fork](https://github.com/rbms-bsc/DCRMR/wiki/How-to-sync-the-development-fork)).
+18. Always remember to make development-related edits to the development branch in the rbms-bsc/dcrmr repository NOT in the development branch on the dcrmr-development/dcrmr-development.github.io repository.
 
 Created: 2022-11-22 by alt  
-Latest update: 2022-11-25 by kKD (added images)
+Latest update: 2022-12-05 by kKD (added reminder about location of development edits)

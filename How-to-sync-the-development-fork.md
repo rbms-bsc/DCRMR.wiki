@@ -9,7 +9,7 @@ When changes have been committed to the DCRMR Development branch, the developmen
 3. From the drop-down menu, select the current development branch.  
 ![A screen capture of GitHub.com with a branch outlined with a green box.](https://github.com/rbms-bsc/DCRMR/blob/main/assets/pictures/wiki/Sync-dev-fork/image4.png)  
 
-4. Click the “Sync fork” drop-down menu and press the green button to update the branch.  (NOTE: You will need to be logged in with commit access to the development fork.)
+4. Click the “Sync fork” drop-down menu and press the green button to update the branch.  (NOTE: You will need to be logged in with commit access to the development fork.)  NOTE: **DO NOT** press the red "Discard ## commits" button (now, or like, ever).
 ![A screen capture of GitHub.com with the "Update branch" button outlined with a green box.](https://github.com/rbms-bsc/DCRMR/blob/main/assets/pictures/wiki/Sync-dev-fork/image1.png) 
 
 5. Github will redeploy the current development environment.  It may take 2-3 minutes for the web site to redeploy.  A yellow dot will indicate that the rebuild is in progress.  A green checkmark indicates that a build is complete and successful.
@@ -17,4 +17,4 @@ When changes have been committed to the DCRMR Development branch, the developmen
 ## Creation & latest update
 
 Created: 2022-11-08 by alt  
-Latest update: 2022-11-25 by kKD (updated with screen capture images)
+Latest update: 2023-01-04 by kKD (updated with message about unfortunate red button of doom)

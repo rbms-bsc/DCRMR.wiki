@@ -26,7 +26,8 @@ Occasionally a DCRMR release will call for an RDA element to be renamed or for n
 `... 'On-carrier-unit-with.md.docx',  ...`  
 7.  Open all *.md files within the _pages folder (drag overall files and right click "Edit with Notepad++) to find and replace all instances of previous title and permalink within the text.  Save all files.  
 7. Test the navigation between the pages on localhost.  
-8. Commit changes.  
+8. Update changelog draft.
+9. Commit changes.  
 
 ## Example of a previous element renaming
 Commit named [2022-09-28 Manifestation described by architectural changes](https://github.com/rbms-bsc/DCRMR/commit/f4b981b10e901f6be061e57ac02aa260b5f94a97)
@@ -42,7 +43,8 @@ It is easier to just copy and paste a short *.md file (e.g, Note on [identifier 
 5. Edit the navigation.yml file within the _data folder to add the title and permalink to the page (see [DCRMR Wiki: How to maintenance the custom sidebar navigation menu](https://github.com/rbms-bsc/DCRMR/wiki/How-to-maintenance-the-custom-sidebar-navigation-menu)). 
 6. Add the file to the order of the text within the DCRMRthebook.ipynb within the _Python Scripts for Keepers folder. 
 7. Test the navigation between the pages on localhost.
-8. Commit changes.
+8. Update changelog draft.
+9. Commit changes.
 
 # Release cycle into the main branch
 1. Before merging the release into the main branch, run a broken link checker and fix any broken links
@@ -51,4 +53,4 @@ It is easier to just copy and paste a short *.md file (e.g, Note on [identifier 
 
 ## Creation & latest update  
 Created: 2020-11-19 by kKD  
-Latest update: 2022-11-22 by kKD (added link to navigation.yml wiki documentation)
+Latest update: 2023-01-04 by kKD (added note about updating changelog to reflect new architecture)

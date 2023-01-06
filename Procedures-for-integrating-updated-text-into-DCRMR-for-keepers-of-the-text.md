@@ -214,8 +214,8 @@ The purpose of this second pass is to finely tune and double check the edited te
 3. Open the Keeper Copy in Google Documents.
    * [Example of a previous Keeper Copy](https://docs.google.com/document/d/1HxMDX2XTMUrkjIwAQmPov55VTEXCwQ5N8RFXcByDxrk/edit)
 4. Open a copy of the [full stylesheet](https://github.com/rbms-bsc/DCRMR/wiki/Style-sheet-(full)).
-5. Navigate to the development repository on Github.com (e.g., dcrmr/dcrmr.github.io) and sync the current release branch.
-6. Navigate to the current environment for the development repository (e.g., https://dcrmr.github.io/DCRMR/).
+5. Navigate to the development repository on Github.com (e.g., dcrmr-development/dcrmr-development.github.io) and sync the current release branch.
+6. Navigate to the current environment for the development repository (e.g., https://dcrmr-development.github.io/DCRMR/).
 7. Very carefully compare the Keeper Copy to the current development environment.  In particularly pay attention to the following:
    * Slight differences in wording
    * Capitalization of element names, titles, and section titles
@@ -246,5 +246,5 @@ See [DCRMR Wiki: Procedures for citation number maintenance and deprecation](htt
 ## Creation & latest update
 
 Created: 2022-11-06 by alt  
-Latest update: 2022-11-11 by alt (added text; the page is no longer a placeholder)
+Latest update: 2023-01-06 by kKD (updated refs to development branch with new name)
 

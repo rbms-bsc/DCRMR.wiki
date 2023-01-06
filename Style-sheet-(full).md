@@ -71,8 +71,8 @@ Markdown:
 `>**Example:**  `  
 `>Element1 name: <CITE>Element1 text</CITE>  `  
 `>Element2 name: <CITE>Element2 text</CITE>  `  
-`>>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis)  `  
 `>>(*Source of information reads*: Aliquam in porttitor leo, sit amet tristique arcu)  `  
+`>>(*Comment*: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut mollis)  `  
 
 Examples of examples from DCRMR, formatted in markdown:
 
@@ -311,4 +311,4 @@ Exceptions: preface the exception with "*Exception*:" and begin the text with a 
 ## Creation & latest update
 
 Created: 2020-09-08 by alt  
-Latest update: 2022-09-12 by alt (glossary update (multiple x-refs))
+Latest update: 2023-01-05 by alt (edited position of comment with source of information reads notes)

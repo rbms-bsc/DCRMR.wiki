@@ -11,6 +11,8 @@ Lorem ipsum text from lipsum.com.
 
 Always capitalize element names, including those modified for clarity (e.g., given in plural instead of singular).
 
+Generally, omit indefinite articles preceding an element name. Omit definite articles preceding an element name unless it's followed by the word "element" (e.g., "in the Element name element").
+
 ## Emphasized text
 Use `*italics*` to emphasize text
 
@@ -79,4 +81,4 @@ See <u>Element name</u> (<u>X.X.X.X</u>) quis ex nec arcu tempus tincidunt.
 
 ## Creation & latest update
 Created: 2020-09-08 by alt  
-Latest update: 2022-09-09 by alt (glossary update (lowercase term, italicize conjunctions))
+Latest update: 2023-01-22 (element names and articles)

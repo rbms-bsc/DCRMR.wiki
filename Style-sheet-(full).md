@@ -224,6 +224,15 @@ Record the date of each volume in a note if considered important. Such a note is
 
 For guidelines converting I or V to lowercase, or i, j, u, or v to uppercase, see <u>Letterforms I, V, i, j, u, and V</u> (<u>0.5.23.1</u>).
 
+#### See vs. See also references
+
+Use see references for information recorded in another element and for reciprocal references. 
+
+Use see also references for situations in which a given instruction is complemented by a similar or related instruction
+
+Restrict use of see also reference to situations in which a given instruction is complemented by a similar or related instruction. Do not use see also reference
+for instructions that are to be recorded in another element. Instead use See reference.
+
 ## Lists - bulleted (unordered)
 
 Introduce lists with a colon. 
@@ -320,4 +329,4 @@ Exceptions: preface the exception with "*Exception*:" and begin the text with a 
 ## Creation & latest update
 
 Created: 2020-09-08 by alt  
-Latest update: 2023-01-22 by alt (small clarifications for in-text links; explicit comment re: indefinite articles and element names)
+Latest update: 2023-01-22 by alt (small clarifications for in-text links; explicit comment re: indefinite articles and element names; see vs. see also references)

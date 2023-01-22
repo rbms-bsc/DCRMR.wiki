@@ -230,9 +230,6 @@ Use see references for information recorded in another element and for reciproca
 
 Use see also references for situations in which a given instruction is complemented by a similar or related instruction
 
-Restrict use of see also reference to situations in which a given instruction is complemented by a similar or related instruction. Do not use see also reference
-for instructions that are to be recorded in another element. Instead use See reference.
-
 ## Lists - bulleted (unordered)
 
 Introduce lists with a colon. 

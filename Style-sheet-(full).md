@@ -28,6 +28,7 @@ Capitalize element names that have been pluralized or otherwise altered for clar
 DCRMR text:
 Donec a pulvinar ante Statements of responsibility relating to title proper.
 
+Generally, do not precede an element name with an indefinite article.  
 Generally, do not precede an element name with "the" unless it's followed by the word "element".
 
 DCRMR text:  
@@ -181,7 +182,7 @@ DCRMR text:
 Markdown:  
 `[Element name](/DCRMR/chapter-name/Element-name)`
 
-After instructing that information be recorded in another element, add a parenthetical see reference to the element instruction at the end of the sentence.
+After instructing that information be recorded in another element, add a parenthetical see reference to the element instruction at the end of the sentence. A parenthetical see reference may be added at the instruction (X.X.X.X) or section (X.X.X) level; do not add a parenthetical see reference at the page (X.X) level.
 
 DCRMR text:  
 Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see <u>X.X.X.X</u>).
@@ -189,13 +190,21 @@ Lorem ipsum dolor sit amet <u>Element name</u> consectetur adipiscing elit (see 
 Markdown:  
 `Lorem ipsum dolor sit amet [Element name](/DCRMR/chapter-name/Element-name) consectetur adipiscing elit (see [X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
 
-If making a parenthetical see reference to an element, include both the element name and the element instruction or start of the element instructions, separated by commas
+If making a parenthetical see reference to an element, include both the element name and the element instruction or start of the element instructions, separated by commas.
 
 DCRMR text:  
 Suspendisse ac iaculis nisi (see <u>Element name, X.X.X.X</u>).
 
 Markdown:  
 `Suspendisse ac iaculis nisi (see [Element name, X.X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X.X)).`
+
+If making a parenthetical see reference to a section, include both the element name and the section citation, separated by a comma.
+
+DCRMR text:  
+Lectus urna duis convallis convallis tellus id interdum velit (see <u>Element name, X.X.X</u>)>
+
+Markdown:  
+`Lectus urna duis convallis convallis tellus id interdum velit (see [Element name, X.X.X](/DCRMR/chapter-name/Element-name/#X.X.X)).`
 
 If making an in-text see reference to an element, follow the element name by the element instruction in parentheses.
 
@@ -311,4 +320,4 @@ Exceptions: preface the exception with "*Exception*:" and begin the text with a 
 ## Creation & latest update
 
 Created: 2020-09-08 by alt  
-Latest update: 2023-01-05 by alt (edited position of comment with source of information reads notes)
+Latest update: 2023-01-22 by alt (small clarifications for in-text links; explicit comment re: indefinite articles and element names)

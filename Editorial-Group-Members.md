@@ -1,5 +1,5 @@
 This page records the membership of the RBMS RDA Editorial Group, editors, and keepers of the text from the creation of the group in 2018 to the present. For members of the task forces and groups that preceded the creation of this group, see acknowledgements.
-# Editors
+# Chief editors
 | Name| Dates |
 | ---| ---|
 | Liz Adams | 2022-present|
@@ -41,6 +41,5 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
-| 2022-07-19 |jlg |Updated for 2022/2023 roster |
-| 2021-07-02 |efh |Updated for 2021/2022 roster |
+| 2023-02-16 |jlg |Updated to reflect title change for chief editor |
 | 2020-09-14 |efh |Created page |

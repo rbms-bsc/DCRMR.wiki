@@ -46,7 +46,7 @@ Elements may be inserted as necessary, carrying the decimal further to achieve t
 Within each element, the sections are numbered:
 
 > X.X.1 – Element information  
-> X.X.2 – RDA definition and scope 
+> X.X.2 – RDA definition and scope  
 > X.X.3 – Format-neutral  
 > X.X.4 – Text  
 > X.X.5 – Continuing resource  
@@ -55,7 +55,7 @@ Within each element, the sections are numbered:
 > X.X.8 – Music  
 > X.X.9 – Cartographic  
 
-X.X.21 is used for DCRMR Elaboration on Scope; this is not used often. 
+X.X.21 is used for DCRMR elaboration on scope; this is not used often. 
 
 X.X.25 is used for Related Elements; this is not used often.
 
@@ -141,4 +141,4 @@ Deprecated citation numbers will be placed on the [Deprecated citation number li
 ## Creation & latest update
 
 Created: 2020-09-13 by alt  
-Latest update: 2022-11-11 by alt (removed 'draft' designation from deprecation section)
+Latest update: 2023-04-20 by alt (fixed line breaks and typo)

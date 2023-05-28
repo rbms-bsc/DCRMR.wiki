@@ -17,6 +17,7 @@ The second is a list of architectural and code changes, written by the Keepers o
 * Renamed (for elements that are renamed)
 * Fixed (any bug fixes)
 * Security (in case of vulnerabilities)  
+
 Within each category, information will be listed in reverse chronological order, based on the commit history within the development branch. 
 
 Following the most recent release will be a list, in reverse chronological order, of previous releases. The release summary may be streamlined. The list of architectural and code changes is retained in full.

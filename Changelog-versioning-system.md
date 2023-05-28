@@ -16,7 +16,7 @@ The second is a list of architectural and code changes, written by the Keepers o
 * Removed (deleted features or elements)
 * Renamed (for elements that are renamed)
 * Fixed (any bug fixes)
-* Security (in case of vulnerabilities)
+* Security (in case of vulnerabilities)  
 Within each category, information will be listed in reverse chronological order, based on the commit history within the development branch. 
 
 Following the most recent release will be a list, in reverse chronological order, of previous releases. The release summary may be streamlined. The list of architectural and code changes is retained in full.
@@ -114,4 +114,4 @@ DCRMR’s versioning borrows heavily from the implementation of semantic and chr
 ## Creation & latest update
 
 Created: 2022-10-06 by alt  
-Latest update: 2022-11-05 by alt, removed draft status
+Latest update: 2023-05-28 by alt, fixed line break

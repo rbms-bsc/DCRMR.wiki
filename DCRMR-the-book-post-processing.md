@@ -67,13 +67,13 @@ Select the "different first page" option so that the header only appears from p.
 
 ## Delete
 
-Can use global find/replace:
-{: .no_toc }
-{: .no_toc .text-delta }
-TOC {:toc}
-{:target="_blank"}
-layout: single type: docs title: 
-sidebar: nav: "docs" ---
+Can use global find/replace:  
+{: .no_toc }  
+{: .no_toc .text-delta }  
+TOC {:toc}  
+{:target="_blank"}  
+layout: single type: docs title:   
+sidebar: nav: "docs" ---  
 
 Permalinks following page titles. NOTE: you can't use a global delete because the URL varies by page; however, you can search for “permalink” to find them.
 
@@ -194,4 +194,4 @@ Check links to the PDF in the development branch to make sure they link to the f
 ## Creation & latest update  
 
 Created: 2022-02-03 by alt  
-Latest update: 2022-11-12 by alt (updated throughout)
+Latest update: 2023-06-04 by alt (fixed line breaks)

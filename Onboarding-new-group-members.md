@@ -15,9 +15,3 @@ Once names of new group members have been received, complete the following steps
 ## Creation & latest update
 Created: 2021-07-23 by efh  
 Latest update: 2023-06-21 by jlg (minor updates)
-
-## Version history
-| Date | Initials | Comment |
-| ---| ---| ---|
-| 2023-02-16 |jlg |Updated with new title for chief editor |
-| 2021-07-23 |efh |Created page |

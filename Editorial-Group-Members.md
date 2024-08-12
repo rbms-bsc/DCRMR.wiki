@@ -2,26 +2,33 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 # Chief editors
 | Name| Dates |
 | ---| ---|
-| Liz Adams | 2022-present|
-| Jessica Grzegorski | 2021-present|
+| Jessie Sherwood | 2024-present|
+| Laura Doublet | 2023-present|
+| Liz Adams | 2022-2024|
+| Jessica Grzegorski | 2021-2023|
 | Elizabeth Hobart | 2019-2022|
 | Michelle Mascaro | 2018-2020|
 # Keepers of the Text
 | Name| Dates |
 | ---| ---|
-| kalan Knudson Davis | 2020-present|
-| Matthew J. Murphy | 2022-present|
+| Yoonha Hwang | 2022-present|
+| Rafael Linares Blasini | 2024-present|
+| Mandy Choie | 2023-2024|
+| kalan Knudson Davis | 2020-2023|
+| Matthew J. Murphy | 2022-2023|
 | Audrey Pearson | 2018-2019|
-| Amy Tims | 2019-present|
+| Amy Tims | 2019-2024|
 # Membership
 | Name| Dates |
 | ---| ---|
 | Liz Adams | 2021-present|
 | Erin Blake | 2022-present|
+| Rafael Linares Blasini | 2024-present|
 | Amy Brown | 2018-2022|
-| kalan Knudson Davis | 2018-present|
+| Mandy Choie | 2023-2024|
+| kalan Knudson Davis | 2018-2023|
 | Laura Doublet | 2022-present|
-| Tammy Druash | 2020-present|
+| Tammy Druash | 2020-2024|
 | Jessica Grzegorski | 2019-present|
 | Ryan Hildebrand | 2020-present|
 | Elizabeth Hobart | 2018-2022|
@@ -29,17 +36,18 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Francis Lapka | 2018-2020|
 | Deborah J. Leslie | 2018-present|
 | Michelle Mascaro | 2018-2021|
-| Matthew J. Murphy | 2021-present|
+| Matthew J. Murphy | 2021-2023|
 | Elizabeth O'Keefe | 2019-present|
 | Iris O'Brien | 2018-present|
 | Audrey Pearson | 2018-2019|
 | Jessie Sherwood | 2022-present|
-| Amy Tims | 2018-present|
-| Brittney Washington | 2022-present|
+| Amy Tims | 2018-2024|
+| Brittney Washington | 2022-2023|
 
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
+| 2024-08-12 |eaa |Updated to reflect changes in roles and years of service for Group members |
 | 2023-02-16 |jlg |Updated to reflect title change for chief editor |
 | 2020-09-14 |efh |Created page |

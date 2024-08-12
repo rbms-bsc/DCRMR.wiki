@@ -29,6 +29,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | kalan Knudson Davis | 2018-2023|
 | Laura Doublet | 2022-present|
 | Tammy Druash | 2020-2024|
+| Rebecca Flore | 2023-present|
 | Jessica Grzegorski | 2019-present|
 | Ryan Hildebrand | 2020-present|
 | Elizabeth Hobart | 2018-2022|

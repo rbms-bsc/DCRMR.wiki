@@ -126,4 +126,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2024-08-14 by eaa (added pages for "Committee and meeting norms" and "Description of roles and group logistics"; updated page name to "Editorial Group roster"
+Latest update: 2024-08-14 by eaa (added pages for "Committee and meeting norms" and "Description of roles and group logistics"; updated page name to "Editorial Group roster")

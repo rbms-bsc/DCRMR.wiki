@@ -30,6 +30,8 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Committee and meeting norms](https://github.com/rbms-bsc/DCRMR/wiki/Committee-and-meeting-norms)
 
+[Description of roles and group logistics](https://github.com/rbms-bsc/DCRMR/wiki/Description-of-roles-and-group-logistics)
+
 [Onboarding new group members](https://github.com/rbms-bsc/DCRMR/wiki/Onboarding-new-group-members)  
 
 [Editor transitions and onboarding](https://github.com/rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding)  
@@ -124,4 +126,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
-Latest update: 2022-11-25 by kKD (updated placeholder pages)
+Latest update: 2024-08-14 by eaa (added pages for "Committee and meeting norms" and "Description of roles and group logistics"; updated page name to "Editorial Group roster"

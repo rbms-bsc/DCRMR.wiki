@@ -3,7 +3,7 @@ As editors of the RBMS RDA Editorial Group, we:
 
 * Recognize that we are a group composed solely of volunteers with professional obligations and personal lives extending far beyond our work with DCRMR. When members need to step back from their duties, we honor their decisions; when members are ready to return, we welcome them back.
 * Acknowledge that our working day may not look like those of other editors; no editor is obligated to respond to an email immediately.
-* We strive to work in community with each other; we acknowledge disagreements and strive to listen for understanding. We respect the opinions of other editors.
+* Strive to work in community with each other; we acknowledge disagreements and strive to listen for understanding. We respect the opinions of other editors.
 
 # Meeting norms
 1. Meetings will start and end on time.

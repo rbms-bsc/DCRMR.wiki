@@ -26,7 +26,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 ## RBMS RDA Editorial Group information
 
-[Editorial Group Roster](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-roster)  
+[Editorial Group roster](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-roster)  
 
 [Committee and meeting norms](https://github.com/rbms-bsc/DCRMR/wiki/Committee-and-meeting-norms)
 

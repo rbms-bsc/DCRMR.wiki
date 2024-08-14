@@ -10,8 +10,8 @@ Once names of new group members have been received, complete the following steps
 * Add them to the GitHub repository using the rbms-bsc account
 * Add them to the listserv. Visit [this page](https://mailman.yale.edu/mailman/listinfo/rbms-ps) and click "RBMS-PS administrative interface" in the footer. Log-in with the administrator password, which should be shared during the [editor transition](rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding). Click "Membership Management," then "Mass Subscription." Add all new email addresses in the first box and a welcome message in the second box. Click "Submit your changes."
 * Schedule a meeting to welcome new members and introduce them to the group!
-* Remember to read the [meeting norms](https://docs.google.com/document/d/1yBNaa4cDk7qFbF8SA_TUko0F6oc1nQjD/edit?usp=drive_link&ouid=113873316953108425021&rtpof=true&sd=true) at the first meeting of each annual term.
+* Remember to read the [committee and meeting norms](https://github.com/rbms-bsc/DCRMR/wiki/Committee-and-meeting-norms) at the first meeting of each annual term.
 
 ## Creation & latest update
 Created: 2021-07-23 by efh  
-Latest update: 2023-07-19 by jlg (update to membership roster locations)
+Latest update: 2024-08-14 by eaa (update link to committee and meeting norms)

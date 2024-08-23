@@ -26,6 +26,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Rafael Linares Blasini | 2024-present|
 | Amy Brown | 2018-2022|
 | Mandy Choie | 2023-2024|
+| Maren Cornett | 2024-present|
 | kalan Knudson Davis | 2018-2023|
 | Laura Doublet | 2022-present|
 | Tammy Druash | 2020-2024|
@@ -36,6 +37,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Yoonha Hwang | 2022-present|
 | Francis Lapka | 2018-2020|
 | Deborah J. Leslie | 2018-present|
+| Shalley Marshall | 2024-present
 | Michelle Mascaro | 2018-2021|
 | Matthew J. Murphy | 2021-2023|
 | Elizabeth O'Keefe | 2019-present|

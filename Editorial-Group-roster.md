@@ -12,6 +12,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Name| Dates |
 | ---| ---|
 | Yoonha Hwang | 2022-present|
+| Erin Blake | 2024-present|
 | Rafael Linares Blasini | 2024-present|
 | Mandy Choie | 2023-2024|
 | kalan Knudson Davis | 2020-2023|

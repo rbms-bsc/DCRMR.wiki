@@ -32,7 +32,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Tammy Druash | 2020-2024|
 | Rebecca Flore | 2023-present|
 | Jessica Grzegorski | 2019-present|
-| Ryan Hildebrand | 2020-present|
+| Ryan Hildebrand | 2020-2024|
 | Elizabeth Hobart | 2018-2022|
 | Yoonha Hwang | 2022-present|
 | Francis Lapka | 2018-2020|

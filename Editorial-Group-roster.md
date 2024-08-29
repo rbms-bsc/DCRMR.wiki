@@ -33,6 +33,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Tammy Druash | 2020-2024|
 | Rebecca Flore | 2023-present|
 | Jessica Grzegorski | 2019-present|
+| Kurt Hanselman | 2024-present|
 | Ryan Hildebrand | 2020-2024|
 | Elizabeth Hobart | 2018-2022|
 | Yoonha Hwang | 2022-present|
@@ -52,6 +53,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
+| 2024-08-29 |lkd |Updated to reflect new members |
 | 2024-08-12 |eaa |Updated to reflect changes in roles and years of service for group members; changed name of page to account for new pages added to Wiki |
 | 2023-02-16 |jlg |Updated to reflect title change for chief editor |
 | 2020-09-14 |efh |Created page |

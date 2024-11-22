@@ -36,7 +36,7 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Editor transitions and onboarding](https://github.com/rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding) 
 
-[Editorial Group Accounts, Permissions, and Access](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-Accounts,-Permissions,-and-Access) 
+[Accounts, permissions, and access](https://github.com/rbms-bsc/DCRMR/wiki/Accounts,-permissions,-and-access) 
 
 ## Editorial guidance
 

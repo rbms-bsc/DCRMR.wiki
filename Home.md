@@ -34,7 +34,9 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 
 [Onboarding new group members](https://github.com/rbms-bsc/DCRMR/wiki/Onboarding-new-group-members)  
 
-[Editor transitions and onboarding](https://github.com/rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding)  
+[Editor transitions and onboarding](https://github.com/rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding) 
+
+[Editorial Group Accounts, Permissions, and Access](https://github.com/rbms-bsc/DCRMR/wiki/Editorial-Group-Accounts,-Permissions,-and-Access) 
 
 ## Editorial guidance
 
@@ -127,3 +129,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
 Latest update: 2024-08-14 by eaa (added norms and logistics pages; changed name of group roster)
+Latest update: 2024-11-22 by lkd (added editorial group accounts, permissions, and access page)

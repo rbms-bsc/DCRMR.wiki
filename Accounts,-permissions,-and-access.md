@@ -44,8 +44,7 @@ Delegate access to inbox – can access, read, and respond to email using Google
 # Google tools
 
 **Google search console** (this manages Google indexing us)
-* dcrmr.rda, verified owner
-* * Note: you have to have at least one verified owner for this to function
+* dcrmr.rda, verified owner (Note: you have to have at least one verified owner for this to function)
 * Keepers of the text personal accounts, full permission
 * See [How to generate a sitemap and request reindexing via the Google Search Console](https://github.com/rbms-bsc/DCRMR/wiki/How-to-generate-a-sitemap-and-request-reindexing-via-the-Google-Search-Console)
 

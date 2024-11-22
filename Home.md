@@ -129,4 +129,4 @@ This page contains guidance for the RBMS RDA Editorial Group for the development
 ## Creation & latest update
 Created: 2020-08-19 by kKD  
 Latest update: 2024-08-14 by eaa (added norms and logistics pages; changed name of group roster)   
-Latest update: 2024-11-22 by lkd (added editorial group accounts, permissions, and access page)
+Latest update: 2024-11-22 by lkd (added accounts, permissions, and access page)

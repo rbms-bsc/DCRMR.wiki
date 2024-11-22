@@ -79,7 +79,7 @@ Delegate access to inbox – can access, read, and respond to email using Google
 * Chief editors, collaborator access
 * Keepers of the text, collaborator access
 
-**dcrmr-development.github.io **
+**dcrmr-development.github.io**
 * dcrmr-development, owner
 
 ## Version history

@@ -48,6 +48,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Jessie Sherwood | 2022-present|
 | Amy Tims | 2018-2024|
 | Brittney Washington | 2022-2023|
+| Laura Wilsey | 2025-|
 
 
 ## Version history

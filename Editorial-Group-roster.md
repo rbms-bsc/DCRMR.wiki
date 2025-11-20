@@ -2,8 +2,9 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 # Chief editors
 | Name| Dates |
 | ---| ---|
+| Rebecca Flore | 2025-present|
 | Jessie Sherwood | 2024-present|
-| Laura Doublet | 2023-present|
+| Laura Doublet | 2023-2025|
 | Liz Adams | 2022-2024|
 | Jessica Grzegorski | 2021-2023|
 | Elizabeth Hobart | 2019-2022|
@@ -11,6 +12,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 # Keepers of the Text
 | Name| Dates |
 | ---| ---|
+| Allison Rich | 2025-present|
 | Erin Blake | 2024-present|
 | Rafael Linares Blasini | 2024-present|
 | Yoonha Hwang | 2022-2024|
@@ -25,6 +27,7 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Liz Adams | 2021-present|
 | Erin Blake | 2022-present|
 | Rafael Linares Blasini | 2024-present|
+| Jason Bourgeois | 2025-present|
 | Amy Brown | 2018-2022|
 | Mandy Choie | 2023-2024|
 | Maren Cornett | 2024-present|
@@ -39,21 +42,24 @@ This page records the membership of the RBMS RDA Editorial Group, editors, and k
 | Yoonha Hwang | 2022-2024|
 | Francis Lapka | 2018-2020|
 | Deborah J. Leslie | 2018-present|
-| Shalley Marshall | 2024-present
+| Shalley Marshall | 2024-2025|
 | Michelle Mascaro | 2018-2021|
 | Matthew J. Murphy | 2021-2023|
 | Elizabeth O'Keefe | 2019-present|
 | Iris O'Brien | 2018-present|
 | Audrey Pearson | 2018-2019|
+| Allison Rich | 2025-present|
 | Jessie Sherwood | 2022-present|
 | Amy Tims | 2018-2024|
 | Brittney Washington | 2022-2023|
-| Laura Wilsey | 2025-|
+| Abigail Whitford | 2025-present|
+| Laura Wilsey | 2025-present|
 
 
 ## Version history
 | Date | Initials | Comment |
 | ---| ---| ---|
+| 2025-11-20 |raf |Updated to reflect new members |
 | 2024-11-22 |lkd |Updated to reflect years of service for group members |
 | 2024-08-29 |lkd |Updated to reflect new members |
 | 2024-08-12 |eaa |Updated to reflect changes in roles and years of service for group members; changed name of page to account for new pages added to Wiki |

@@ -8,10 +8,10 @@ Once names of new group members have been received, complete the following steps
 * Update the group roster in the DCRMR [membership roster](https://bsc.rbms.info/DCRMR/preface/Membership-roster/) and the [wiki](/rbms-bsc/DCRMR/wiki/Editorial-Group-Members). (Note that affiliation will be added to the roster and that the shorter roster in the preface will be removed with the graphics release.)
 * Add new members to the [Google Drive editorial space](https://drive.google.com/drive/folders/0B6iyjeOLkTS9TW1YLUZobF9YX3c?resourcekey=0-nI8Syxo4WWH9_5eIxOSnMg)
 * Add them to the GitHub repository using the rbms-bsc account
-* Add them to the listserv. Visit [this page](https://mailman.yale.edu/mailman/listinfo/rbms-ps) and click "RBMS-PS administrative interface" in the footer. Log-in with the administrator password, which should be shared during the [editor transition](rbms-bsc/DCRMR/wiki/Editor-transitions-and-onboarding). Click "Membership Management," then "Mass Subscription." Add all new email addresses in the first box and a welcome message in the second box. Click "Submit your changes."
+* Add them to the listserv. Visit [this page](https://groups.google.com/g/dcrmr-editorial/) and click "People" in the left sidebar. Click "Add members at the top of the page, then add all new email addresses. Click "Send invites."
 * Schedule a meeting to welcome new members and introduce them to the group!
 * Remember to read the [committee and meeting norms](https://github.com/rbms-bsc/DCRMR/wiki/Committee-and-meeting-norms) at the first meeting of each annual term.
 
 ## Creation & latest update
 Created: 2021-07-23 by efh  
-Latest update: 2024-08-14 by eaa (update link to committee and meeting norms)
+Latest update: 2026-09-11 by raf (update listserv information to Google Group)
